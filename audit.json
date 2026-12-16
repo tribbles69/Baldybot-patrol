@@ -1,0 +1,6384 @@
+{
+ "pages": [
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Sophia (Gnosticism)",
+   "length": 54988,
+   "refs": 38,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Expert needed",
+    "More citations needed (section)",
+    "Religious text primary"
+   ],
+   "unsourced_sections": [
+    "Book of Proverbs",
+    "Descent",
+    "The Ophites",
+    "Valentinus",
+    "Bardesanes"
+   ],
+   "refs_per_k": 0.92,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Syzygy (gnosticism)"
+   ],
+   "score": 27
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnosticism",
+   "length": 162566,
+   "refs": 365,
+   "inline": {
+    "page needed": 7,
+    "cn": 7,
+    "dubious": 1,
+    "clarify": 2,
+    "full citation": 4
+   },
+   "dead": 0,
+   "banners": [
+    "Citation style"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.56,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Divine embodiment",
+    "Ernest Anton Lewald",
+    "Simone Pétrement",
+    "Religious marketplace"
+   ],
+   "score": 25
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnosticism",
+   "length": 162566,
+   "refs": 365,
+   "inline": {
+    "page needed": 7,
+    "cn": 7,
+    "dubious": 1,
+    "clarify": 2,
+    "full citation": 4
+   },
+   "dead": 0,
+   "banners": [
+    "Citation style"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.56,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Divine embodiment",
+    "Ernest Anton Lewald",
+    "Simone Pétrement",
+    "Religious marketplace"
+   ],
+   "score": 25
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Cerdo (Gnostic)",
+   "length": 8133,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "One source"
+   ],
+   "unsourced_sections": [
+    "Doctrine",
+    "Marcion",
+    "Date"
+   ],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 21
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Aeon (Gnosticism)",
+   "length": 34405,
+   "refs": 10,
+   "inline": {
+    "cn": 4,
+    "who": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Sige",
+    "Ennoea",
+    "Charis",
+    "Anthropos",
+    "Horos"
+   ],
+   "refs_per_k": 0.51,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 20
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Manichaeism",
+   "length": 154955,
+   "refs": 187,
+   "inline": {
+    "cn": 11,
+    "when": 2,
+    "clarify": 1
+   },
+   "dead": 2,
+   "banners": [
+    "More citations needed"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.13,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Frank Reynolds (academic)",
+    "Flying Road Pagoda",
+    "Puxi Fushou Palace",
+    "Leshan Temple"
+   ],
+   "score": 20
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Lord of the manor",
+   "length": 37934,
+   "refs": 41,
+   "inline": {
+    "clarify": 1,
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [
+    "More citations needed",
+    "Original research",
+    "Unreferenced section"
+   ],
+   "unsourced_sections": [
+    "Tenancy",
+    "Sub-tenancy"
+   ],
+   "refs_per_k": 1.81,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 20
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Sacred Military Constantinian Order of Saint George",
+   "length": 68653,
+   "refs": 35,
+   "inline": {
+    "cn": 9,
+    "full citation": 1,
+    "dubious": 1
+   },
+   "dead": 0,
+   "banners": [
+    "More citations needed",
+    "One source"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.95,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Simeon von Habsburg",
+    "Order of the Civil and Military Merit (Toscana)",
+    "Order of Saint Louis for Civil Merit",
+    "Order of Saint George for Military Merit",
+    "Military Order of Saint George",
+    "Cross of Seniority of Service",
+    "Company of the Hose",
+    "Agostiino Casaroli"
+   ],
+   "score": 19
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Empire of Atlantium",
+   "length": 10831,
+   "refs": 11,
+   "inline": {
+    "cn": 2
+   },
+   "dead": 0,
+   "banners": [
+    "Disputed",
+    "More citations needed",
+    "Primary sources",
+    "Self-published sources"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.67,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 18
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Dositheos (Samaritan)",
+   "length": 12877,
+   "refs": 30,
+   "inline": {
+    "cn": 5
+   },
+   "dead": 0,
+   "banners": [
+    "More citations needed",
+    "Original research",
+    "Primary sources"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.86,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Yusuf ibn Dasi",
+    "Sabuæans",
+    "Sabbæus",
+    "John William Nutt",
+    "Eduard Vilmar"
+   ],
+   "score": 17
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Order of Saint Lazarus (statuted 1910)",
+   "length": 77133,
+   "refs": 99,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 2,
+   "banners": [
+    "Conflict of interest",
+    "More footnotes",
+    "POV"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.22,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Yves de Constancin",
+    "Vicomte de Boisbaudry",
+    "Paul de Poudenx",
+    "Louis François du Mesnil de Maricourt",
+    "Jules Marie d'Anselme de Puisaye",
+    "John Tansky",
+    "François d'Orléans, Count of Dreux",
+    "Foundation Fontilles",
+    "Anselme de la Puisaye",
+    "Alexandre Gallery de la Tremblaye"
+   ],
+   "score": 17
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Pistis Sophia",
+   "length": 28052,
+   "refs": 17,
+   "inline": {
+    "cn": 9
+   },
+   "dead": 0,
+   "banners": [
+    "Original research"
+   ],
+   "unsourced_sections": [
+    "Key figures"
+   ],
+   "refs_per_k": 1.12,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 16
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Marcus (Marcosian)",
+   "length": 3663,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "No footnotes"
+   ],
+   "unsourced_sections": [
+    "Life",
+    "Teachings",
+    "Accusations"
+   ],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Marcus of Memphis"
+   ],
+   "score": 16
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Apocryphon of John",
+   "length": 17672,
+   "refs": 5,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Influence",
+    "Texts",
+    "Summary of the text and its cosmology"
+   ],
+   "refs_per_k": 0.37,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Walter Till"
+   ],
+   "score": 15
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Small Heath",
+   "length": 24178,
+   "refs": 23,
+   "inline": {
+    "when": 1,
+    "cn": 3
+   },
+   "dead": 1,
+   "banners": [],
+   "unsourced_sections": [
+    "Business",
+    "Housing",
+    "Parks and sport"
+   ],
+   "refs_per_k": 1.61,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Ackers Trust"
+   ],
+   "score": 14
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Ladonia (micronation)",
+   "length": 17492,
+   "refs": 20,
+   "inline": {
+    "cn": 1,
+    "who": 1
+   },
+   "dead": 0,
+   "banners": [
+    "Needs update",
+    "Primary sources",
+    "Third-party sources"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.45,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 14
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Wythall",
+   "length": 14750,
+   "refs": 29,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [
+    "More citations needed"
+   ],
+   "unsourced_sections": [
+    "RAF Wythall",
+    "Transport"
+   ],
+   "refs_per_k": 4.57,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 13
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Archontics",
+   "length": 4466,
+   "refs": 3,
+   "inline": {
+    "cn": 5
+   },
+   "dead": 0,
+   "banners": [
+    "More citations needed"
+   ],
+   "unsourced_sections": [
+    "History"
+   ],
+   "refs_per_k": 0.96,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Eutactus"
+   ],
+   "score": 12
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Acts of Thomas",
+   "length": 12925,
+   "refs": 6,
+   "inline": {
+    "cn": 7,
+    "dubious": 1
+   },
+   "dead": 1,
+   "banners": [],
+   "unsourced_sections": [
+    "View of Jesus"
+   ],
+   "refs_per_k": 1.06,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 12
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Theudas (teacher of Valentinus)",
+   "length": 4125,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub",
+    "Unreferenced"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 12
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Colarbasians",
+   "length": 10149,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Analysis"
+   ],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 11
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Monoimus",
+   "length": 6550,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Doctrine"
+   ],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 11
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "tr.wikipedia.org",
+   "title": "Araukanya ve Patagonya Krallığı",
+   "length": 5924,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Dış bağlantılar"
+   ],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [
+    "Micronation"
+   ],
+   "score": 11
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Ophites",
+   "length": 28607,
+   "refs": 8,
+   "inline": {
+    "page needed": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Hippolytus",
+    "Origen"
+   ],
+   "refs_per_k": 0.37,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 10
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gospel of Truth",
+   "length": 15645,
+   "refs": 11,
+   "inline": {
+    "who": 1,
+    "cn": 5
+   },
+   "dead": 0,
+   "banners": [
+    "More footnotes"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.37,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 10
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Catharism",
+   "length": 103341,
+   "refs": 222,
+   "inline": {
+    "when": 1,
+    "cn": 2,
+    "full citation": 1,
+    "who": 2
+   },
+   "dead": 0,
+   "banners": [
+    "Confusing"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.68,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 10
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnosticism and Neoplatonism",
+   "length": 16924,
+   "refs": 12,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [
+    "Original research",
+    "Primary sources"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.99,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 9
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Boris Skossyreff",
+   "length": 42127,
+   "refs": 72,
+   "inline": {
+    "dubious": 3,
+    "when": 1
+   },
+   "dead": 1,
+   "banners": [
+    "Disputed"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 5.26,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Arnau Gonzàlez i Vilalta"
+   ],
+   "score": 9
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "it.wikipedia.org",
+   "title": "Regno di Araucanía e Patagonia",
+   "length": 9111,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Storia",
+    "Monarchi"
+   ],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Malleco"
+   ],
+   "score": 9
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Barbelo",
+   "length": 15472,
+   "refs": 5,
+   "inline": {
+    "page needed": 1
+   },
+   "dead": 0,
+   "banners": [
+    "More footnotes"
+   ],
+   "unsourced_sections": [
+    "Significance"
+   ],
+   "refs_per_k": 0.74,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 8
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Ophite Diagrams",
+   "length": 3920,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 8
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Seleucians",
+   "length": 2625,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [
+    "History"
+   ],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 8
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Alvechurch",
+   "length": 9301,
+   "refs": 11,
+   "inline": {
+    "unreliable source": 1,
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [
+    "More citations needed"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.78,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 8
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnosticism in modern times",
+   "length": 39631,
+   "refs": 69,
+   "inline": {
+    "cn": 6,
+    "when": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.11,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Rosamonde Miller"
+   ],
+   "score": 7
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Marcionism",
+   "length": 47017,
+   "refs": 69,
+   "inline": {
+    "cn": 3,
+    "page needed": 3,
+    "who": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.32,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Judith Margaret Lieu",
+    "Joseph B. Tyson",
+    "Enrico Norelli",
+    "Eduard Lohse",
+    "Dieter T. Roth",
+    "Adversus Marcionem",
+    "Sebastian Moll"
+   ],
+   "score": 7
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Five Trees",
+   "length": 4796,
+   "refs": 6,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [
+    "More citations needed"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.89,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 7
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Sabaoth (Gnosticism)",
+   "length": 3765,
+   "refs": 2,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [
+    "More footnotes"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.81,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 7
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gospel of the Saviour",
+   "length": 6334,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More footnotes"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.43,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 7
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Ogdoad (Gnosticism)",
+   "length": 17256,
+   "refs": 2,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "7 + 1 System"
+   ],
+   "refs_per_k": 0.14,
+   "no_refs_at_all": false,
+   "red_links": [
+    "David Fideler"
+   ],
+   "score": 6
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Basilidians",
+   "length": 28643,
+   "refs": 28,
+   "inline": {
+    "who": 1
+   },
+   "dead": 1,
+   "banners": [
+    "More footnotes"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.33,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 6
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Heracleon",
+   "length": 15091,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Life"
+   ],
+   "refs_per_k": 0.27,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 6
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Simon Magus in popular culture",
+   "length": 10959,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Television",
+    "Painting and sculpture"
+   ],
+   "refs_per_k": 2.03,
+   "no_refs_at_all": false,
+   "red_links": [
+    "The Coins of Judas"
+   ],
+   "score": 6
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "fr.vikidia.org",
+   "title": "Royaume d'Araucanie et de Patagonie",
+   "length": 2376,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Un peu d'histoire ​",
+    "Défense des droits"
+   ],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 6
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnostic church",
+   "length": 497,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 5
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnostic Mass",
+   "length": 461,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 5
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Pleroma",
+   "length": 20439,
+   "refs": 16,
+   "inline": {
+    "better source": 1
+   },
+   "dead": 0,
+   "banners": [
+    "Needs update"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.76,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 5
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Bogomilism",
+   "length": 49261,
+   "refs": 54,
+   "inline": {
+    "cn": 4,
+    "full citation": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.93,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Medieval Bulgarian economy",
+    "L. P. Brockett",
+    "K. Papasov",
+    "J. Meiers",
+    "J. Ivanov",
+    "D. Obolensky",
+    "D. Angelov",
+    "Cioplea",
+    "C. J. Jirecek"
+   ],
+   "score": 5
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Askew Codex",
+   "length": 3481,
+   "refs": 3,
+   "inline": {
+    "clarify": 1
+   },
+   "dead": 0,
+   "banners": [
+    "More citations needed",
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.05,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 5
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Self-styled order",
+   "length": 10956,
+   "refs": 12,
+   "inline": {
+    "cn": 2
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Freemasonry"
+   ],
+   "refs_per_k": 2.4,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Chivalry-Now"
+   ],
+   "score": 5
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Astati",
+   "length": 581,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 5
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Shabuhragan",
+   "length": 5951,
+   "refs": 6,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [
+    "More footnotes"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.8,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Shamim Bahar",
+    "Saeed Aghighi",
+    "Puxi Fushou Palace",
+    "Parviz Eslampour",
+    "Mohsen Yalfani",
+    "Manouchehr Sheybani",
+    "Leshan Temple",
+    "Hormoz Alipour",
+    "Flying Road Pagoda",
+    "Amrollah Abjadian",
+    "Aboutorab Khosravi"
+   ],
+   "score": 5
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "League of Mercy",
+   "length": 17687,
+   "refs": 27,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [
+    "Conflict of interest"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.8,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 5
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Vilatte orders",
+   "length": 34913,
+   "refs": 31,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [
+    "Conflict of interest"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.98,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 5
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Hawkesley",
+   "length": 2479,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 5
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Basilides",
+   "length": 30212,
+   "refs": 92,
+   "inline": {
+    "cn": 4
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.07,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Valentinianism",
+   "length": 47605,
+   "refs": 87,
+   "inline": {
+    "cn": 2,
+    "failed verification": 1,
+    "clarify": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.0,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Theodotus the Gnostic"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Demiurge",
+   "length": 44197,
+   "refs": 57,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Etymology"
+   ],
+   "refs_per_k": 2.3,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Richard Teschner"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Sarkic",
+   "length": 6472,
+   "refs": 13,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More citations needed",
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 7.58,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Divine spark",
+   "length": 4586,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Lead too short"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.78,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Divine embodiment"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Pneumatic (Gnosticism)",
+   "length": 4717,
+   "refs": 1,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.38,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Abraxas",
+   "length": 50662,
+   "refs": 57,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More citations needed (section)"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.23,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Sablo"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Setheus",
+   "length": 2772,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More citations needed",
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.44,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Violet Macdermot",
+    "Sixth Heaven"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Marcosians",
+   "length": 8448,
+   "refs": 2,
+   "inline": {
+    "full citation": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.38,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Perates",
+   "length": 11549,
+   "refs": 11,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More footnotes"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.16,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Nicolaism",
+   "length": 29822,
+   "refs": 34,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Confusing"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.24,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Quqites",
+   "length": 2758,
+   "refs": 2,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More citations needed",
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.29,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnostic Church of France",
+   "length": 7844,
+   "refs": 7,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Église Gnostique, Ecclesia Gnostica Catholica, and Ecclesia Gnostica Universalis"
+   ],
+   "refs_per_k": 1.5,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Léon Champrenaud",
+    "Lucien Chamuel"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Book of the Secret Supper",
+   "length": 6746,
+   "refs": 4,
+   "inline": {
+    "cn": 4
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.9,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Rethinking \"Gnosticism\"",
+   "length": 2296,
+   "refs": 2,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Primary sources",
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.4,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Einar Thomassen",
+   "length": 2940,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More footnotes",
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.98,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Bønes"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Guy Stair Sainty",
+   "length": 14269,
+   "refs": 17,
+   "inline": {
+    "cn": 4
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.66,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Rafal Heydel-Mankoo"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Hollywood, Worcestershire",
+   "length": 10161,
+   "refs": 19,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Geography"
+   ],
+   "refs_per_k": 4.69,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Wythall railway station",
+   "length": 4751,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More citations needed"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.71,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Mani (prophet)",
+   "length": 36226,
+   "refs": 46,
+   "inline": {
+    "clarify": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Works"
+   ],
+   "refs_per_k": 2.91,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Mobedh",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Seduction of the Archons (Manichaeism)",
+   "length": 6783,
+   "refs": 10,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Notability"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.55,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 4
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Rowney Green",
+   "length": 3893,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "More citations needed",
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.31,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 4
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Naassenes",
+   "length": 13996,
+   "refs": 18,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.97,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Sethianism",
+   "length": 20742,
+   "refs": 33,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.15,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Mandaeism",
+   "length": 105864,
+   "refs": 217,
+   "inline": {
+    "dubious": 1,
+    "clarify": 1,
+    "better source": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.53,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Tripartite Tractate",
+   "length": 14118,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.48,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Treatise on the Resurrection",
+   "length": 8838,
+   "refs": 16,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Background"
+   ],
+   "refs_per_k": 2.64,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Bruce Codex",
+   "length": 6292,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.21,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Möritz Gotthilf Schwartze"
+   ],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Letter to Flora",
+   "length": 5463,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Literary form"
+   ],
+   "refs_per_k": 0.75,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Valentinus (Gnostic)",
+   "length": 25361,
+   "refs": 33,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.53,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Tidah",
+    "M. T. Riley"
+   ],
+   "score": 3
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Kingdom of Araucanía and Patagonia",
+   "length": 16529,
+   "refs": 33,
+   "inline": {
+    "cn": 3
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.94,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Rey (2017 film)",
+    "Parliament of Quillín (1647)",
+    "Parliament of Paicaví (1612)"
+   ],
+   "score": 3
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Principality of Hutt River",
+   "length": 54872,
+   "refs": 69,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 2,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.86,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Kingdom of Redonda",
+   "length": 34687,
+   "refs": 62,
+   "inline": {
+    "cn": 2,
+    "clarify": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.02,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Giuseppe Garbarino"
+   ],
+   "score": 3
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Thomas Anson, 1st Viscount Anson",
+   "length": 9551,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Background and career"
+   ],
+   "refs_per_k": 2.22,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Naassene Fragment",
+   "length": 9165,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "Background"
+   ],
+   "refs_per_k": 0.57,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "St Mary's Church, Wythall",
+   "length": 3963,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [
+    "History"
+   ],
+   "refs_per_k": 2.09,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 3
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gospel of Philip",
+   "length": 23353,
+   "refs": 28,
+   "inline": {
+    "OR": 1,
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.08,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Wesley W. Isenberg",
+    "Martha Lee Turner"
+   ],
+   "score": 2
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Tatian",
+   "length": 20851,
+   "refs": 18,
+   "inline": {
+    "cn": 2
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.29,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 2
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Georg Friedrich Prinz von Preussen",
+   "length": 19903,
+   "refs": 30,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 1,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.05,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 2
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Docetism",
+   "length": 20525,
+   "refs": 53,
+   "inline": {},
+   "dead": 2,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 8.46,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 2
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "List of Mandaic manuscripts",
+   "length": 81707,
+   "refs": 90,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 1,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 12.28,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Svend Aage Pallis",
+    "Oriental MS 6593",
+    "Oriental MS 6592",
+    "Oriental MS 1236",
+    "Jules-Antoine Taschereau",
+    "Huntington MS 71",
+    "Ginza Rabba, British Library, Add. 23601",
+    "Ginza Rabba, British Library, Add. 23600",
+    "Ginza Rabba, British Library, Add. 23599"
+   ],
+   "score": 2
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Self-proclaimed monarchy",
+   "length": 26300,
+   "refs": 52,
+   "inline": {
+    "failed verification": 1,
+    "full citation": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.02,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Kasai (region)",
+    "Heavenly Gate Society"
+   ],
+   "score": 2
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Autogenes",
+   "length": 1457,
+   "refs": 3,
+   "inline": {
+    "clarify": 1
+   },
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 5.65,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Carpocrates",
+   "length": 12056,
+   "refs": 8,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.26,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Simon Magus",
+   "length": 30546,
+   "refs": 41,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.48,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Nag Hammadi library",
+   "length": 39317,
+   "refs": 34,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.87,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Alexander Böhlig",
+    "Aleksandr Leonovich Khosroev"
+   ],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "List of Gnostic sects",
+   "length": 5739,
+   "refs": 17,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 53.46,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Lucianists",
+    "Levitics",
+    "Cleobians"
+   ],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Encratites",
+   "length": 5244,
+   "refs": 12,
+   "inline": {
+    "which": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.1,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Severus (Encratite)",
+    "Saccophori"
+   ],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Ecclesia Gnostica Catholica",
+   "length": 16421,
+   "refs": 17,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.26,
+   "no_refs_at_all": false,
+   "red_links": [
+    "One Star in Sight",
+    "Liber Trigrammaton"
+   ],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Johannite Church",
+   "length": 1738,
+   "refs": 2,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.93,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Sophia of Jesus Christ",
+   "length": 4424,
+   "refs": 4,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.7,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Prayer of the Apostle Paul",
+   "length": 4564,
+   "refs": 4,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.29,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Hymn of the Pearl",
+   "length": 9129,
+   "refs": 5,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.93,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Philippe Boiry",
+   "length": 7419,
+   "refs": 13,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.15,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Michel Roger Lafosse",
+   "length": 12017,
+   "refs": 13,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.88,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Ghassanids",
+   "length": 43636,
+   "refs": 78,
+   "inline": {},
+   "dead": 1,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.95,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Jabalah I ibn al-Harith I",
+    "Brian Ulrich (historian)",
+    "Al-Harith I ibn Tha'labah",
+    "Abu Mushir al-Ghassani"
+   ],
+   "score": 1
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Principality of Sealand",
+   "length": 42324,
+   "refs": 53,
+   "inline": {},
+   "dead": 1,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.98,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Grand Duchy of Avram",
+   "length": 6241,
+   "refs": 6,
+   "inline": {
+    "when": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.96,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "George Anson (politician, born 1731)",
+   "length": 6045,
+   "refs": 2,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.37,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gospel of Judas",
+   "length": 48824,
+   "refs": 80,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.98,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gospel of Eve",
+   "length": 4162,
+   "refs": 5,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.59,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Bardaisan",
+   "length": 28420,
+   "refs": 67,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.95,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Buddhism and Gnosticism",
+   "length": 12125,
+   "refs": 29,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.89,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Personification of wisdom",
+   "length": 8357,
+   "refs": 10,
+   "inline": {
+    "cn": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.2,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Chinese Manichaeism",
+   "length": 22290,
+   "refs": 20,
+   "inline": {
+    "better source": 1
+   },
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.73,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Luminary (Gnosticism)",
+   "length": 4955,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.47,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Borborites",
+   "length": 13894,
+   "refs": 13,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.55,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Hypsiphrone",
+   "length": 4289,
+   "refs": 10,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 6.3,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Thomasines",
+   "length": 18331,
+   "refs": 30,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.83,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Proto-Gnosticism",
+   "length": 8646,
+   "refs": 21,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 26.22,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Pseudo-Gnosticism",
+   "length": 1769,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.72,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnostic Society",
+   "length": 2613,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 7.31,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Jules Doinel",
+   "length": 5864,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.21,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Zostrianos",
+   "length": 19048,
+   "refs": 10,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.7,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Allogenes",
+   "length": 14751,
+   "refs": 11,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.05,
+   "no_refs_at_all": false,
+   "red_links": [
+    "The Temptation of Allogenes"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Trimorphic Protennoia",
+   "length": 6698,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.26,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Ecclesia Gnostica",
+   "length": 19769,
+   "refs": 19,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.86,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Richard Duc de Palatine"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Cainites",
+   "length": 7485,
+   "refs": 14,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 6.94,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Seven Sermons to the Dead",
+   "length": 5766,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.58,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "The Thunder, Perfect Mind",
+   "length": 11522,
+   "refs": 13,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.22,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Hypostasis of the Archons",
+   "length": 40404,
+   "refs": 210,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 8.81,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "On the Origin of the World",
+   "length": 8708,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.9,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Holy Book of the Great Invisible Spirit",
+   "length": 9010,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.74,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Yaldabaoth",
+   "length": 52005,
+   "refs": 40,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.46,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Simone Pétrement",
+    "Alfred Adam (theologian)"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Archon (Gnosticism)",
+   "length": 23777,
+   "refs": 36,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.79,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Syntagma of Hippolytus",
+   "length": 5172,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.29,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnosis",
+   "length": 30418,
+   "refs": 47,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.37,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Monad (Gnosticism)",
+   "length": 5441,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.75,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Kenoma",
+   "length": 7518,
+   "refs": 11,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.57,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Samael",
+   "length": 25887,
+   "refs": 34,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.91,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Norea",
+   "length": 6684,
+   "refs": 16,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.86,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Astaphaios",
+   "length": 1708,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.19,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Astanphaeus",
+   "length": 4240,
+   "refs": 10,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 11.4,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Yao (Gnosticism)",
+   "length": 2023,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 10.57,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Kalyptos",
+   "length": 1018,
+   "refs": 2,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.83,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Protophanes",
+   "length": 1000,
+   "refs": 2,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.69,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Youel (Gnosticism)",
+   "length": 1004,
+   "refs": 2,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.39,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Micheus, Michar, and Mnesinous",
+   "length": 1619,
+   "refs": 2,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.49,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Yesseus Mazareus Yessedekeus",
+   "length": 3716,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.88,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Simonians",
+   "length": 19722,
+   "refs": 30,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.18,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Carpocratians",
+   "length": 12734,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.57,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Elcesaites",
+   "length": 14155,
+   "refs": 18,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.45,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Cerdonians",
+   "length": 1564,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 0.88,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Antitactae",
+   "length": 2307,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.49,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Prodicians"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Valesians",
+   "length": 2115,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.11,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Synod of Achaia"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Stratiotici",
+   "length": 4281,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.68,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Jean Doresse"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Marcianists",
+   "length": 3277,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.8,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Lampetius",
+    "John of Chalcedon",
+    "Athanasius of Isauria"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Kentaeans",
+   "length": 5082,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.74,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Ecclesia Pistis Sophia",
+   "length": 3832,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 6.17,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gospel of Thomas",
+   "length": 90580,
+   "refs": 291,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 7.53,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Johannes Leipoldt",
+    "Jean Doresse",
+    "Ismo Dunderberg",
+    "Antti Marjanen"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Apocalypse of Adam",
+   "length": 7197,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.76,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Three Steles of Seth",
+   "length": 9517,
+   "refs": 14,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.98,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Marsanes",
+   "length": 7966,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.88,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Thought of Norea",
+   "length": 11033,
+   "refs": 44,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 6.37,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Melchizedek (text)",
+   "length": 4073,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.48,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Second Treatise of the Great Seth",
+   "length": 16346,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.63,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Paraphrase of Shem",
+   "length": 9585,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.64,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Epistle of Eugnostos",
+   "length": 8340,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.23,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Valentinian Exposition",
+   "length": 7950,
+   "refs": 9,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.57,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Interpretation of Knowledge",
+   "length": 6020,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.58,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Exegesis on the Soul",
+   "length": 8342,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.57,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Divine embodiment"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Testimony of Truth",
+   "length": 20701,
+   "refs": 80,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 9.67,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Apocryphon of James",
+   "length": 7090,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.29,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Book of Thomas the Contender",
+   "length": 7231,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.43,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Dialogue of the Saviour",
+   "length": 5992,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.21,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "First Apocalypse of James",
+   "length": 8224,
+   "refs": 9,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.82,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Second Apocalypse of James",
+   "length": 7197,
+   "refs": 12,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.22,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnostic Apocalypse of Peter",
+   "length": 31636,
+   "refs": 61,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.68,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Alexander Böhlig"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Letter of Peter to Philip",
+   "length": 26556,
+   "refs": 28,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.17,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Hans–Gebhard Bethge"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Acts of Peter and the Twelve",
+   "length": 14096,
+   "refs": 50,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 7.45,
+   "no_refs_at_all": false,
+   "red_links": [
+    "István Czachesz"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Teachings of Silvanus",
+   "length": 8187,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.8,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Sentences of Sextus",
+   "length": 5354,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.99,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Authoritative Discourse",
+   "length": 19945,
+   "refs": 86,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 10.32,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Concept of Our Great Power",
+   "length": 6752,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.95,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "The Discourse on the Eighth and Ninth",
+   "length": 4785,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 6.52,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Prayer of Thanksgiving",
+   "length": 4088,
+   "refs": 9,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.4,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Asclepius (treatise)",
+   "length": 15325,
+   "refs": 25,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 12.59,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Nag Hammadi Codex II",
+   "length": 5637,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.54,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Nag Hammadi Codex XIII",
+   "length": 6197,
+   "refs": 12,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.22,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Nag Hammadi Codex VI"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "List of Gnostic texts",
+   "length": 10380,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.29,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Berlin Codex",
+   "length": 5751,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.44,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Codex Tchacos",
+   "length": 6948,
+   "refs": 8,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.09,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Waitt Institute for Historical Discovery"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Books of Jeu",
+   "length": 6203,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.25,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Untitled Text",
+   "length": 11182,
+   "refs": 23,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.01,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Coptic Apocalypse of Paul",
+   "length": 17693,
+   "refs": 34,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.3,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Descent of Mary",
+   "length": 2105,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.89,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Book of Elchasai",
+   "length": 7284,
+   "refs": 16,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.59,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Apocryphon",
+   "length": 1998,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.68,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Apocryphon of the Ten Tribes"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Marcion of Sinope",
+   "length": 28575,
+   "refs": 42,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.2,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Heikki Räisänen"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Cerinthus",
+   "length": 19162,
+   "refs": 33,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.31,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Saturninus of Antioch",
+   "length": 6033,
+   "refs": 12,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.23,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Saturnians (gnostic sect)"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Menander (Gnostic)",
+   "length": 4662,
+   "refs": 8,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.89,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Power of God",
+    "Cappareteia"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Ptolemy (Gnostic)",
+   "length": 4031,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.61,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Florinus (Gnostic)",
+   "length": 2256,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.84,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Axionicus of Antioch",
+   "length": 3163,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.78,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Apelles (Gnostic)",
+   "length": 10694,
+   "refs": 21,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.83,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Philip Smith (classicist)"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Epiphanes (Gnostic)",
+   "length": 4613,
+   "refs": 8,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.67,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Epiphanes (deity)"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Marcellina (Gnostic)",
+   "length": 20589,
+   "refs": 83,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 6.28,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Justin (Gnostic)",
+   "length": 5437,
+   "refs": 8,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.04,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Alcibiades of Apamea",
+   "length": 2259,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.0,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Elkasai",
+   "length": 2268,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.13,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Leucius Charinus",
+   "length": 9194,
+   "refs": 10,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.88,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Evodius of Uzalis"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Nag Hammadi and Manichaean Studies",
+   "length": 26034,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.73,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Frédéric Luz",
+   "length": 9782,
+   "refs": 16,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.42,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Orélie-Antoine de Tounens",
+   "length": 14293,
+   "refs": 18,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.18,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "International Commission for Orders of Chivalry",
+   "length": 10694,
+   "refs": 14,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.97,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Royal Yugoslavian Order of Saint John",
+    "Royal Yugoslav Order of Saint John",
+    "Pier Felice degli Uberti",
+    "Order of Saint John of Jerusalem, Knights Hospitaller"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Sovereign Military Order of the Temple of Jerusalem",
+   "length": 6098,
+   "refs": 16,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.98,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Order of Saint Lazarus",
+   "length": 20853,
+   "refs": 21,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.97,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Order of Christ (Papal)",
+    "Moinetre",
+    "Belhacem",
+    "Almanach Royal"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Principality of Seborga",
+   "length": 18546,
+   "refs": 25,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.66,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Prince-Abbot Aicardo"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Dominion of Melchizedek",
+   "length": 26201,
+   "refs": 39,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.72,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Attempts to claim Bir Tawil as a sovereign state",
+   "length": 10696,
+   "refs": 12,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.86,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Earlswood, Warwickshire",
+   "length": 5446,
+   "refs": 11,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.9,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Blythe Valley"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Earlswood Lakes",
+   "length": 12665,
+   "refs": 13,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.71,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Major's Green",
+   "length": 6438,
+   "refs": 12,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.79,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Tidbury Green",
+   "length": 2426,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.94,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Earlswood railway station (West Midlands)",
+   "length": 4783,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.48,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Bromsgrove District",
+   "length": 27346,
+   "refs": 50,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 7.87,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Bromsgrove Rural District"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Draft:Clowes Wood and New Fallings Coppice",
+   "length": 3952,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.82,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Sir Francis Ford, 1st Baronet",
+   "length": 10978,
+   "refs": 13,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.68,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "St Clair-Ford baronets",
+   "length": 5073,
+   "refs": 15,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 14.88,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Sir Robin Sam St Clair-Ford, 9th Baronet",
+    "Sir James Anson St Clair-Ford, 7th Baronet",
+    "Sir Francis John Ford, 3rd Baronet",
+    "Sir Francis Ford, 2nd Baronet",
+    "Sir Francis Colville Ford, 4th Baronet",
+    "Sir Colin Anson St Clair-Ford, 8th Baronet",
+    "Sir Aubrey St Clair-Ford, 6th Baronet",
+    "Sir (Francis Charles) Rupert Ford, 5th Baronet",
+    "Sam St Clair-Ford"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Sir Francis Ford's Children Giving a Coin to a Beggar Boy",
+   "length": 2363,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.33,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Sophia Chichester",
+   "length": 9089,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.25,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Georgiana Welch",
+   "length": 5676,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.72,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "John Colville, 9th Lord Colville of Culross",
+   "length": 6778,
+   "refs": 12,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.13,
+   "no_refs_at_all": false,
+   "red_links": [
+    "John Colville, 8th Lord Colville of Culross"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gospel of Perfection",
+   "length": 3367,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 4.02,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Five Seals",
+   "length": 4968,
+   "refs": 3,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.36,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Magarites",
+   "length": 3842,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.72,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Paulicianism",
+   "length": 37739,
+   "refs": 50,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.52,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Bogomil (priest)",
+   "length": 3418,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.73,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Father of Greatness",
+   "length": 6414,
+   "refs": 9,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.32,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Prince of Darkness (Manichaeism)",
+   "length": 3833,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.85,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Arzhang",
+   "length": 12702,
+   "refs": 11,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.35,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Fundamental Epistle",
+   "length": 2155,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 1.13,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Cologne Mani-Codex",
+   "length": 5087,
+   "refs": 6,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.95,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda",
+    "Albert Henrichs"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Hegemonius",
+   "length": 3084,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.41,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Puxi Fushou Palace",
+    "Leshan Temple",
+    "Flying Road Pagoda"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Ginza Rabba",
+   "length": 34430,
+   "refs": 49,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.68,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Hayyi Rabbi",
+   "length": 10271,
+   "refs": 14,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 7.37,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Deus Pater"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Romana Didulo",
+   "length": 48159,
+   "refs": 61,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.74,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Peter Fitzek",
+   "length": 11181,
+   "refs": 18,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.81,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Friedrich Maik",
+   "length": 6474,
+   "refs": 10,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.96,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Jonas Lauwiner",
+   "length": 12738,
+   "refs": 23,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 6.56,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Travis McHenry",
+   "length": 12177,
+   "refs": 24,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 7.25,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Noah Musingku",
+   "length": 15264,
+   "refs": 25,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.91,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Kingdom of Tavolara",
+   "length": 5931,
+   "refs": 11,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 4.56,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Bertoleoni family",
+   "length": 17089,
+   "refs": 33,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.39,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Capo Testa"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Leonard Casley",
+   "length": 18199,
+   "refs": 28,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 6.97,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Roy Bates",
+   "length": 14000,
+   "refs": 17,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.68,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Bernard-Raymond Fabré-Palaprat",
+   "length": 13967,
+   "refs": 24,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.81,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Larmenius Charter",
+   "length": 4252,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.53,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Johannes Marcus Larmenius"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Neo-Templarism",
+   "length": 34968,
+   "refs": 204,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 13.13,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Ordo Sancti Stanislai",
+   "length": 18762,
+   "refs": 22,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.16,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Waldemar Wilk",
+    "Jan Zbigniew Potocki"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Scottish Knights Templar",
+   "length": 21427,
+   "refs": 19,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.76,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Daniel Clausen"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "en.wikipedia.org",
+   "title": "Sovereign Military and Hospitaller Order of Saint John of Jerusalem, Oecumenical Knights of Malta",
+   "length": 6909,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.93,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Transport Museum Wythall",
+   "length": 4350,
+   "refs": 5,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.91,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Woodrush High School",
+   "length": 7543,
+   "refs": 9,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 3.02,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Whitlocks End railway station",
+   "length": 5815,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.02,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Beoley",
+   "length": 16326,
+   "refs": 26,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.67,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Hopwood, Worcestershire",
+   "length": 1854,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 2.01,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Holt End, Worcestershire",
+   "length": 2177,
+   "refs": 2,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.81,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "en.wikipedia.org",
+   "title": "Walker's Heath",
+   "length": 2333,
+   "refs": 4,
+   "inline": {},
+   "dead": 0,
+   "banners": [
+    "Stub"
+   ],
+   "unsourced_sections": [],
+   "refs_per_k": 3.62,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "es.wikipedia.org",
+   "title": "Reino de la Araucanía y la Patagonia",
+   "length": 45214,
+   "refs": 54,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.29,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Rey de la Araucania y la Patagonia",
+    "Facundo Jones Huala",
+    "Constitución del Reino de la Araucanía",
+    "Auspice Stella"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Local",
+   "wiki": "es.wikipedia.org",
+   "title": "Wythall",
+   "length": 1237,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.65,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "de.wikipedia.org",
+   "title": "Königreich von Araukanien und Patagonien",
+   "length": 7450,
+   "refs": 10,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 2.09,
+   "no_refs_at_all": false,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "pt.wikipedia.org",
+   "title": "Reino da Araucânia e Patagônia",
+   "length": 13225,
+   "refs": 7,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 1.18,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Tratado de Killen",
+    "Rei da Araucânia e Patagônia",
+    "Ordem da Rainha Laura Teresa",
+    "Ordem da Estrela do Sul",
+    "Ordem da Coroa de Aço",
+    "Ocupação da Araucania",
+    "Brasão do Reino da Araucania e Patagônia",
+    "Bandeira do Reino Araucania e Patagônia",
+    "Araucanização da Patagônia"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "sv.wikipedia.org",
+   "title": "Araukanien och Patagonien",
+   "length": 3890,
+   "refs": 1,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.53,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Araukanien",
+    "Antoine de Tounens"
+   ],
+   "score": 0
+  },
+  {
+   "tab": "Royalty",
+   "wiki": "fr.wikipedia.org",
+   "title": "Royaume d'Araucanie et de Patagonie",
+   "length": 72313,
+   "refs": 110,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 5.25,
+   "no_refs_at_all": false,
+   "red_links": [
+    "Tony Nader",
+    "Sultanat de M'Simbati",
+    "Saint-Empire de la Réunion",
+    "Royaume de Lovely",
+    "Principauté de Snake Hill",
+    "Principauté d'Aigues-Mortes",
+    "Paul Delprat",
+    "Leif Elggren",
+    "La Película del rey",
+    "Jonathan Lambert (1810)",
+    "How to Start Your Own Country",
+    "Georges Campana",
+    "Ewert Ljusberg",
+    "Elgaland-Vargaland",
+    "Dennis Wardlow"
+   ],
+   "score": 0
+  }
+ ],
+ "red_links": [
+  {
+   "title": "Flying Road Pagoda",
+   "count": 14,
+   "linked_from": [
+    "Archon (Gnosticism)",
+    "Arzhang",
+    "Astati",
+    "Chinese Manichaeism",
+    "Cologne Mani-Codex",
+    "Father of Greatness",
+    "Fundamental Epistle",
+    "Hegemonius",
+    "Mani (prophet)",
+    "Manichaeism",
+    "Nag Hammadi and Manichaean Studies",
+    "Prince of Darkness (Manichaeism)",
+    "Seduction of the Archons (Manichaeism)",
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Puxi Fushou Palace",
+   "count": 14,
+   "linked_from": [
+    "Archon (Gnosticism)",
+    "Arzhang",
+    "Astati",
+    "Chinese Manichaeism",
+    "Cologne Mani-Codex",
+    "Father of Greatness",
+    "Fundamental Epistle",
+    "Hegemonius",
+    "Mani (prophet)",
+    "Manichaeism",
+    "Nag Hammadi and Manichaean Studies",
+    "Prince of Darkness (Manichaeism)",
+    "Seduction of the Archons (Manichaeism)",
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Leshan Temple",
+   "count": 14,
+   "linked_from": [
+    "Archon (Gnosticism)",
+    "Arzhang",
+    "Astati",
+    "Chinese Manichaeism",
+    "Cologne Mani-Codex",
+    "Father of Greatness",
+    "Fundamental Epistle",
+    "Hegemonius",
+    "Mani (prophet)",
+    "Manichaeism",
+    "Nag Hammadi and Manichaean Studies",
+    "Prince of Darkness (Manichaeism)",
+    "Seduction of the Archons (Manichaeism)",
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Divine embodiment",
+   "count": 4,
+   "linked_from": [
+    "Divine spark",
+    "Exegesis on the Soul",
+    "Gnosticism"
+   ]
+  },
+  {
+   "title": "Simone Pétrement",
+   "count": 3,
+   "linked_from": [
+    "Gnosticism",
+    "Yaldabaoth"
+   ]
+  },
+  {
+   "title": "Ernest Anton Lewald",
+   "count": 2,
+   "linked_from": [
+    "Gnosticism"
+   ]
+  },
+  {
+   "title": "Religious marketplace",
+   "count": 2,
+   "linked_from": [
+    "Gnosticism"
+   ]
+  },
+  {
+   "title": "Alexander Böhlig",
+   "count": 2,
+   "linked_from": [
+    "Gnostic Apocalypse of Peter",
+    "Nag Hammadi library"
+   ]
+  },
+  {
+   "title": "Jean Doresse",
+   "count": 2,
+   "linked_from": [
+    "Gospel of Thomas",
+    "Stratiotici"
+   ]
+  },
+  {
+   "title": "Syzygy (gnosticism)",
+   "count": 1,
+   "linked_from": [
+    "Sophia (Gnosticism)"
+   ]
+  },
+  {
+   "title": "Frank Reynolds (academic)",
+   "count": 1,
+   "linked_from": [
+    "Manichaeism"
+   ]
+  },
+  {
+   "title": "Simeon von Habsburg",
+   "count": 1,
+   "linked_from": [
+    "Sacred Military Constantinian Order of Saint George"
+   ]
+  },
+  {
+   "title": "Order of the Civil and Military Merit (Toscana)",
+   "count": 1,
+   "linked_from": [
+    "Sacred Military Constantinian Order of Saint George"
+   ]
+  },
+  {
+   "title": "Order of Saint Louis for Civil Merit",
+   "count": 1,
+   "linked_from": [
+    "Sacred Military Constantinian Order of Saint George"
+   ]
+  },
+  {
+   "title": "Order of Saint George for Military Merit",
+   "count": 1,
+   "linked_from": [
+    "Sacred Military Constantinian Order of Saint George"
+   ]
+  },
+  {
+   "title": "Military Order of Saint George",
+   "count": 1,
+   "linked_from": [
+    "Sacred Military Constantinian Order of Saint George"
+   ]
+  },
+  {
+   "title": "Cross of Seniority of Service",
+   "count": 1,
+   "linked_from": [
+    "Sacred Military Constantinian Order of Saint George"
+   ]
+  },
+  {
+   "title": "Company of the Hose",
+   "count": 1,
+   "linked_from": [
+    "Sacred Military Constantinian Order of Saint George"
+   ]
+  },
+  {
+   "title": "Agostiino Casaroli",
+   "count": 1,
+   "linked_from": [
+    "Sacred Military Constantinian Order of Saint George"
+   ]
+  },
+  {
+   "title": "Yusuf ibn Dasi",
+   "count": 1,
+   "linked_from": [
+    "Dositheos (Samaritan)"
+   ]
+  },
+  {
+   "title": "Sabuæans",
+   "count": 1,
+   "linked_from": [
+    "Dositheos (Samaritan)"
+   ]
+  },
+  {
+   "title": "Sabbæus",
+   "count": 1,
+   "linked_from": [
+    "Dositheos (Samaritan)"
+   ]
+  },
+  {
+   "title": "John William Nutt",
+   "count": 1,
+   "linked_from": [
+    "Dositheos (Samaritan)"
+   ]
+  },
+  {
+   "title": "Eduard Vilmar",
+   "count": 1,
+   "linked_from": [
+    "Dositheos (Samaritan)"
+   ]
+  },
+  {
+   "title": "Yves de Constancin",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "Vicomte de Boisbaudry",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "Paul de Poudenx",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "Louis François du Mesnil de Maricourt",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "Jules Marie d'Anselme de Puisaye",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "John Tansky",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "François d'Orléans, Count of Dreux",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "Foundation Fontilles",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "Anselme de la Puisaye",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "Alexandre Gallery de la Tremblaye",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus (statuted 1910)"
+   ]
+  },
+  {
+   "title": "Marcus of Memphis",
+   "count": 1,
+   "linked_from": [
+    "Marcus (Marcosian)"
+   ]
+  },
+  {
+   "title": "Walter Till",
+   "count": 1,
+   "linked_from": [
+    "Apocryphon of John"
+   ]
+  },
+  {
+   "title": "Ackers Trust",
+   "count": 1,
+   "linked_from": [
+    "Small Heath"
+   ]
+  },
+  {
+   "title": "Eutactus",
+   "count": 1,
+   "linked_from": [
+    "Archontics"
+   ]
+  },
+  {
+   "title": "Micronation",
+   "count": 1,
+   "linked_from": [
+    "Araukanya ve Patagonya Krallığı"
+   ]
+  },
+  {
+   "title": "Arnau Gonzàlez i Vilalta",
+   "count": 1,
+   "linked_from": [
+    "Boris Skossyreff"
+   ]
+  },
+  {
+   "title": "Malleco",
+   "count": 1,
+   "linked_from": [
+    "Regno di Araucanía e Patagonia"
+   ]
+  },
+  {
+   "title": "Rosamonde Miller",
+   "count": 1,
+   "linked_from": [
+    "Gnosticism in modern times"
+   ]
+  },
+  {
+   "title": "Judith Margaret Lieu",
+   "count": 1,
+   "linked_from": [
+    "Marcionism"
+   ]
+  },
+  {
+   "title": "Joseph B. Tyson",
+   "count": 1,
+   "linked_from": [
+    "Marcionism"
+   ]
+  },
+  {
+   "title": "Enrico Norelli",
+   "count": 1,
+   "linked_from": [
+    "Marcionism"
+   ]
+  },
+  {
+   "title": "Eduard Lohse",
+   "count": 1,
+   "linked_from": [
+    "Marcionism"
+   ]
+  },
+  {
+   "title": "Dieter T. Roth",
+   "count": 1,
+   "linked_from": [
+    "Marcionism"
+   ]
+  },
+  {
+   "title": "Adversus Marcionem",
+   "count": 1,
+   "linked_from": [
+    "Marcionism"
+   ]
+  },
+  {
+   "title": "Sebastian Moll",
+   "count": 1,
+   "linked_from": [
+    "Marcionism"
+   ]
+  },
+  {
+   "title": "David Fideler",
+   "count": 1,
+   "linked_from": [
+    "Ogdoad (Gnosticism)"
+   ]
+  },
+  {
+   "title": "The Coins of Judas",
+   "count": 1,
+   "linked_from": [
+    "Simon Magus in popular culture"
+   ]
+  },
+  {
+   "title": "Medieval Bulgarian economy",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "L. P. Brockett",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "K. Papasov",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "J. Meiers",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "J. Ivanov",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "D. Obolensky",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "D. Angelov",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "Cioplea",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "C. J. Jirecek",
+   "count": 1,
+   "linked_from": [
+    "Bogomilism"
+   ]
+  },
+  {
+   "title": "Chivalry-Now",
+   "count": 1,
+   "linked_from": [
+    "Self-styled order"
+   ]
+  },
+  {
+   "title": "Shamim Bahar",
+   "count": 1,
+   "linked_from": [
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Saeed Aghighi",
+   "count": 1,
+   "linked_from": [
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Parviz Eslampour",
+   "count": 1,
+   "linked_from": [
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Mohsen Yalfani",
+   "count": 1,
+   "linked_from": [
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Manouchehr Sheybani",
+   "count": 1,
+   "linked_from": [
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Hormoz Alipour",
+   "count": 1,
+   "linked_from": [
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Amrollah Abjadian",
+   "count": 1,
+   "linked_from": [
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Aboutorab Khosravi",
+   "count": 1,
+   "linked_from": [
+    "Shabuhragan"
+   ]
+  },
+  {
+   "title": "Theodotus the Gnostic",
+   "count": 1,
+   "linked_from": [
+    "Valentinianism"
+   ]
+  },
+  {
+   "title": "Richard Teschner",
+   "count": 1,
+   "linked_from": [
+    "Demiurge"
+   ]
+  },
+  {
+   "title": "Sablo",
+   "count": 1,
+   "linked_from": [
+    "Abraxas"
+   ]
+  },
+  {
+   "title": "Violet Macdermot",
+   "count": 1,
+   "linked_from": [
+    "Setheus"
+   ]
+  },
+  {
+   "title": "Sixth Heaven",
+   "count": 1,
+   "linked_from": [
+    "Setheus"
+   ]
+  },
+  {
+   "title": "Léon Champrenaud",
+   "count": 1,
+   "linked_from": [
+    "Gnostic Church of France"
+   ]
+  },
+  {
+   "title": "Lucien Chamuel",
+   "count": 1,
+   "linked_from": [
+    "Gnostic Church of France"
+   ]
+  },
+  {
+   "title": "Bønes",
+   "count": 1,
+   "linked_from": [
+    "Einar Thomassen"
+   ]
+  },
+  {
+   "title": "Rafal Heydel-Mankoo",
+   "count": 1,
+   "linked_from": [
+    "Guy Stair Sainty"
+   ]
+  },
+  {
+   "title": "Mobedh",
+   "count": 1,
+   "linked_from": [
+    "Mani (prophet)"
+   ]
+  },
+  {
+   "title": "Möritz Gotthilf Schwartze",
+   "count": 1,
+   "linked_from": [
+    "Bruce Codex"
+   ]
+  },
+  {
+   "title": "Tidah",
+   "count": 1,
+   "linked_from": [
+    "Valentinus (Gnostic)"
+   ]
+  },
+  {
+   "title": "M. T. Riley",
+   "count": 1,
+   "linked_from": [
+    "Valentinus (Gnostic)"
+   ]
+  },
+  {
+   "title": "Rey (2017 film)",
+   "count": 1,
+   "linked_from": [
+    "Kingdom of Araucanía and Patagonia"
+   ]
+  },
+  {
+   "title": "Parliament of Quillín (1647)",
+   "count": 1,
+   "linked_from": [
+    "Kingdom of Araucanía and Patagonia"
+   ]
+  },
+  {
+   "title": "Parliament of Paicaví (1612)",
+   "count": 1,
+   "linked_from": [
+    "Kingdom of Araucanía and Patagonia"
+   ]
+  },
+  {
+   "title": "Giuseppe Garbarino",
+   "count": 1,
+   "linked_from": [
+    "Kingdom of Redonda"
+   ]
+  },
+  {
+   "title": "Wesley W. Isenberg",
+   "count": 1,
+   "linked_from": [
+    "Gospel of Philip"
+   ]
+  },
+  {
+   "title": "Martha Lee Turner",
+   "count": 1,
+   "linked_from": [
+    "Gospel of Philip"
+   ]
+  },
+  {
+   "title": "Svend Aage Pallis",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Oriental MS 6593",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Oriental MS 6592",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Oriental MS 1236",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Jules-Antoine Taschereau",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Huntington MS 71",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Ginza Rabba, British Library, Add. 23601",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Ginza Rabba, British Library, Add. 23600",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Ginza Rabba, British Library, Add. 23599",
+   "count": 1,
+   "linked_from": [
+    "List of Mandaic manuscripts"
+   ]
+  },
+  {
+   "title": "Kasai (region)",
+   "count": 1,
+   "linked_from": [
+    "Self-proclaimed monarchy"
+   ]
+  },
+  {
+   "title": "Heavenly Gate Society",
+   "count": 1,
+   "linked_from": [
+    "Self-proclaimed monarchy"
+   ]
+  },
+  {
+   "title": "Aleksandr Leonovich Khosroev",
+   "count": 1,
+   "linked_from": [
+    "Nag Hammadi library"
+   ]
+  },
+  {
+   "title": "Lucianists",
+   "count": 1,
+   "linked_from": [
+    "List of Gnostic sects"
+   ]
+  },
+  {
+   "title": "Levitics",
+   "count": 1,
+   "linked_from": [
+    "List of Gnostic sects"
+   ]
+  },
+  {
+   "title": "Cleobians",
+   "count": 1,
+   "linked_from": [
+    "List of Gnostic sects"
+   ]
+  },
+  {
+   "title": "Severus (Encratite)",
+   "count": 1,
+   "linked_from": [
+    "Encratites"
+   ]
+  },
+  {
+   "title": "Saccophori",
+   "count": 1,
+   "linked_from": [
+    "Encratites"
+   ]
+  },
+  {
+   "title": "One Star in Sight",
+   "count": 1,
+   "linked_from": [
+    "Ecclesia Gnostica Catholica"
+   ]
+  },
+  {
+   "title": "Liber Trigrammaton",
+   "count": 1,
+   "linked_from": [
+    "Ecclesia Gnostica Catholica"
+   ]
+  },
+  {
+   "title": "Jabalah I ibn al-Harith I",
+   "count": 1,
+   "linked_from": [
+    "Ghassanids"
+   ]
+  },
+  {
+   "title": "Brian Ulrich (historian)",
+   "count": 1,
+   "linked_from": [
+    "Ghassanids"
+   ]
+  },
+  {
+   "title": "Al-Harith I ibn Tha'labah",
+   "count": 1,
+   "linked_from": [
+    "Ghassanids"
+   ]
+  },
+  {
+   "title": "Abu Mushir al-Ghassani",
+   "count": 1,
+   "linked_from": [
+    "Ghassanids"
+   ]
+  },
+  {
+   "title": "The Temptation of Allogenes",
+   "count": 1,
+   "linked_from": [
+    "Allogenes"
+   ]
+  },
+  {
+   "title": "Richard Duc de Palatine",
+   "count": 1,
+   "linked_from": [
+    "Ecclesia Gnostica"
+   ]
+  },
+  {
+   "title": "Alfred Adam (theologian)",
+   "count": 1,
+   "linked_from": [
+    "Yaldabaoth"
+   ]
+  },
+  {
+   "title": "Prodicians",
+   "count": 1,
+   "linked_from": [
+    "Antitactae"
+   ]
+  },
+  {
+   "title": "Synod of Achaia",
+   "count": 1,
+   "linked_from": [
+    "Valesians"
+   ]
+  },
+  {
+   "title": "Lampetius",
+   "count": 1,
+   "linked_from": [
+    "Marcianists"
+   ]
+  },
+  {
+   "title": "John of Chalcedon",
+   "count": 1,
+   "linked_from": [
+    "Marcianists"
+   ]
+  },
+  {
+   "title": "Athanasius of Isauria",
+   "count": 1,
+   "linked_from": [
+    "Marcianists"
+   ]
+  },
+  {
+   "title": "Johannes Leipoldt",
+   "count": 1,
+   "linked_from": [
+    "Gospel of Thomas"
+   ]
+  },
+  {
+   "title": "Ismo Dunderberg",
+   "count": 1,
+   "linked_from": [
+    "Gospel of Thomas"
+   ]
+  },
+  {
+   "title": "Antti Marjanen",
+   "count": 1,
+   "linked_from": [
+    "Gospel of Thomas"
+   ]
+  },
+  {
+   "title": "Hans–Gebhard Bethge",
+   "count": 1,
+   "linked_from": [
+    "Letter of Peter to Philip"
+   ]
+  },
+  {
+   "title": "István Czachesz",
+   "count": 1,
+   "linked_from": [
+    "Acts of Peter and the Twelve"
+   ]
+  },
+  {
+   "title": "Nag Hammadi Codex VI",
+   "count": 1,
+   "linked_from": [
+    "Nag Hammadi Codex XIII"
+   ]
+  },
+  {
+   "title": "Waitt Institute for Historical Discovery",
+   "count": 1,
+   "linked_from": [
+    "Codex Tchacos"
+   ]
+  },
+  {
+   "title": "Apocryphon of the Ten Tribes",
+   "count": 1,
+   "linked_from": [
+    "Apocryphon"
+   ]
+  },
+  {
+   "title": "Heikki Räisänen",
+   "count": 1,
+   "linked_from": [
+    "Marcion of Sinope"
+   ]
+  },
+  {
+   "title": "Saturnians (gnostic sect)",
+   "count": 1,
+   "linked_from": [
+    "Saturninus of Antioch"
+   ]
+  },
+  {
+   "title": "Power of God",
+   "count": 1,
+   "linked_from": [
+    "Menander (Gnostic)"
+   ]
+  },
+  {
+   "title": "Cappareteia",
+   "count": 1,
+   "linked_from": [
+    "Menander (Gnostic)"
+   ]
+  },
+  {
+   "title": "Philip Smith (classicist)",
+   "count": 1,
+   "linked_from": [
+    "Apelles (Gnostic)"
+   ]
+  },
+  {
+   "title": "Epiphanes (deity)",
+   "count": 1,
+   "linked_from": [
+    "Epiphanes (Gnostic)"
+   ]
+  },
+  {
+   "title": "Evodius of Uzalis",
+   "count": 1,
+   "linked_from": [
+    "Leucius Charinus"
+   ]
+  },
+  {
+   "title": "Royal Yugoslavian Order of Saint John",
+   "count": 1,
+   "linked_from": [
+    "International Commission for Orders of Chivalry"
+   ]
+  },
+  {
+   "title": "Royal Yugoslav Order of Saint John",
+   "count": 1,
+   "linked_from": [
+    "International Commission for Orders of Chivalry"
+   ]
+  },
+  {
+   "title": "Pier Felice degli Uberti",
+   "count": 1,
+   "linked_from": [
+    "International Commission for Orders of Chivalry"
+   ]
+  },
+  {
+   "title": "Order of Saint John of Jerusalem, Knights Hospitaller",
+   "count": 1,
+   "linked_from": [
+    "International Commission for Orders of Chivalry"
+   ]
+  },
+  {
+   "title": "Order of Christ (Papal)",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus"
+   ]
+  },
+  {
+   "title": "Moinetre",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus"
+   ]
+  },
+  {
+   "title": "Belhacem",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus"
+   ]
+  },
+  {
+   "title": "Almanach Royal",
+   "count": 1,
+   "linked_from": [
+    "Order of Saint Lazarus"
+   ]
+  },
+  {
+   "title": "Prince-Abbot Aicardo",
+   "count": 1,
+   "linked_from": [
+    "Principality of Seborga"
+   ]
+  },
+  {
+   "title": "Blythe Valley",
+   "count": 1,
+   "linked_from": [
+    "Earlswood, Warwickshire"
+   ]
+  },
+  {
+   "title": "Bromsgrove Rural District",
+   "count": 1,
+   "linked_from": [
+    "Bromsgrove District"
+   ]
+  },
+  {
+   "title": "Sir Robin Sam St Clair-Ford, 9th Baronet",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "Sir James Anson St Clair-Ford, 7th Baronet",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "Sir Francis John Ford, 3rd Baronet",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "Sir Francis Ford, 2nd Baronet",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "Sir Francis Colville Ford, 4th Baronet",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "Sir Colin Anson St Clair-Ford, 8th Baronet",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "Sir Aubrey St Clair-Ford, 6th Baronet",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "Sir (Francis Charles) Rupert Ford, 5th Baronet",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "Sam St Clair-Ford",
+   "count": 1,
+   "linked_from": [
+    "St Clair-Ford baronets"
+   ]
+  },
+  {
+   "title": "John Colville, 8th Lord Colville of Culross",
+   "count": 1,
+   "linked_from": [
+    "John Colville, 9th Lord Colville of Culross"
+   ]
+  },
+  {
+   "title": "Albert Henrichs",
+   "count": 1,
+   "linked_from": [
+    "Cologne Mani-Codex"
+   ]
+  },
+  {
+   "title": "Deus Pater",
+   "count": 1,
+   "linked_from": [
+    "Hayyi Rabbi"
+   ]
+  },
+  {
+   "title": "Capo Testa",
+   "count": 1,
+   "linked_from": [
+    "Bertoleoni family"
+   ]
+  },
+  {
+   "title": "Johannes Marcus Larmenius",
+   "count": 1,
+   "linked_from": [
+    "Larmenius Charter"
+   ]
+  },
+  {
+   "title": "Waldemar Wilk",
+   "count": 1,
+   "linked_from": [
+    "Ordo Sancti Stanislai"
+   ]
+  },
+  {
+   "title": "Jan Zbigniew Potocki",
+   "count": 1,
+   "linked_from": [
+    "Ordo Sancti Stanislai"
+   ]
+  },
+  {
+   "title": "Daniel Clausen",
+   "count": 1,
+   "linked_from": [
+    "Scottish Knights Templar"
+   ]
+  },
+  {
+   "title": "Rey de la Araucania y la Patagonia",
+   "count": 1,
+   "linked_from": [
+    "Reino de la Araucanía y la Patagonia"
+   ]
+  },
+  {
+   "title": "Facundo Jones Huala",
+   "count": 1,
+   "linked_from": [
+    "Reino de la Araucanía y la Patagonia"
+   ]
+  },
+  {
+   "title": "Constitución del Reino de la Araucanía",
+   "count": 1,
+   "linked_from": [
+    "Reino de la Araucanía y la Patagonia"
+   ]
+  },
+  {
+   "title": "Auspice Stella",
+   "count": 1,
+   "linked_from": [
+    "Reino de la Araucanía y la Patagonia"
+   ]
+  },
+  {
+   "title": "Tratado de Killen",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Rei da Araucânia e Patagônia",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Ordem da Rainha Laura Teresa",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Ordem da Estrela do Sul",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Ordem da Coroa de Aço",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Ocupação da Araucania",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Brasão do Reino da Araucania e Patagônia",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Bandeira do Reino Araucania e Patagônia",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Araucanização da Patagônia",
+   "count": 1,
+   "linked_from": [
+    "Reino da Araucânia e Patagônia"
+   ]
+  },
+  {
+   "title": "Araukanien",
+   "count": 1,
+   "linked_from": [
+    "Araukanien och Patagonien"
+   ]
+  },
+  {
+   "title": "Antoine de Tounens",
+   "count": 1,
+   "linked_from": [
+    "Araukanien och Patagonien"
+   ]
+  },
+  {
+   "title": "Tony Nader",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Sultanat de M'Simbati",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Saint-Empire de la Réunion",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Royaume de Lovely",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Principauté de Snake Hill",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Principauté d'Aigues-Mortes",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Paul Delprat",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Leif Elggren",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "La Película del rey",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Jonathan Lambert (1810)",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "How to Start Your Own Country",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Georges Campana",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Ewert Ljusberg",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Elgaland-Vargaland",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  },
+  {
+   "title": "Dennis Wardlow",
+   "count": 1,
+   "linked_from": [
+    "Royaume d'Araucanie et de Patagonie"
+   ]
+  }
+ ],
+ "problems": []
+}
