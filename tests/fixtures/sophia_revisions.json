@@ -1,0 +1,8 @@
+[
+{"revid":1391712316,"parentid":1391710719,"minor":false,"user":"Ancient Greek Scribe","timestamp":"2026-12-15T17:45:15Z","size":55289,"comment":"=Revert persistent vandal.","tags":["visualeditor","mw-manual-revert"]},
+{"revid":1391710719,"parentid":1391708089,"minor":false,"user":"~2026-65269-70","temp":true,"timestamp":"2026-12-15T17:33:46Z","size":57048,"comment":"/* */ added a paragraph","tags":["mobile edit","mobile web edit","visualeditor","mw-reverted","editcheck-paste-shown"]},
+{"revid":1391708089,"parentid":1391705773,"minor":false,"user":"~2026-65269-70","temp":true,"timestamp":"2026-12-15T17:18:19Z","size":56491,"comment":"/* */ added a paragraph","tags":["mobile edit","mobile web edit","visualeditor","mw-reverted","editcheck-tone","editcheck-paste-shown"]},
+{"revid":1391705773,"parentid":1391705663,"minor":true,"user":"T430","timestamp":"2026-12-15T17:03:11Z","size":55289,"comment":"[[WP:CVPI|Interceptor]]: Reverting non-constructive edits by [[Special:Contributions/~2026-65269-70|~2026-65269-70]]","tags":["mw-rollback","CVPI"]},
+{"revid":1391705663,"parentid":1390674549,"minor":false,"user":"~2026-65269-70","temp":true,"timestamp":"2026-12-15T17:02:25Z","size":56011,"comment":"Added a sentence and a period.","tags":["mobile edit","mobile web edit","visualeditor","mw-reverted","editcheck-paste-shown"]},
+{"revid":1390674549,"parentid":1390673029,"minor":false,"user":"Ancient Greek Scribe","timestamp":"2026-12-10T12:08:37Z","size":55289,"comment":"=Vandal.","tags":["visualeditor","mw-manual-revert"]}
+]

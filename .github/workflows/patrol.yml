@@ -1,0 +1,53 @@
+name: BaldyBot patrol
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour at :17
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [patrol.py, pages.json, watchwords.txt, .github/workflows/patrol.yml]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: patrol
+  cancel-in-progress: false
+
+jobs:
+  patrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Offline test
+        run: python tests/test_patrol.py > /dev/null
+
+      - name: Check the watched pages
+        id: run
+        run: python patrol.py
+
+      - name: Save state
+        run: |
+          git config user.name "baldybot-patrol"
+          git config user.email "baldybot-patrol@users.noreply.github.com"
+          git add state.json log.jsonl
+          git diff --cached --quiet || git commit -m "Patrol state $(date -u +%Y-%m-%dT%H:%MZ)" && git push
+
+      - name: Open an issue for flagged edits
+        if: hashFiles('report.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TITLE: ${{ steps.run.outputs.title }}
+        run: |
+          gh label create patrol --color B60205 --force >/dev/null 2>&1 || true
+          gh label create needs-review --color FBCA04 --force >/dev/null 2>&1 || true
+          printf '\n\ncc @%s\n' "${{ github.repository_owner }}" >> report.md
+          gh issue create --title "$TITLE" --body-file report.md --label patrol --label needs-review

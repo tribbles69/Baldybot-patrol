@@ -1,0 +1,25 @@
+# One word or phrase per line. Any edit that ADDS one of these gets flagged.
+# Gnostic vandal (Dec 2026)
+Connie
+Morgan-Lee
+Morgan -Lee
+Morgan Lee
+Carmala
+Tiredsoul
+# Self-promotion
+my socials
+instagram.com
+tiktok.com
+youtube.com
+facebook.com
+linktr.ee
+patreon.com
+onlyfans
+# Self-styled royalty
+Lafayne
+Antoine V
+Logia San Ceferino
+Gerani
+Thomas Maes
+Princess of Prussia
+Manorial Counsel

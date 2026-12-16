@@ -1,0 +1,34 @@
+# BaldyBot patrol
+
+A read-only bot that watches the Wikipedia pages in Aaron's wiki tracker
+(Gnostic, Royalty and Local tabs) and opens an issue here when an edit
+looks like vandalism. **It never edits Wikipedia.** Every revert is a human call.
+
+## How it works
+
+Every hour (`.github/workflows/patrol.yml`) `patrol.py`:
+
+1. Asks each wiki for the latest revision of every page in `pages.json`.
+2. For pages that changed since `state.json`, reads each new edit.
+3. Flags an edit when any of these is true:
+   - made by a temporary account (`~2026-…`), an IP, a new account (<50 edits) or a blocked account
+   - removes 1,000+ bytes or 15%+ of the page (reverts don't count)
+   - carries a warning tag (page blanked or replaced, an edit-filter hit, references removed…)
+   - adds a word from `watchwords.txt` (e.g. the Connie Morgan-Lee vandal, Lafayne, "my socials")
+   - adds an external link (not to archive.org, Google Books, DOI or JSTOR)
+   - Wikimedia's revert-risk model scores it 0.70 or higher
+4. Opens one issue listing the flagged edits, newest-live first, with diff links and
+   whether each is **STILL LIVE** or already reverted. Routine edits are folded away.
+   If nothing is flagged, no issue.
+5. Your own account (BaldyBassist) is never flagged.
+
+A Claude scheduled task then reads open `needs-review` issues, checks each diff
+and adds a comment with its view. You decide what to do.
+
+## Changing what's watched
+
+- Add or remove pages in `pages.json` (`wiki` is the domain, `title` the exact page title).
+- Add words to `watchwords.txt`.
+- Run it by hand: Actions → BaldyBot patrol → Run workflow.
+
+The first run only takes a baseline, so alerts start from the second run.
