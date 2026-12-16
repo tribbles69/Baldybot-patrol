@@ -4,11 +4,32 @@ A read-only bot that watches the Wikipedia pages in Aaron's wiki tracker
 (Gnostic, Royalty and Local tabs) and opens an issue here when an edit
 looks like vandalism. **It never edits Wikipedia.** Every revert is a human call.
 
+## What you edit (plain text, no code)
+
+| File | What it's for |
+|---|---|
+| `pages.txt` | Every page the bot watches, grouped under `## Gnostic`, `## Royalty`, `## Local`. One title per line. `es: Title` for another wiki. |
+| `watchwords.txt` | Words that get an edit flagged if the edit adds them (hourly). |
+| `sweep.txt` | Phrases searched for across all of Wikipedia once a day. |
+| `categories.txt` | Categories watched for brand-new articles once a day. New ones are added to `pages.txt` for you. |
+| `audit-request.txt` | Change anything in it to run the full audit again. |
+
+Edit any of these in the GitHub app (open the file, pencil icon, commit). The bot
+picks the change up on its next run. Lines starting with `#` are notes.
+
+## What it writes (don't edit)
+
+| File | What's in it |
+|---|---|
+| Issues tab | Alerts: `patrol` (hourly), `daily`, and `needs-review` until Claude has reviewed them |
+| `audit.md` / `audit.json` | Latest audit: citations, tags, banners, unsourced sections, red links |
+| `state.json`, `daily_state.json`, `log.jsonl` | The bot's memory and a log of every edit it has seen |
+
 ## How it works
 
 Every hour (`.github/workflows/patrol.yml`) `patrol.py`:
 
-1. Asks each wiki for the latest revision of every page in `pages.json`.
+1. Asks each wiki for the latest revision of every page in `pages.txt`.
 2. For pages that changed since `state.json`, reads each new edit.
 3. Flags an edit when any of these is true:
    - made by a temporary account (`~2026-…`), an IP, a new account (<50 edits) or a blocked account
@@ -26,13 +47,13 @@ Every hour (`.github/workflows/patrol.yml`) `patrol.py`:
 
 Once a day (`.github/workflows/daily.yml`, 18:23 UTC) `daily.py`:
 
-1. **New pages:** lists the categories in `daily.json` and reports any new article in
-   them. New articles are added to `pages.json` so the hourly patrol watches them too.
+1. **New pages:** lists the categories in `categories.txt` and reports any new article in
+   them. New articles are added to `pages.txt` so the hourly patrol watches them too.
 2. **Your articles:** finds every article and draft BaldyBassist created and reports
    new-page review status, deletion nominations (AfD, PROD, speedy) and any
    category gained or lost (that's how cleanup and AfC tags show up).
 3. **Wikipedia-wide sweep:** searches all of Wikipedia (en, plus es/fr for the
-   Araucanía names) for the phrases in `daily.json` and reports pages that newly
+   Araucanía names) for the phrases in `sweep.txt` and reports pages that newly
    contain one, including pages that aren't in the tracker.
 
 It opens a `daily` issue only when something changed. Sweep hits also get
@@ -49,10 +70,3 @@ unsourced sections and a ranked list of red links. Edit `audit-request.txt` to r
 A Claude scheduled task (Sonnet, daily at 19:39 UK time) reads open `needs-review` issues, checks each diff
 and adds a comment with its view. You decide what to do.
 
-## Changing what's watched
-
-- Add or remove pages in `pages.json` (`wiki` is the domain, `title` the exact page title).
-- Add words to `watchwords.txt`.
-- Run it by hand: Actions → BaldyBot patrol → Run workflow.
-
-The first run only takes a baseline, so alerts start from the second run.

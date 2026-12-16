@@ -26,8 +26,7 @@ def test_sophia_replay():
     tmp = tempfile.mkdtemp()
     for f in ("patrol.py", "watchwords.txt"):
         shutil.copy(os.path.join(HERE, "..", f), tmp)
-    json.dump({"pages": [{"tab": "Gnostic", "wiki": "en.wikipedia.org",
-                          "title": "Sophia (Gnosticism)"}]}, open(os.path.join(tmp, "pages.json"), "w"))
+    open(os.path.join(tmp, "pages.txt"), "w").write("# test\n## Gnostic\nSophia (Gnosticism)\n")
     json.dump({"en.wikipedia.org|Sophia (Gnosticism)": 1390674549},
               open(os.path.join(tmp, "state.json"), "w"))
     patrol.ROOT = tmp

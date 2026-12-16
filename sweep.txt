@@ -1,0 +1,17 @@
+# Phrases the daily check searches for across the WHOLE of Wikipedia.
+# You hear when a page newly contains one, even pages that aren't in pages.txt.
+# English Wikipedia unless you put a code first, e.g. 'es: Lafayne'.
+# Keep phrases specific: a common word matches hundreds of pages.
+
+Connie Ellen
+Lafayne
+Antoine V
+Leaelfara
+House of Gerani
+Logia San Ceferino
+Manorial Counsel
+es: Lafayne
+es: Antoine V
+es: Logia San Ceferino
+fr: Lafayne
+fr: Antoine V

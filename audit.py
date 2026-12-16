@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BaldyBot one-off audit (read-only).
 
-For every page in pages.json it reads the current wikitext and the links on
+For every page in pages.txt it reads the current wikitext and the links on
 the page, then records:
   - size, number of references, references per 1,000 characters
   - citation-needed and similar inline tags, dead-link tags
@@ -138,7 +138,7 @@ def red_links(wiki, title):
 
 
 def main():
-    pages = patrol.load_json("pages.json", {"pages": []})["pages"]
+    pages = patrol.load_pages()
     by_wiki = defaultdict(list)
     for p in pages:
         by_wiki[p["wiki"]].append(p)

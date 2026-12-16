@@ -1,4 +1,5 @@
-# One word or phrase per line. Any edit that ADDS one of these gets flagged.
+# Words and phrases that get an edit flagged if the edit ADDS them (hourly check).
+# One per line. Lines starting with # are notes. Case does not matter.
 # Gnostic vandal (Dec 2026)
 Connie
 Morgan-Lee

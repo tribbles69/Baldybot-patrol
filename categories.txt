@@ -1,0 +1,15 @@
+# Categories the daily check watches for NEW articles.
+# One per line. New articles found here are added to pages.txt automatically.
+# English Wikipedia unless you put a code first, e.g. 'fr: Catégorie:Gnosticisme'.
+
+Category:Gnosticism
+Category:Gnostic cosmology
+Category:Gnostic deities
+Category:Gnostic religions and sects
+Category:Gnostic texts
+Category:Gnostic apocrypha
+Category:Nag Hammadi library
+Category:Gnostics
+Category:Gnosticism stubs
+Category:Self-proclaimed monarchy
+Category:Self-styled orders

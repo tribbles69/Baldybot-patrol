@@ -2,14 +2,14 @@
 """BaldyBot daily checks (read-only). Runs once a day.
 
 1. New pages: articles newly added to the watched categories. New ones are
-   added to pages.json so the hourly patrol starts watching them.
+   added to pages.txt so the hourly patrol starts watching them.
 2. Your articles: every page BaldyBassist created (articles and drafts).
    Reports new-page review status and any category added or removed since
    yesterday, which is how deletion, cleanup and AfC tags show up.
-3. Wikipedia-wide sweep: searches for each phrase in daily.json and reports
+3. Wikipedia-wide sweep: searches for each phrase in sweep.txt and reports
    pages that newly contain it, including pages not in the tracker.
 
-Writes daily_state.json and, when there is anything to say, daily_report.md.
+Categories come from categories.txt. Writes daily_state.json and, when there is anything to say, daily_report.md.
 """
 import json
 import os
@@ -51,39 +51,47 @@ def category_members(wiki, cat):
         cont = {"cmcontinue": q["continue"]["cmcontinue"]}
 
 
-def check_categories(cfg, state, pages, out, problems):
-    watched = {(p["wiki"], p["title"]) for p in pages["pages"]}
+def check_categories(state, pages, out, problems):
+    watched = {(p["wiki"], p["title"]) for p in pages}
     seen = state.setdefault("categories", {})
-    for wiki, cats in cfg["categories"].items():
-        for cat in cats:
-            key = f"{wiki}|{cat}"
-            try:
-                members = category_members(wiki, cat)
-            except Exception as e:  # noqa: BLE001
-                problems.append(f"Could not read {cat}: {e}")
-                continue
-            if not members and key not in seen:
-                problems.append(f"{cat} is empty or doesn't exist; remove it from daily.json")
-            old = set(seen.get(key, []))
-            if key in seen:
-                for t in sorted(set(members) - old):
-                    added = (wiki, t) not in watched
-                    if added:
-                        pages["pages"].append({"tab": "Gnostic" if "nost" in cat or "Nag" in cat
-                                               else "Royalty" if "elf" in cat or "proclaimed" in cat
-                                               else "Local", "wiki": wiki, "title": t})
-                        watched.add((wiki, t))
-                    out.append(f"- [{t}]({url(wiki, t)}) joined {cat}"
-                               + (" — now on the hourly watch" if added else ""))
-            seen[key] = sorted(members)
+    added_pages = []
+    for c in patrol.read_list("categories.txt"):
+        wiki, cat = c["wiki"], c["text"]
+        if not cat.startswith("Category:"):
+            cat = "Category:" + cat
+        key = f"{wiki}|{cat}"
+        try:
+            members = category_members(wiki, cat)
+        except Exception as e:  # noqa: BLE001
+            problems.append(f"Could not read {cat}: {e}")
+            continue
+        if not members and key not in seen:
+            problems.append(f"{cat} is empty or doesn't exist; remove it from categories.txt")
+        old = set(seen.get(key, []))
+        if key in seen:
+            for t in sorted(set(members) - old):
+                added = (wiki, t) not in watched
+                if added:
+                    added_pages.append({"tab": "Gnostic" if "nost" in cat or "Nag" in cat
+                                        else "Royalty" if "elf" in cat or "proclaimed" in cat
+                                        else "Local", "wiki": wiki, "title": t})
+                    watched.add((wiki, t))
+                out.append(f"- [{t}]({url(wiki, t)}) joined {cat}"
+                           + (" — now on the hourly watch" if added else ""))
+        seen[key] = sorted(members)
+    if added_pages:
+        patrol.add_pages(added_pages)
 
 
 # ------------------------------------------------------- 2. your articles
 STATUS = {"0": "not yet reviewed", "1": "reviewed", "2": "patrolled", "3": "autopatrolled"}
 
 
-def check_own(cfg, state, out, problems):
-    wiki, me = "en.wikipedia.org", cfg["my_username"]
+MY_USERNAME = "BaldyBassist"
+
+
+def check_own(state, out, problems):
+    wiki, me = "en.wikipedia.org", MY_USERNAME
     try:
         q = patrol.api(wiki, action="query", list="usercontribs", ucuser=me, ucshow="new",
                        ucnamespace="0|118", uclimit="500", ucprop="title|ids")
@@ -152,39 +160,35 @@ def search_titles(wiki, phrase):
     return sorted(r["title"] for r in q.get("query", {}).get("search", []))
 
 
-def check_sweep(cfg, state, out, problems):
+def check_sweep(state, out, problems):
     seen = state.setdefault("sweep", {})
-    for wiki, phrases in cfg["sweep"].items():
-        for ph in phrases:
-            key = f"{wiki}|{ph}"
-            try:
-                hits = search_titles(wiki, ph)
-            except Exception as e:  # noqa: BLE001
-                problems.append(f"Search failed for \"{ph}\" on {wiki}: {e}")
-                continue
-            if key in seen:
-                for t in sorted(set(hits) - set(seen[key])):
-                    out.append(f"- \"{ph}\" now appears on [{t}]({url(wiki, t)}) "
-                               f"({wiki.split('.')[0]})")
-            seen[key] = hits
+    for item in patrol.read_list("sweep.txt"):
+        wiki, ph = item["wiki"], item["text"]
+        key = f"{wiki}|{ph}"
+        try:
+            hits = search_titles(wiki, ph)
+        except Exception as e:  # noqa: BLE001
+            problems.append(f"Search failed for \"{ph}\" on {wiki}: {e}")
+            continue
+        if key in seen:
+            for t in sorted(set(hits) - set(seen[key])):
+                out.append(f"- \"{ph}\" now appears on [{t}]({url(wiki, t)}) "
+                           f"({wiki.split('.')[0]})")
+        seen[key] = hits
 
 
 def main():
-    cfg = load("daily.json", {})
     state = load("daily_state.json", {})
-    pages = load("pages.json", {"pages": []})
+    pages = patrol.load_pages()
     first = not state.get("_baselined")
     sections = {"New pages in watched categories": [], "Your articles": [],
                 "Watch phrases found elsewhere on Wikipedia": []}
     problems = []
-    n_pages = len(pages["pages"])
-    check_categories(cfg, state, pages, sections["New pages in watched categories"], problems)
-    check_own(cfg, state, sections["Your articles"], problems)
-    check_sweep(cfg, state, sections["Watch phrases found elsewhere on Wikipedia"], problems)
+    check_categories(state, pages, sections["New pages in watched categories"], problems)
+    check_own(state, sections["Your articles"], problems)
+    check_sweep(state, sections["Watch phrases found elsewhere on Wikipedia"], problems)
     state["_baselined"] = True
     save("daily_state.json", state)
-    if len(pages["pages"]) != n_pages:
-        save("pages.json", pages)
 
     lines = []
     if first:

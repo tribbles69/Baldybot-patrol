@@ -1,5 +1,5 @@
 """Offline test of the daily checks with a fake Wikipedia."""
-import json, os, sys, tempfile
+import os, sys, tempfile
 HERE = os.path.dirname(__file__)
 sys.path.insert(0, os.path.join(HERE, ".."))
 import patrol  # noqa: E402
@@ -33,11 +33,9 @@ def fake_api(wiki, **p):
 
 def test_daily():
     tmp = tempfile.mkdtemp()
-    json.dump({"pages": [{"tab": "Gnostic", "wiki": "en.wikipedia.org", "title": "Barbelo"}]},
-              open(os.path.join(tmp, "pages.json"), "w"))
-    json.dump({"categories": {"en.wikipedia.org": ["Category:Gnostic cosmology"]},
-               "my_username": "BaldyBassist",
-               "sweep": {"en.wikipedia.org": ["Lafayne"]}}, open(os.path.join(tmp, "daily.json"), "w"))
+    open(os.path.join(tmp, "pages.txt"), "w").write("## Gnostic\nBarbelo\n\n## Royalty\nes: Reino\n")
+    open(os.path.join(tmp, "categories.txt"), "w").write("# note\nCategory:Gnostic cosmology\n")
+    open(os.path.join(tmp, "sweep.txt"), "w").write("Lafayne\n")
     daily.ROOT = patrol.ROOT = tmp
     patrol.api = fake_api
     daily.main()
@@ -50,8 +48,10 @@ def test_daily():
     assert "reviewed by Mccapra" in r and "nominated for deletion" in r
     assert "Articles for deletion" in r
     assert '"Lafayne" now appears on [Mapuche]' in r
-    pages = json.load(open(os.path.join(tmp, "pages.json")))["pages"]
-    assert any(p["title"] == "Syzygy (Gnosticism)" for p in pages)
+    txt = open(os.path.join(tmp, "pages.txt")).read()
+    print(txt)
+    assert txt.index("Syzygy (Gnosticism)") < txt.index("## Royalty")
+    assert any(p["title"] == "Syzygy (Gnosticism)" and p["tab"] == "Gnostic" for p in patrol.load_pages())
 
 
 if __name__ == "__main__":

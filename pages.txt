@@ -1,0 +1,295 @@
+# BaldyBot watch list. The bot checks every page here once an hour.
+#
+# How to edit:
+#  - One page per line, with the title exactly as it appears on Wikipedia.
+#  - '## Name' starts a group (Gnostic, Royalty, Local). Add new groups the same way.
+#  - English Wikipedia is the default. For another wiki, put its code first:
+#      es: Reino de la Araucanía y la Patagonia
+#      fr.vikidia: Royaume d'Araucanie et de Patagonie
+#  - Lines starting with # are notes and are ignored. Blank lines are fine.
+#  - To stop watching a page, delete its line.
+
+## Gnostic
+Barbelo
+Luminary (Gnosticism)
+Ophites
+Borborites
+Hypsiphrone
+Thomasines
+Proto-Gnosticism
+Pseudo-Gnosticism
+Gnostic church
+Gnostic Mass
+Gnostic Society
+Jules Doinel
+Zostrianos
+Autogenes
+Allogenes
+Trimorphic Protennoia
+Ecclesia Gnostica
+Naassenes
+Archontics
+Cainites
+Seven Sermons to the Dead
+The Thunder, Perfect Mind
+Carpocrates
+Gospel of Truth
+Hypostasis of the Archons
+On the Origin of the World
+Basilides
+Holy Book of the Great Invisible Spirit
+Gnosticism in modern times
+Gospel of Philip
+Yaldabaoth
+Valentinianism
+Apocryphon of John
+Pistis Sophia
+Sethianism
+Pleroma
+Aeon (Gnosticism)
+Simon Magus
+Sophia (Gnosticism)
+Archon (Gnosticism)
+Syntagma of Hippolytus
+Gnosticism
+Nag Hammadi library
+Demiurge
+Marcionism
+Bogomilism
+Catharism
+Mandaeism
+Manichaeism
+Gnosis
+Ogdoad (Gnosticism)
+Monad (Gnosticism)
+Kenoma
+Sarkic
+Divine spark
+Pneumatic (Gnosticism)
+Five Trees
+Ophite Diagrams
+Abraxas
+Samael
+Norea
+Sabaoth (Gnosticism)
+Setheus
+Astaphaios
+Astanphaeus
+Yao (Gnosticism)
+Kalyptos
+Protophanes
+Youel (Gnosticism)
+Micheus, Michar, and Mnesinous
+Yesseus Mazareus Yessedekeus
+List of Gnostic sects
+Basilidians
+Simonians
+Marcosians
+Carpocratians
+Perates
+Nicolaism
+Elcesaites
+Encratites
+Cerdonians
+Antitactae
+Colarbasians
+Seleucians
+Quqites
+Valesians
+Stratiotici
+Marcianists
+Kentaeans
+Ecclesia Gnostica Catholica
+Gnostic Church of France
+Ecclesia Pistis Sophia
+Johannite Church
+Gospel of Thomas
+Apocalypse of Adam
+Three Steles of Seth
+Marsanes
+Thought of Norea
+Melchizedek (text)
+Second Treatise of the Great Seth
+Paraphrase of Shem
+Epistle of Eugnostos
+Sophia of Jesus Christ
+Tripartite Tractate
+Valentinian Exposition
+Treatise on the Resurrection
+Interpretation of Knowledge
+Exegesis on the Soul
+Testimony of Truth
+Apocryphon of James
+Book of Thomas the Contender
+Dialogue of the Saviour
+First Apocalypse of James
+Second Apocalypse of James
+Gnostic Apocalypse of Peter
+Letter of Peter to Philip
+Acts of Peter and the Twelve
+Teachings of Silvanus
+Sentences of Sextus
+Authoritative Discourse
+Concept of Our Great Power
+Prayer of the Apostle Paul
+The Discourse on the Eighth and Ninth
+Prayer of Thanksgiving
+Asclepius (treatise)
+Nag Hammadi Codex II
+Nag Hammadi Codex XIII
+List of Gnostic texts
+Berlin Codex
+Codex Tchacos
+Bruce Codex
+Askew Codex
+Books of Jeu
+Untitled Text
+Coptic Apocalypse of Paul
+Letter to Flora
+Acts of Thomas
+Hymn of the Pearl
+Descent of Mary
+Book of Elchasai
+Book of the Secret Supper
+Apocryphon
+Valentinus (Gnostic)
+Marcion of Sinope
+Cerinthus
+Tatian
+Saturninus of Antioch
+Menander (Gnostic)
+Dositheos (Samaritan)
+Cerdo (Gnostic)
+Ptolemy (Gnostic)
+Heracleon
+Theudas (teacher of Valentinus)
+Marcus (Marcosian)
+Florinus (Gnostic)
+Axionicus of Antioch
+Apelles (Gnostic)
+Epiphanes (Gnostic)
+Marcellina (Gnostic)
+Justin (Gnostic)
+Monoimus
+Alcibiades of Apamea
+Elkasai
+Leucius Charinus
+Rethinking "Gnosticism"
+Einar Thomassen
+Nag Hammadi and Manichaean Studies
+Gospel of Judas
+Naassene Fragment
+Gospel of the Saviour
+Gospel of Perfection
+Gospel of Eve
+Bardaisan
+Gnosticism and Neoplatonism
+Buddhism and Gnosticism
+Simon Magus in popular culture
+Five Seals
+Astati
+Magarites
+Docetism
+Paulicianism
+Bogomil (priest)
+Personification of wisdom
+Mani (prophet)
+Chinese Manichaeism
+Father of Greatness
+Prince of Darkness (Manichaeism)
+Arzhang
+Shabuhragan
+Fundamental Epistle
+Cologne Mani-Codex
+Hegemonius
+Seduction of the Archons (Manichaeism)
+Ginza Rabba
+List of Mandaic manuscripts
+Hayyi Rabbi
+
+## Royalty
+Kingdom of Araucanía and Patagonia
+es: Reino de la Araucanía y la Patagonia
+de: Königreich von Araukanien und Patagonien
+it: Regno di Araucanía e Patagonia
+pt: Reino da Araucânia e Patagônia
+sv: Araukanien och Patagonien
+fr: Royaume d'Araucanie et de Patagonie
+tr: Araukanya ve Patagonya Krallığı
+Frédéric Luz
+Orélie-Antoine de Tounens
+Philippe Boiry
+Self-styled order
+International Commission for Orders of Chivalry
+Guy Stair Sainty
+Sovereign Military Order of the Temple of Jerusalem
+Order of Saint Lazarus
+Michel Roger Lafosse
+Ghassanids
+Georg Friedrich Prinz von Preussen
+Principality of Sealand
+Principality of Seborga
+Principality of Hutt River
+Kingdom of Redonda
+Dominion of Melchizedek
+Empire of Atlantium
+Grand Duchy of Avram
+Attempts to claim Bir Tawil as a sovereign state
+Sacred Military Constantinian Order of Saint George
+Lord of the manor
+fr.vikidia: Royaume d'Araucanie et de Patagonie
+Self-proclaimed monarchy
+Romana Didulo
+Peter Fitzek
+Friedrich Maik
+Jonas Lauwiner
+Travis McHenry
+Noah Musingku
+Ladonia (micronation)
+Kingdom of Tavolara
+Bertoleoni family
+Leonard Casley
+Roy Bates
+Boris Skossyreff
+Bernard-Raymond Fabré-Palaprat
+Larmenius Charter
+League of Mercy
+Neo-Templarism
+Order of Saint Lazarus (statuted 1910)
+Ordo Sancti Stanislai
+Scottish Knights Templar
+Sovereign Military and Hospitaller Order of Saint John of Jerusalem, Oecumenical Knights of Malta
+Vilatte orders
+
+## Local
+Wythall
+es: Wythall
+Hollywood, Worcestershire
+Earlswood, Warwickshire
+Earlswood Lakes
+Major's Green
+Tidbury Green
+Wythall railway station
+Earlswood railway station (West Midlands)
+Bromsgrove District
+Small Heath
+Draft:Clowes Wood and New Fallings Coppice
+Sir Francis Ford, 1st Baronet
+St Clair-Ford baronets
+Sir Francis Ford's Children Giving a Coin to a Beggar Boy
+Sophia Chichester
+Georgiana Welch
+Thomas Anson, 1st Viscount Anson
+George Anson (politician, born 1731)
+John Colville, 9th Lord Colville of Culross
+St Mary's Church, Wythall
+Transport Museum Wythall
+Woodrush High School
+Whitlocks End railway station
+Alvechurch
+Beoley
+Hopwood, Worcestershire
+Rowney Green
+Holt End, Worcestershire
+Hawkesley
+Walker's Heath

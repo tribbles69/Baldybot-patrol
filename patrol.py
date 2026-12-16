@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Wiki Patrol: a read-only watcher for the pages in pages.json.
+"""BaldyBot patrol: a read-only watcher for the pages in pages.txt.
 
 Every run it asks each wiki which pages have new revisions since the last
 run, scores every new edit for signs of vandalism, and writes a report.
@@ -212,6 +212,65 @@ def score_edit(rev, prev_size, added, watchwords, uinfo, risk):
     return reasons
 
 
+
+# ------------------------------------------------------ plain-text config
+PREFIX = re.compile(r"^([a-z]{2,3}(?:\.vikidia)?):\s*(.+)$")
+
+
+def wiki_domain(code):
+    return f"{code}.org" if "." in code else f"{code}.wikipedia.org"
+
+
+def wiki_code(domain):
+    return domain[:-len(".wikipedia.org")] if domain.endswith(".wikipedia.org") \
+        else domain[:-len(".org")]
+
+
+def read_list(name, sections=False):
+    """Read a plain-text list: one item per line, '#' lines are notes,
+    '## Heading' starts a section, 'es: Title' means another wiki (default en)."""
+    out, section = [], None
+    path = os.path.join(ROOT, name)
+    if not os.path.exists(path):
+        return out
+    for raw in open(path, encoding="utf-8"):
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("## "):
+            section = line[3:].strip()
+            continue
+        if line.startswith("#"):
+            continue
+        m = PREFIX.match(line)
+        wiki, text = (wiki_domain(m.group(1)), m.group(2).strip()) if m else ("en.wikipedia.org", line)
+        out.append({"tab": section, "wiki": wiki, "title": text} if sections
+                   else {"wiki": wiki, "text": text})
+    return out
+
+
+def load_pages():
+    return read_list("pages.txt", sections=True)
+
+
+def add_pages(new):
+    """Append pages to pages.txt at the end of their section."""
+    path = os.path.join(ROOT, "pages.txt")
+    lines = open(path, encoding="utf-8").read().splitlines()
+    for p in new:
+        entry = p["title"] if p["wiki"] == "en.wikipedia.org" else f"{wiki_code(p['wiki'])}: {p['title']}"
+        head = f"## {p['tab']}"
+        if head not in lines:
+            lines += ["", head]
+        i = lines.index(head) + 1
+        while i < len(lines) and not lines[i].startswith("## "):
+            i += 1
+        while i > 0 and not lines[i - 1].strip():
+            i -= 1
+        lines.insert(i, entry)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
 # -------------------------------------------------------------------- main
 def load_json(name, default):
     p = os.path.join(ROOT, name)
@@ -222,7 +281,7 @@ def load_json(name, default):
 
 
 def main():
-    pages = load_json("pages.json", {"pages": []})["pages"]
+    pages = load_pages()
     state = load_json("state.json", {})
     watchwords = [w.strip() for w in open(os.path.join(ROOT, "watchwords.txt"), encoding="utf-8")
                   if w.strip() and not w.startswith("#")]
