@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [patrol.py, pages.json, watchwords.txt, .github/workflows/patrol.yml]
+    paths: [patrol.py, watchwords.txt, .github/workflows/patrol.yml]
 
 permissions:
   contents: write
@@ -39,7 +39,10 @@ jobs:
           git config user.name "baldybot-patrol"
           git config user.email "baldybot-patrol@users.noreply.github.com"
           git add state.json log.jsonl
-          git diff --cached --quiet || git commit -m "Patrol state $(date -u +%Y-%m-%dT%H:%MZ)" && git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Patrol state $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin main && git push
+          fi
 
       - name: Open an issue for flagged edits
         if: hashFiles('report.md') != ''

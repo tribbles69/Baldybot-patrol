@@ -22,7 +22,25 @@ Every hour (`.github/workflows/patrol.yml`) `patrol.py`:
    If nothing is flagged, no issue.
 5. Your own account (BaldyBassist) is never flagged.
 
-A Claude scheduled task then reads open `needs-review` issues, checks each diff
+## Daily checks
+
+Once a day (`.github/workflows/daily.yml`, 18:23 UTC) `daily.py`:
+
+1. **New pages:** lists the categories in `daily.json` and reports any new article in
+   them. New articles are added to `pages.json` so the hourly patrol watches them too.
+2. **Your articles:** finds every article and draft BaldyBassist created and reports
+   new-page review status, deletion nominations (AfD, PROD, speedy) and any
+   category gained or lost (that's how cleanup and AfC tags show up).
+3. **Wikipedia-wide sweep:** searches all of Wikipedia (en, plus es/fr for the
+   Araucanía names) for the phrases in `daily.json` and reports pages that newly
+   contain one, including pages that aren't in the tracker.
+
+It opens a `daily` issue only when something changed. Sweep hits also get
+`needs-review` so the evening Claude review looks at them.
+
+## Claude review
+
+A Claude scheduled task (Sonnet, daily at 19:39 UK time) reads open `needs-review` issues, checks each diff
 and adds a comment with its view. You decide what to do.
 
 ## Changing what's watched
