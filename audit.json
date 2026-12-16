@@ -58,34 +58,6 @@
   {
    "tab": "Gnostic",
    "wiki": "en.wikipedia.org",
-   "title": "Gnosticism",
-   "length": 162566,
-   "refs": 365,
-   "inline": {
-    "page needed": 7,
-    "cn": 7,
-    "dubious": 1,
-    "clarify": 2,
-    "full citation": 4
-   },
-   "dead": 0,
-   "banners": [
-    "Citation style"
-   ],
-   "unsourced_sections": [],
-   "refs_per_k": 4.56,
-   "no_refs_at_all": false,
-   "red_links": [
-    "Divine embodiment",
-    "Ernest Anton Lewald",
-    "Simone Pétrement",
-    "Religious marketplace"
-   ],
-   "score": 25
-  },
-  {
-   "tab": "Gnostic",
-   "wiki": "en.wikipedia.org",
    "title": "Cerdo (Gnostic)",
    "length": 8133,
    "refs": 0,
@@ -933,36 +905,6 @@
    "no_refs_at_all": false,
    "red_links": [],
    "score": 6
-  },
-  {
-   "tab": "Gnostic",
-   "wiki": "en.wikipedia.org",
-   "title": "Gnostic church",
-   "length": 497,
-   "refs": 0,
-   "inline": {},
-   "dead": 0,
-   "banners": [],
-   "unsourced_sections": [],
-   "refs_per_k": 0.0,
-   "no_refs_at_all": true,
-   "red_links": [],
-   "score": 5
-  },
-  {
-   "tab": "Gnostic",
-   "wiki": "en.wikipedia.org",
-   "title": "Gnostic Mass",
-   "length": 461,
-   "refs": 0,
-   "inline": {},
-   "dead": 0,
-   "banners": [],
-   "unsourced_sections": [],
-   "refs_per_k": 0.0,
-   "no_refs_at_all": true,
-   "red_links": [],
-   "score": 5
   },
   {
    "tab": "Gnostic",
@@ -2356,6 +2298,38 @@
     "Flying Road Pagoda"
    ],
    "score": 1
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnostic church",
+   "length": 497,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 0,
+   "disambiguation": true
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnostic Mass",
+   "length": 461,
+   "refs": 0,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 0,
+   "disambiguation": true
   },
   {
    "tab": "Gnostic",

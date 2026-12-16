@@ -98,7 +98,9 @@ def analyse(text):
             continue
         if prose_len(body) > 400 and not cited(body):
             unsourced.append(head)
-    return {"length": len(text), "refs": refs, "inline": dict(inline), "dead": dead,
+    dab = any(n in ("dab", "disambiguation", "disambig", "set index article", "sia")
+              or n.endswith(" disambiguation") for n in names)
+    return {"length": len(text), "refs": refs, "disambiguation": dab, "inline": dict(inline), "dead": dead,
             "banners": banners, "unsourced_sections": unsourced,
             "refs_per_k": round(refs / max(1, prose_len(text)) * 1000, 2),
             "no_refs_at_all": refs == 0 and not cited(text)}
@@ -165,6 +167,9 @@ def main():
                 time.sleep(0.2)
 
     for r in results:
+        if r.get("disambiguation"):
+            r["score"] = 0
+            continue
         cn = sum(r["inline"].values())
         r["score"] = (cn + 3 * len(r["unsourced_sections"]) + 4 * len(
             [b for b in r["banners"] if b != "Stub"]) + r["dead"]
