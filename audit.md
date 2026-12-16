@@ -1,11 +1,10 @@
-# Audit: 280 pages
+# Audit: 279 pages
 
 ## Worst first
 
 | Page | Tab | Score | Refs | cn | Unsourced sections | Banners |
 |---|---|---|---|---|---|---|
 | Sophia (Gnosticism) | Gnostic | 27 | 38 | 0 | 5 | Expert needed, More citations needed (section), Religious text primary |
-| Gnosticism | Gnostic | 25 | 365 | 21 | 0 | Citation style |
 | Gnosticism | Gnostic | 25 | 365 | 21 | 0 | Citation style |
 | Cerdo (Gnostic) | Gnostic | 21 | 0 | 0 | 3 | One source |
 | Aeon (Gnosticism) | Gnostic | 20 | 10 | 5 | 5 |  |
@@ -47,8 +46,6 @@
 | Heracleon | Gnostic | 6 | 3 | 0 | 1 |  |
 | Simon Magus in popular culture | Gnostic | 6 | 7 | 0 | 2 |  |
 | Royaume d'Araucanie et de Patagonie | Royalty | 6 | 0 | 0 | 2 |  |
-| Gnostic church | Gnostic | 5 | 0 | 0 | 0 |  |
-| Gnostic Mass | Gnostic | 5 | 0 | 0 | 0 |  |
 | Pleroma | Gnostic | 5 | 16 | 1 | 0 | Needs update |
 | Bogomilism | Gnostic | 5 | 54 | 5 | 0 |  |
 | Askew Codex | Gnostic | 5 | 3 | 1 | 0 | More citations needed, Stub |
@@ -64,19 +61,22 @@
 | Sarkic | Gnostic | 4 | 13 | 0 | 0 | More citations needed, Stub |
 | Divine spark | Gnostic | 4 | 6 | 0 | 0 | Lead too short |
 | Pneumatic (Gnosticism) | Gnostic | 4 | 1 | 1 | 0 |  |
+| Abraxas | Gnostic | 4 | 57 | 0 | 0 | More citations needed (section) |
+| Setheus | Gnostic | 4 | 1 | 0 | 0 | More citations needed, Stub |
+| Marcosians | Gnostic | 4 | 2 | 1 | 0 |  |
 
 ## Most-wanted red links
 
 - Flying Road Pagoda (14)
 - Puxi Fushou Palace (14)
 - Leshan Temple (14)
-- Divine embodiment (4)
-- Simone Pétrement (3)
-- Ernest Anton Lewald (2)
-- Religious marketplace (2)
+- Divine embodiment (3)
+- Simone Pétrement (2)
 - Alexander Böhlig (2)
 - Jean Doresse (2)
 - Syzygy (gnosticism) (1)
+- Ernest Anton Lewald (1)
+- Religious marketplace (1)
 - Frank Reynolds (academic) (1)
 - Simeon von Habsburg (1)
 - Order of the Civil and Military Merit (Toscana) (1)

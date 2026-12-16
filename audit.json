@@ -6,6 +6,7 @@
    "title": "Sophia (Gnosticism)",
    "length": 54988,
    "refs": 38,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -33,6 +34,7 @@
    "title": "Gnosticism",
    "length": 162566,
    "refs": 365,
+   "disambiguation": false,
    "inline": {
     "page needed": 7,
     "cn": 7,
@@ -61,6 +63,7 @@
    "title": "Cerdo (Gnostic)",
    "length": 8133,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -82,6 +85,7 @@
    "title": "Aeon (Gnosticism)",
    "length": 34405,
    "refs": 10,
+   "disambiguation": false,
    "inline": {
     "cn": 4,
     "who": 1
@@ -106,6 +110,7 @@
    "title": "Manichaeism",
    "length": 154955,
    "refs": 187,
+   "disambiguation": false,
    "inline": {
     "cn": 11,
     "when": 2,
@@ -132,6 +137,7 @@
    "title": "Lord of the manor",
    "length": 37934,
    "refs": 41,
+   "disambiguation": false,
    "inline": {
     "clarify": 1,
     "cn": 1
@@ -157,6 +163,7 @@
    "title": "Sacred Military Constantinian Order of Saint George",
    "length": 68653,
    "refs": 35,
+   "disambiguation": false,
    "inline": {
     "cn": 9,
     "full citation": 1,
@@ -188,6 +195,7 @@
    "title": "Empire of Atlantium",
    "length": 10831,
    "refs": 11,
+   "disambiguation": false,
    "inline": {
     "cn": 2
    },
@@ -210,6 +218,7 @@
    "title": "Dositheos (Samaritan)",
    "length": 12877,
    "refs": 30,
+   "disambiguation": false,
    "inline": {
     "cn": 5
    },
@@ -237,6 +246,7 @@
    "title": "Order of Saint Lazarus (statuted 1910)",
    "length": 77133,
    "refs": 99,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -269,6 +279,7 @@
    "title": "Pistis Sophia",
    "length": 28052,
    "refs": 17,
+   "disambiguation": false,
    "inline": {
     "cn": 9
    },
@@ -290,6 +301,7 @@
    "title": "Marcus (Marcosian)",
    "length": 3663,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -313,6 +325,7 @@
    "title": "Apocryphon of John",
    "length": 17672,
    "refs": 5,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -336,6 +349,7 @@
    "title": "Small Heath",
    "length": 24178,
    "refs": 23,
+   "disambiguation": false,
    "inline": {
     "when": 1,
     "cn": 3
@@ -360,6 +374,7 @@
    "title": "Ladonia (micronation)",
    "length": 17492,
    "refs": 20,
+   "disambiguation": false,
    "inline": {
     "cn": 1,
     "who": 1
@@ -382,6 +397,7 @@
    "title": "Wythall",
    "length": 14750,
    "refs": 29,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -404,6 +420,7 @@
    "title": "Archontics",
    "length": 4466,
    "refs": 3,
+   "disambiguation": false,
    "inline": {
     "cn": 5
    },
@@ -427,6 +444,7 @@
    "title": "Acts of Thomas",
    "length": 12925,
    "refs": 6,
+   "disambiguation": false,
    "inline": {
     "cn": 7,
     "dubious": 1
@@ -447,6 +465,7 @@
    "title": "Theudas (teacher of Valentinus)",
    "length": 4125,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -465,6 +484,7 @@
    "title": "Colarbasians",
    "length": 10149,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -482,6 +502,7 @@
    "title": "Monoimus",
    "length": 6550,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -499,6 +520,7 @@
    "title": "Araukanya ve Patagonya Krallığı",
    "length": 5924,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -518,6 +540,7 @@
    "title": "Ophites",
    "length": 28607,
    "refs": 8,
+   "disambiguation": false,
    "inline": {
     "page needed": 1
    },
@@ -538,6 +561,7 @@
    "title": "Gospel of Truth",
    "length": 15645,
    "refs": 11,
+   "disambiguation": false,
    "inline": {
     "who": 1,
     "cn": 5
@@ -558,6 +582,7 @@
    "title": "Catharism",
    "length": 103341,
    "refs": 222,
+   "disambiguation": false,
    "inline": {
     "when": 1,
     "cn": 2,
@@ -580,6 +605,7 @@
    "title": "Gnosticism and Neoplatonism",
    "length": 16924,
    "refs": 12,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -600,6 +626,7 @@
    "title": "Boris Skossyreff",
    "length": 42127,
    "refs": 72,
+   "disambiguation": false,
    "inline": {
     "dubious": 3,
     "when": 1
@@ -622,6 +649,7 @@
    "title": "Regno di Araucanía e Patagonia",
    "length": 9111,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -642,6 +670,7 @@
    "title": "Barbelo",
    "length": 15472,
    "refs": 5,
+   "disambiguation": false,
    "inline": {
     "page needed": 1
    },
@@ -663,6 +692,7 @@
    "title": "Ophite Diagrams",
    "length": 3920,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -678,6 +708,7 @@
    "title": "Seleucians",
    "length": 2625,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -697,6 +728,7 @@
    "title": "Alvechurch",
    "length": 9301,
    "refs": 11,
+   "disambiguation": false,
    "inline": {
     "unreliable source": 1,
     "cn": 3
@@ -717,6 +749,7 @@
    "title": "Gnosticism in modern times",
    "length": 39631,
    "refs": 69,
+   "disambiguation": false,
    "inline": {
     "cn": 6,
     "when": 1
@@ -737,6 +770,7 @@
    "title": "Marcionism",
    "length": 47017,
    "refs": 69,
+   "disambiguation": false,
    "inline": {
     "cn": 3,
     "page needed": 3,
@@ -764,6 +798,7 @@
    "title": "Five Trees",
    "length": 4796,
    "refs": 6,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -783,6 +818,7 @@
    "title": "Sabaoth (Gnosticism)",
    "length": 3765,
    "refs": 2,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -802,6 +838,7 @@
    "title": "Gospel of the Saviour",
    "length": 6334,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -819,6 +856,7 @@
    "title": "Ogdoad (Gnosticism)",
    "length": 17256,
    "refs": 2,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -838,6 +876,7 @@
    "title": "Basilidians",
    "length": 28643,
    "refs": 28,
+   "disambiguation": false,
    "inline": {
     "who": 1
    },
@@ -857,6 +896,7 @@
    "title": "Heracleon",
    "length": 15091,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -874,6 +914,7 @@
    "title": "Simon Magus in popular culture",
    "length": 10959,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -894,6 +935,7 @@
    "title": "Royaume d'Araucanie et de Patagonie",
    "length": 2376,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -912,6 +954,7 @@
    "title": "Pleroma",
    "length": 20439,
    "refs": 16,
+   "disambiguation": false,
    "inline": {
     "better source": 1
    },
@@ -931,6 +974,7 @@
    "title": "Bogomilism",
    "length": 49261,
    "refs": 54,
+   "disambiguation": false,
    "inline": {
     "cn": 4,
     "full citation": 1
@@ -959,6 +1003,7 @@
    "title": "Askew Codex",
    "length": 3481,
    "refs": 3,
+   "disambiguation": false,
    "inline": {
     "clarify": 1
    },
@@ -979,6 +1024,7 @@
    "title": "Self-styled order",
    "length": 10956,
    "refs": 12,
+   "disambiguation": false,
    "inline": {
     "cn": 2
    },
@@ -1000,6 +1046,7 @@
    "title": "Astati",
    "length": 581,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1021,6 +1068,7 @@
    "title": "Shabuhragan",
    "length": 5951,
    "refs": 6,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1052,6 +1100,7 @@
    "title": "League of Mercy",
    "length": 17687,
    "refs": 27,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1071,6 +1120,7 @@
    "title": "Vilatte orders",
    "length": 34913,
    "refs": 31,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1090,6 +1140,7 @@
    "title": "Hawkesley",
    "length": 2479,
    "refs": 0,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1107,6 +1158,7 @@
    "title": "Basilides",
    "length": 30212,
    "refs": 92,
+   "disambiguation": false,
    "inline": {
     "cn": 4
    },
@@ -1124,6 +1176,7 @@
    "title": "Valentinianism",
    "length": 47605,
    "refs": 87,
+   "disambiguation": false,
    "inline": {
     "cn": 2,
     "failed verification": 1,
@@ -1145,6 +1198,7 @@
    "title": "Demiurge",
    "length": 44197,
    "refs": 57,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1166,6 +1220,7 @@
    "title": "Sarkic",
    "length": 6472,
    "refs": 13,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1184,6 +1239,7 @@
    "title": "Divine spark",
    "length": 4586,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1203,6 +1259,7 @@
    "title": "Pneumatic (Gnosticism)",
    "length": 4717,
    "refs": 1,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1220,6 +1277,7 @@
    "title": "Abraxas",
    "length": 50662,
    "refs": 57,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1239,6 +1297,7 @@
    "title": "Setheus",
    "length": 2772,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1260,6 +1319,7 @@
    "title": "Marcosians",
    "length": 8448,
    "refs": 2,
+   "disambiguation": false,
    "inline": {
     "full citation": 1
    },
@@ -1277,6 +1337,7 @@
    "title": "Perates",
    "length": 11549,
    "refs": 11,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1294,6 +1355,7 @@
    "title": "Nicolaism",
    "length": 29822,
    "refs": 34,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1311,6 +1373,7 @@
    "title": "Quqites",
    "length": 2758,
    "refs": 2,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1329,6 +1392,7 @@
    "title": "Gnostic Church of France",
    "length": 7844,
    "refs": 7,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1351,6 +1415,7 @@
    "title": "Book of the Secret Supper",
    "length": 6746,
    "refs": 4,
+   "disambiguation": false,
    "inline": {
     "cn": 4
    },
@@ -1368,6 +1433,7 @@
    "title": "Rethinking \"Gnosticism\"",
    "length": 2296,
    "refs": 2,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1386,6 +1452,7 @@
    "title": "Einar Thomassen",
    "length": 2940,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1406,6 +1473,7 @@
    "title": "Guy Stair Sainty",
    "length": 14269,
    "refs": 17,
+   "disambiguation": false,
    "inline": {
     "cn": 4
    },
@@ -1425,6 +1493,7 @@
    "title": "Hollywood, Worcestershire",
    "length": 10161,
    "refs": 19,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1444,6 +1513,7 @@
    "title": "Wythall railway station",
    "length": 4751,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1461,6 +1531,7 @@
    "title": "Mani (prophet)",
    "length": 36226,
    "refs": 46,
+   "disambiguation": false,
    "inline": {
     "clarify": 1
    },
@@ -1485,6 +1556,7 @@
    "title": "Seduction of the Archons (Manichaeism)",
    "length": 6783,
    "refs": 10,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1506,6 +1578,7 @@
    "title": "Rowney Green",
    "length": 3893,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -1524,6 +1597,7 @@
    "title": "Naassenes",
    "length": 13996,
    "refs": 18,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -1541,6 +1615,7 @@
    "title": "Sethianism",
    "length": 20742,
    "refs": 33,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -1558,6 +1633,7 @@
    "title": "Mandaeism",
    "length": 105864,
    "refs": 217,
+   "disambiguation": false,
    "inline": {
     "dubious": 1,
     "clarify": 1,
@@ -1577,6 +1653,7 @@
    "title": "Tripartite Tractate",
    "length": 14118,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -1592,6 +1669,7 @@
    "title": "Treatise on the Resurrection",
    "length": 8838,
    "refs": 16,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -1609,6 +1687,7 @@
    "title": "Bruce Codex",
    "length": 6292,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -1626,6 +1705,7 @@
    "title": "Letter to Flora",
    "length": 5463,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -1643,6 +1723,7 @@
    "title": "Valentinus (Gnostic)",
    "length": 25361,
    "refs": 33,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -1663,6 +1744,7 @@
    "title": "Kingdom of Araucanía and Patagonia",
    "length": 16529,
    "refs": 33,
+   "disambiguation": false,
    "inline": {
     "cn": 3
    },
@@ -1684,6 +1766,7 @@
    "title": "Principality of Hutt River",
    "length": 54872,
    "refs": 69,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1701,6 +1784,7 @@
    "title": "Kingdom of Redonda",
    "length": 34687,
    "refs": 62,
+   "disambiguation": false,
    "inline": {
     "cn": 2,
     "clarify": 1
@@ -1721,6 +1805,7 @@
    "title": "Thomas Anson, 1st Viscount Anson",
    "length": 9551,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -1738,6 +1823,7 @@
    "title": "Naassene Fragment",
    "length": 9165,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -1755,6 +1841,7 @@
    "title": "St Mary's Church, Wythall",
    "length": 3963,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -1772,6 +1859,7 @@
    "title": "Gospel of Philip",
    "length": 23353,
    "refs": 28,
+   "disambiguation": false,
    "inline": {
     "OR": 1,
     "cn": 1
@@ -1793,6 +1881,7 @@
    "title": "Tatian",
    "length": 20851,
    "refs": 18,
+   "disambiguation": false,
    "inline": {
     "cn": 2
    },
@@ -1810,6 +1899,7 @@
    "title": "Georg Friedrich Prinz von Preussen",
    "length": 19903,
    "refs": 30,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1827,6 +1917,7 @@
    "title": "Docetism",
    "length": 20525,
    "refs": 53,
+   "disambiguation": false,
    "inline": {},
    "dead": 2,
    "banners": [],
@@ -1842,6 +1933,7 @@
    "title": "List of Mandaic manuscripts",
    "length": 81707,
    "refs": 90,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1869,6 +1961,7 @@
    "title": "Self-proclaimed monarchy",
    "length": 26300,
    "refs": 52,
+   "disambiguation": false,
    "inline": {
     "failed verification": 1,
     "full citation": 1
@@ -1890,6 +1983,7 @@
    "title": "Autogenes",
    "length": 1457,
    "refs": 3,
+   "disambiguation": false,
    "inline": {
     "clarify": 1
    },
@@ -1909,6 +2003,7 @@
    "title": "Carpocrates",
    "length": 12056,
    "refs": 8,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1926,6 +2021,7 @@
    "title": "Simon Magus",
    "length": 30546,
    "refs": 41,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1943,6 +2039,7 @@
    "title": "Nag Hammadi library",
    "length": 39317,
    "refs": 34,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1963,6 +2060,7 @@
    "title": "List of Gnostic sects",
    "length": 5739,
    "refs": 17,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -1984,6 +2082,7 @@
    "title": "Encratites",
    "length": 5244,
    "refs": 12,
+   "disambiguation": false,
    "inline": {
     "which": 1
    },
@@ -2004,6 +2103,7 @@
    "title": "Ecclesia Gnostica Catholica",
    "length": 16421,
    "refs": 17,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2024,6 +2124,7 @@
    "title": "Johannite Church",
    "length": 1738,
    "refs": 2,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2043,6 +2144,7 @@
    "title": "Sophia of Jesus Christ",
    "length": 4424,
    "refs": 4,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2062,6 +2164,7 @@
    "title": "Prayer of the Apostle Paul",
    "length": 4564,
    "refs": 4,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2079,6 +2182,7 @@
    "title": "Hymn of the Pearl",
    "length": 9129,
    "refs": 5,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2096,6 +2200,7 @@
    "title": "Philippe Boiry",
    "length": 7419,
    "refs": 13,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2113,6 +2218,7 @@
    "title": "Michel Roger Lafosse",
    "length": 12017,
    "refs": 13,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2130,6 +2236,7 @@
    "title": "Ghassanids",
    "length": 43636,
    "refs": 78,
+   "disambiguation": false,
    "inline": {},
    "dead": 1,
    "banners": [],
@@ -2150,6 +2257,7 @@
    "title": "Principality of Sealand",
    "length": 42324,
    "refs": 53,
+   "disambiguation": false,
    "inline": {},
    "dead": 1,
    "banners": [],
@@ -2165,6 +2273,7 @@
    "title": "Grand Duchy of Avram",
    "length": 6241,
    "refs": 6,
+   "disambiguation": false,
    "inline": {
     "when": 1
    },
@@ -2182,6 +2291,7 @@
    "title": "George Anson (politician, born 1731)",
    "length": 6045,
    "refs": 2,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2199,6 +2309,7 @@
    "title": "Gospel of Judas",
    "length": 48824,
    "refs": 80,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2216,6 +2327,7 @@
    "title": "Gospel of Eve",
    "length": 4162,
    "refs": 5,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2233,6 +2345,7 @@
    "title": "Bardaisan",
    "length": 28420,
    "refs": 67,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2250,6 +2363,7 @@
    "title": "Buddhism and Gnosticism",
    "length": 12125,
    "refs": 29,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2267,6 +2381,7 @@
    "title": "Personification of wisdom",
    "length": 8357,
    "refs": 10,
+   "disambiguation": false,
    "inline": {
     "cn": 1
    },
@@ -2284,6 +2399,7 @@
    "title": "Chinese Manichaeism",
    "length": 22290,
    "refs": 20,
+   "disambiguation": false,
    "inline": {
     "better source": 1
    },
@@ -2302,41 +2418,10 @@
   {
    "tab": "Gnostic",
    "wiki": "en.wikipedia.org",
-   "title": "Gnostic church",
-   "length": 497,
-   "refs": 0,
-   "inline": {},
-   "dead": 0,
-   "banners": [],
-   "unsourced_sections": [],
-   "refs_per_k": 0.0,
-   "no_refs_at_all": true,
-   "red_links": [],
-   "score": 0,
-   "disambiguation": true
-  },
-  {
-   "tab": "Gnostic",
-   "wiki": "en.wikipedia.org",
-   "title": "Gnostic Mass",
-   "length": 461,
-   "refs": 0,
-   "inline": {},
-   "dead": 0,
-   "banners": [],
-   "unsourced_sections": [],
-   "refs_per_k": 0.0,
-   "no_refs_at_all": true,
-   "red_links": [],
-   "score": 0,
-   "disambiguation": true
-  },
-  {
-   "tab": "Gnostic",
-   "wiki": "en.wikipedia.org",
    "title": "Luminary (Gnosticism)",
    "length": 4955,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2352,6 +2437,7 @@
    "title": "Borborites",
    "length": 13894,
    "refs": 13,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2367,6 +2453,7 @@
    "title": "Hypsiphrone",
    "length": 4289,
    "refs": 10,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2384,6 +2471,7 @@
    "title": "Thomasines",
    "length": 18331,
    "refs": 30,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2399,6 +2487,7 @@
    "title": "Proto-Gnosticism",
    "length": 8646,
    "refs": 21,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2414,6 +2503,7 @@
    "title": "Pseudo-Gnosticism",
    "length": 1769,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2428,9 +2518,42 @@
   {
    "tab": "Gnostic",
    "wiki": "en.wikipedia.org",
+   "title": "Gnostic church",
+   "length": 497,
+   "refs": 0,
+   "disambiguation": true,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
+   "title": "Gnostic Mass",
+   "length": 461,
+   "refs": 0,
+   "disambiguation": true,
+   "inline": {},
+   "dead": 0,
+   "banners": [],
+   "unsourced_sections": [],
+   "refs_per_k": 0.0,
+   "no_refs_at_all": true,
+   "red_links": [],
+   "score": 0
+  },
+  {
+   "tab": "Gnostic",
+   "wiki": "en.wikipedia.org",
    "title": "Gnostic Society",
    "length": 2613,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2448,6 +2571,7 @@
    "title": "Jules Doinel",
    "length": 5864,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2465,6 +2589,7 @@
    "title": "Zostrianos",
    "length": 19048,
    "refs": 10,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2480,6 +2605,7 @@
    "title": "Allogenes",
    "length": 14751,
    "refs": 11,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2497,6 +2623,7 @@
    "title": "Trimorphic Protennoia",
    "length": 6698,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2512,6 +2639,7 @@
    "title": "Ecclesia Gnostica",
    "length": 19769,
    "refs": 19,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2529,6 +2657,7 @@
    "title": "Cainites",
    "length": 7485,
    "refs": 14,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2546,6 +2675,7 @@
    "title": "Seven Sermons to the Dead",
    "length": 5766,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2561,6 +2691,7 @@
    "title": "The Thunder, Perfect Mind",
    "length": 11522,
    "refs": 13,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2576,6 +2707,7 @@
    "title": "Hypostasis of the Archons",
    "length": 40404,
    "refs": 210,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2591,6 +2723,7 @@
    "title": "On the Origin of the World",
    "length": 8708,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2606,6 +2739,7 @@
    "title": "Holy Book of the Great Invisible Spirit",
    "length": 9010,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2621,6 +2755,7 @@
    "title": "Yaldabaoth",
    "length": 52005,
    "refs": 40,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2639,6 +2774,7 @@
    "title": "Archon (Gnosticism)",
    "length": 23777,
    "refs": 36,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2658,6 +2794,7 @@
    "title": "Syntagma of Hippolytus",
    "length": 5172,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2673,6 +2810,7 @@
    "title": "Gnosis",
    "length": 30418,
    "refs": 47,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2688,6 +2826,7 @@
    "title": "Monad (Gnosticism)",
    "length": 5441,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2703,6 +2842,7 @@
    "title": "Kenoma",
    "length": 7518,
    "refs": 11,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2718,6 +2858,7 @@
    "title": "Samael",
    "length": 25887,
    "refs": 34,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2733,6 +2874,7 @@
    "title": "Norea",
    "length": 6684,
    "refs": 16,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2748,6 +2890,7 @@
    "title": "Astaphaios",
    "length": 1708,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2765,6 +2908,7 @@
    "title": "Astanphaeus",
    "length": 4240,
    "refs": 10,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2780,6 +2924,7 @@
    "title": "Yao (Gnosticism)",
    "length": 2023,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2797,6 +2942,7 @@
    "title": "Kalyptos",
    "length": 1018,
    "refs": 2,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2814,6 +2960,7 @@
    "title": "Protophanes",
    "length": 1000,
    "refs": 2,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2831,6 +2978,7 @@
    "title": "Youel (Gnosticism)",
    "length": 1004,
    "refs": 2,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2848,6 +2996,7 @@
    "title": "Micheus, Michar, and Mnesinous",
    "length": 1619,
    "refs": 2,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2865,6 +3014,7 @@
    "title": "Yesseus Mazareus Yessedekeus",
    "length": 3716,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2880,6 +3030,7 @@
    "title": "Simonians",
    "length": 19722,
    "refs": 30,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2895,6 +3046,7 @@
    "title": "Carpocratians",
    "length": 12734,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2910,6 +3062,7 @@
    "title": "Elcesaites",
    "length": 14155,
    "refs": 18,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2925,6 +3078,7 @@
    "title": "Cerdonians",
    "length": 1564,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2942,6 +3096,7 @@
    "title": "Antitactae",
    "length": 2307,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2961,6 +3116,7 @@
    "title": "Valesians",
    "length": 2115,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -2980,6 +3136,7 @@
    "title": "Stratiotici",
    "length": 4281,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -2997,6 +3154,7 @@
    "title": "Marcianists",
    "length": 3277,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3016,6 +3174,7 @@
    "title": "Kentaeans",
    "length": 5082,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3031,6 +3190,7 @@
    "title": "Ecclesia Pistis Sophia",
    "length": 3832,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3046,6 +3206,7 @@
    "title": "Gospel of Thomas",
    "length": 90580,
    "refs": 291,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3066,6 +3227,7 @@
    "title": "Apocalypse of Adam",
    "length": 7197,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3081,6 +3243,7 @@
    "title": "Three Steles of Seth",
    "length": 9517,
    "refs": 14,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3096,6 +3259,7 @@
    "title": "Marsanes",
    "length": 7966,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3111,6 +3275,7 @@
    "title": "Thought of Norea",
    "length": 11033,
    "refs": 44,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3126,6 +3291,7 @@
    "title": "Melchizedek (text)",
    "length": 4073,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -3143,6 +3309,7 @@
    "title": "Second Treatise of the Great Seth",
    "length": 16346,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3158,6 +3325,7 @@
    "title": "Paraphrase of Shem",
    "length": 9585,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3173,6 +3341,7 @@
    "title": "Epistle of Eugnostos",
    "length": 8340,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3188,6 +3357,7 @@
    "title": "Valentinian Exposition",
    "length": 7950,
    "refs": 9,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3203,6 +3373,7 @@
    "title": "Interpretation of Knowledge",
    "length": 6020,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3218,6 +3389,7 @@
    "title": "Exegesis on the Soul",
    "length": 8342,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3235,6 +3407,7 @@
    "title": "Testimony of Truth",
    "length": 20701,
    "refs": 80,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3250,6 +3423,7 @@
    "title": "Apocryphon of James",
    "length": 7090,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3265,6 +3439,7 @@
    "title": "Book of Thomas the Contender",
    "length": 7231,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3280,6 +3455,7 @@
    "title": "Dialogue of the Saviour",
    "length": 5992,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3295,6 +3471,7 @@
    "title": "First Apocalypse of James",
    "length": 8224,
    "refs": 9,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3310,6 +3487,7 @@
    "title": "Second Apocalypse of James",
    "length": 7197,
    "refs": 12,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3325,6 +3503,7 @@
    "title": "Gnostic Apocalypse of Peter",
    "length": 31636,
    "refs": 61,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3342,6 +3521,7 @@
    "title": "Letter of Peter to Philip",
    "length": 26556,
    "refs": 28,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3359,6 +3539,7 @@
    "title": "Acts of Peter and the Twelve",
    "length": 14096,
    "refs": 50,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3376,6 +3557,7 @@
    "title": "Teachings of Silvanus",
    "length": 8187,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3391,6 +3573,7 @@
    "title": "Sentences of Sextus",
    "length": 5354,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3406,6 +3589,7 @@
    "title": "Authoritative Discourse",
    "length": 19945,
    "refs": 86,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3421,6 +3605,7 @@
    "title": "Concept of Our Great Power",
    "length": 6752,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3436,6 +3621,7 @@
    "title": "The Discourse on the Eighth and Ninth",
    "length": 4785,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -3453,6 +3639,7 @@
    "title": "Prayer of Thanksgiving",
    "length": 4088,
    "refs": 9,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3468,6 +3655,7 @@
    "title": "Asclepius (treatise)",
    "length": 15325,
    "refs": 25,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3483,6 +3671,7 @@
    "title": "Nag Hammadi Codex II",
    "length": 5637,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3498,6 +3687,7 @@
    "title": "Nag Hammadi Codex XIII",
    "length": 6197,
    "refs": 12,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3515,6 +3705,7 @@
    "title": "List of Gnostic texts",
    "length": 10380,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3530,6 +3721,7 @@
    "title": "Berlin Codex",
    "length": 5751,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3545,6 +3737,7 @@
    "title": "Codex Tchacos",
    "length": 6948,
    "refs": 8,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3562,6 +3755,7 @@
    "title": "Books of Jeu",
    "length": 6203,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3577,6 +3771,7 @@
    "title": "Untitled Text",
    "length": 11182,
    "refs": 23,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3592,6 +3787,7 @@
    "title": "Coptic Apocalypse of Paul",
    "length": 17693,
    "refs": 34,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3607,6 +3803,7 @@
    "title": "Descent of Mary",
    "length": 2105,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -3624,6 +3821,7 @@
    "title": "Book of Elchasai",
    "length": 7284,
    "refs": 16,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3639,6 +3837,7 @@
    "title": "Apocryphon",
    "length": 1998,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -3658,6 +3857,7 @@
    "title": "Marcion of Sinope",
    "length": 28575,
    "refs": 42,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3675,6 +3875,7 @@
    "title": "Cerinthus",
    "length": 19162,
    "refs": 33,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3690,6 +3891,7 @@
    "title": "Saturninus of Antioch",
    "length": 6033,
    "refs": 12,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3707,6 +3909,7 @@
    "title": "Menander (Gnostic)",
    "length": 4662,
    "refs": 8,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3725,6 +3928,7 @@
    "title": "Ptolemy (Gnostic)",
    "length": 4031,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3740,6 +3944,7 @@
    "title": "Florinus (Gnostic)",
    "length": 2256,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -3757,6 +3962,7 @@
    "title": "Axionicus of Antioch",
    "length": 3163,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3772,6 +3978,7 @@
    "title": "Apelles (Gnostic)",
    "length": 10694,
    "refs": 21,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3789,6 +3996,7 @@
    "title": "Epiphanes (Gnostic)",
    "length": 4613,
    "refs": 8,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3806,6 +4014,7 @@
    "title": "Marcellina (Gnostic)",
    "length": 20589,
    "refs": 83,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3821,6 +4030,7 @@
    "title": "Justin (Gnostic)",
    "length": 5437,
    "refs": 8,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3836,6 +4046,7 @@
    "title": "Alcibiades of Apamea",
    "length": 2259,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -3853,6 +4064,7 @@
    "title": "Elkasai",
    "length": 2268,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -3870,6 +4082,7 @@
    "title": "Leucius Charinus",
    "length": 9194,
    "refs": 10,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3887,6 +4100,7 @@
    "title": "Nag Hammadi and Manichaean Studies",
    "length": 26034,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3906,6 +4120,7 @@
    "title": "Frédéric Luz",
    "length": 9782,
    "refs": 16,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3921,6 +4136,7 @@
    "title": "Orélie-Antoine de Tounens",
    "length": 14293,
    "refs": 18,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3936,6 +4152,7 @@
    "title": "International Commission for Orders of Chivalry",
    "length": 10694,
    "refs": 14,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3956,6 +4173,7 @@
    "title": "Sovereign Military Order of the Temple of Jerusalem",
    "length": 6098,
    "refs": 16,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3971,6 +4189,7 @@
    "title": "Order of Saint Lazarus",
    "length": 20853,
    "refs": 21,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -3991,6 +4210,7 @@
    "title": "Principality of Seborga",
    "length": 18546,
    "refs": 25,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4008,6 +4228,7 @@
    "title": "Dominion of Melchizedek",
    "length": 26201,
    "refs": 39,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4023,6 +4244,7 @@
    "title": "Attempts to claim Bir Tawil as a sovereign state",
    "length": 10696,
    "refs": 12,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4038,6 +4260,7 @@
    "title": "Earlswood, Warwickshire",
    "length": 5446,
    "refs": 11,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4057,6 +4280,7 @@
    "title": "Earlswood Lakes",
    "length": 12665,
    "refs": 13,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4072,6 +4296,7 @@
    "title": "Major's Green",
    "length": 6438,
    "refs": 12,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4087,6 +4312,7 @@
    "title": "Tidbury Green",
    "length": 2426,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4104,6 +4330,7 @@
    "title": "Earlswood railway station (West Midlands)",
    "length": 4783,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4121,6 +4348,7 @@
    "title": "Bromsgrove District",
    "length": 27346,
    "refs": 50,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4138,6 +4366,7 @@
    "title": "Draft:Clowes Wood and New Fallings Coppice",
    "length": 3952,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4153,6 +4382,7 @@
    "title": "Sir Francis Ford, 1st Baronet",
    "length": 10978,
    "refs": 13,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4168,6 +4398,7 @@
    "title": "St Clair-Ford baronets",
    "length": 5073,
    "refs": 15,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4193,6 +4424,7 @@
    "title": "Sir Francis Ford's Children Giving a Coin to a Beggar Boy",
    "length": 2363,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4210,6 +4442,7 @@
    "title": "Sophia Chichester",
    "length": 9089,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4225,6 +4458,7 @@
    "title": "Georgiana Welch",
    "length": 5676,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4240,6 +4474,7 @@
    "title": "John Colville, 9th Lord Colville of Culross",
    "length": 6778,
    "refs": 12,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4257,6 +4492,7 @@
    "title": "Gospel of Perfection",
    "length": 3367,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4274,6 +4510,7 @@
    "title": "Five Seals",
    "length": 4968,
    "refs": 3,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4289,6 +4526,7 @@
    "title": "Magarites",
    "length": 3842,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4306,6 +4544,7 @@
    "title": "Paulicianism",
    "length": 37739,
    "refs": 50,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4321,6 +4560,7 @@
    "title": "Bogomil (priest)",
    "length": 3418,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4336,6 +4576,7 @@
    "title": "Father of Greatness",
    "length": 6414,
    "refs": 9,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4355,6 +4596,7 @@
    "title": "Prince of Darkness (Manichaeism)",
    "length": 3833,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4374,6 +4616,7 @@
    "title": "Arzhang",
    "length": 12702,
    "refs": 11,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4393,6 +4636,7 @@
    "title": "Fundamental Epistle",
    "length": 2155,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4414,6 +4658,7 @@
    "title": "Cologne Mani-Codex",
    "length": 5087,
    "refs": 6,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4434,6 +4679,7 @@
    "title": "Hegemonius",
    "length": 3084,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4453,6 +4699,7 @@
    "title": "Ginza Rabba",
    "length": 34430,
    "refs": 49,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4468,6 +4715,7 @@
    "title": "Hayyi Rabbi",
    "length": 10271,
    "refs": 14,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4485,6 +4733,7 @@
    "title": "Romana Didulo",
    "length": 48159,
    "refs": 61,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4500,6 +4749,7 @@
    "title": "Peter Fitzek",
    "length": 11181,
    "refs": 18,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4515,6 +4765,7 @@
    "title": "Friedrich Maik",
    "length": 6474,
    "refs": 10,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4530,6 +4781,7 @@
    "title": "Jonas Lauwiner",
    "length": 12738,
    "refs": 23,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4545,6 +4797,7 @@
    "title": "Travis McHenry",
    "length": 12177,
    "refs": 24,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4560,6 +4813,7 @@
    "title": "Noah Musingku",
    "length": 15264,
    "refs": 25,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4575,6 +4829,7 @@
    "title": "Kingdom of Tavolara",
    "length": 5931,
    "refs": 11,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4590,6 +4845,7 @@
    "title": "Bertoleoni family",
    "length": 17089,
    "refs": 33,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4607,6 +4863,7 @@
    "title": "Leonard Casley",
    "length": 18199,
    "refs": 28,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4622,6 +4879,7 @@
    "title": "Roy Bates",
    "length": 14000,
    "refs": 17,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4637,6 +4895,7 @@
    "title": "Bernard-Raymond Fabré-Palaprat",
    "length": 13967,
    "refs": 24,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4652,6 +4911,7 @@
    "title": "Larmenius Charter",
    "length": 4252,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4669,6 +4929,7 @@
    "title": "Neo-Templarism",
    "length": 34968,
    "refs": 204,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4684,6 +4945,7 @@
    "title": "Ordo Sancti Stanislai",
    "length": 18762,
    "refs": 22,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4702,6 +4964,7 @@
    "title": "Scottish Knights Templar",
    "length": 21427,
    "refs": 19,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4719,6 +4982,7 @@
    "title": "Sovereign Military and Hospitaller Order of Saint John of Jerusalem, Oecumenical Knights of Malta",
    "length": 6909,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4734,6 +4998,7 @@
    "title": "Transport Museum Wythall",
    "length": 4350,
    "refs": 5,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4749,6 +5014,7 @@
    "title": "Woodrush High School",
    "length": 7543,
    "refs": 9,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4764,6 +5030,7 @@
    "title": "Whitlocks End railway station",
    "length": 5815,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4779,6 +5046,7 @@
    "title": "Beoley",
    "length": 16326,
    "refs": 26,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4794,6 +5062,7 @@
    "title": "Hopwood, Worcestershire",
    "length": 1854,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4811,6 +5080,7 @@
    "title": "Holt End, Worcestershire",
    "length": 2177,
    "refs": 2,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4828,6 +5098,7 @@
    "title": "Walker's Heath",
    "length": 2333,
    "refs": 4,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [
@@ -4845,6 +5116,7 @@
    "title": "Reino de la Araucanía y la Patagonia",
    "length": 45214,
    "refs": 54,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4865,6 +5137,7 @@
    "title": "Wythall",
    "length": 1237,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4880,6 +5153,7 @@
    "title": "Königreich von Araukanien und Patagonien",
    "length": 7450,
    "refs": 10,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4895,6 +5169,7 @@
    "title": "Reino da Araucânia e Patagônia",
    "length": 13225,
    "refs": 7,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4920,6 +5195,7 @@
    "title": "Araukanien och Patagonien",
    "length": 3890,
    "refs": 1,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -4938,6 +5214,7 @@
    "title": "Royaume d'Araucanie et de Patagonie",
    "length": 72313,
    "refs": 110,
+   "disambiguation": false,
    "inline": {},
    "dead": 0,
    "banners": [],
@@ -5027,7 +5304,7 @@
   },
   {
    "title": "Divine embodiment",
-   "count": 4,
+   "count": 3,
    "linked_from": [
     "Divine spark",
     "Exegesis on the Soul",
@@ -5036,24 +5313,10 @@
   },
   {
    "title": "Simone Pétrement",
-   "count": 3,
+   "count": 2,
    "linked_from": [
     "Gnosticism",
     "Yaldabaoth"
-   ]
-  },
-  {
-   "title": "Ernest Anton Lewald",
-   "count": 2,
-   "linked_from": [
-    "Gnosticism"
-   ]
-  },
-  {
-   "title": "Religious marketplace",
-   "count": 2,
-   "linked_from": [
-    "Gnosticism"
    ]
   },
   {
@@ -5077,6 +5340,20 @@
    "count": 1,
    "linked_from": [
     "Sophia (Gnosticism)"
+   ]
+  },
+  {
+   "title": "Ernest Anton Lewald",
+   "count": 1,
+   "linked_from": [
+    "Gnosticism"
+   ]
+  },
+  {
+   "title": "Religious marketplace",
+   "count": 1,
+   "linked_from": [
+    "Gnosticism"
    ]
   },
   {
