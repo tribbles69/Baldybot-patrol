@@ -38,6 +38,12 @@ Once a day (`.github/workflows/daily.yml`, 18:23 UTC) `daily.py`:
 It opens a `daily` issue only when something changed. Sweep hits also get
 `needs-review` so the evening Claude review looks at them.
 
+## Audit
+
+`audit.py` (run by `.github/workflows/audit.yml`, on demand) reads every watched page and
+writes `audit.json` and `audit.md`: references, citation-needed tags, dead links, banners,
+unsourced sections and a ranked list of red links. Edit `audit-request.txt` to run it again.
+
 ## Claude review
 
 A Claude scheduled task (Sonnet, daily at 19:39 UK time) reads open `needs-review` issues, checks each diff
