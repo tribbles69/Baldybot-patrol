@@ -207,6 +207,17 @@ Ginza Rabba
 List of Mandaic manuscripts
 Hayyi Rabbi
 
+# Templates (sidebars, navboxes, stub tag) shown on Gnostic articles
+Template:Gnosticism
+Template:Gnosticism topics
+Template:Gnosticism-stub
+Template:Nag Hammadi Codices
+Template:New Testament Apocrypha
+Template:Mandaeism
+Template:Mandaeism footer
+Template:Manichaeism sidebar
+Template:Manichaeism footer
+
 ## Royalty
 Kingdom of Araucanía and Patagonia
 es: Reino de la Araucanía y la Patagonia
