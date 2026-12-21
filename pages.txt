@@ -226,6 +226,10 @@ it: Regno di Araucanía e Patagonia
 pt: Reino da Araucânia e Patagônia
 sv: Araukanien och Patagonien
 fr: Royaume d'Araucanie et de Patagonie
+fr: Antoine de Tounens
+fr: Frédéric Luz
+pl: Królestwo Araukanii i Patagonii
+es: Orélie Antoine de Tounens
 tr: Araukanya ve Patagonya Krallığı
 Frédéric Luz
 Orélie-Antoine de Tounens

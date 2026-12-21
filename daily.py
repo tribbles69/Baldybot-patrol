@@ -8,6 +8,9 @@
    yesterday, which is how deletion, cleanup and AfC tags show up.
 3. Wikipedia-wide sweep: searches for each phrase in sweep.txt and reports
    pages that newly contain it, including pages not in the tracker.
+4. Deep sweep (sweep.py, settings in deep-sweep.txt): every edit by the tracked
+   accounts on any Wikimedia wiki, new links to watched sites and watched names
+   on the listed wikis.
 
 Categories come from categories.txt. Writes daily_state.json and, when there is anything to say, daily_report.md.
 """
@@ -18,6 +21,7 @@ import urllib.parse
 from datetime import datetime, timezone
 
 import patrol  # shared HTTP helpers, user agent and ROOT
+import sweep   # deep sweep: tracked accounts, links and names on many wikis
 
 ROOT = patrol.ROOT
 
@@ -187,18 +191,23 @@ def main():
     check_categories(state, pages, sections["New pages in watched categories"], problems)
     check_own(state, sections["Your articles"], problems)
     check_sweep(state, sections["Watch phrases found elsewhere on Wikipedia"], problems)
+    deep, deep_problems, deep_first = sweep.run(state.setdefault("deep", {}))
+    sections.update(deep)
+    problems += deep_problems
     state["_baselined"] = True
     save("daily_state.json", state)
 
     lines = []
     if first:
         lines.append("First daily run: baseline taken. Changes are reported from tomorrow.\n")
+    elif deep_first:
+        lines.append("Deep sweep added: baseline taken today. Its changes are reported from tomorrow.\n")
     for head, items in sections.items():
         if items:
             lines += [f"## {head}\n"] + items + [""]
     if problems:
         lines += ["## Bot problems\n"] + [f"- {p}" for p in problems] + [""]
-    has_news = any(sections.values()) or problems
+    has_news = any(sections.values()) or problems or (deep_first and not first)
     report = os.path.join(ROOT, "daily_report.md")
     if has_news:
         lines.append("_Read-only bot. It never edits Wikipedia._")
@@ -206,7 +215,8 @@ def main():
             f.write("\n".join(lines))
     elif os.path.exists(report):
         os.remove(report)
-    sweep_hits = bool(sections["Watch phrases found elsewhere on Wikipedia"])
+    sweep_hits = bool(sections["Watch phrases found elsewhere on Wikipedia"]) or \
+        any(deep.values())
     print(f"news={bool(has_news)} sweep_hits={sweep_hits} first={first}")
     gh_out = os.environ.get("GITHUB_OUTPUT")
     if gh_out:
