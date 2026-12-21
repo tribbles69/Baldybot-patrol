@@ -1,0 +1,46 @@
+# Deep sweep: part of the daily check (18:23 UTC). Covers every wiki below.
+# Four sections. One item per line. Lines starting with # are notes.
+# Add or remove lines in the GitHub app; the bot picks it up on its next run.
+
+## Accounts
+# Every edit these accounts make, on ANY Wikimedia wiki, gets reported,
+# with whether it's still the latest version of the page.
+# You also hear if an account is blocked, locked or turns up on a new wiki.
+LLA78
+PrinceAntoineV
+
+## Links
+# Any page on the wikis below that newly links to one of these sites.
+# Just the domain, no https://
+araucanie-patagonie.org
+ordredeletoiledusud.fr
+
+## Names
+# Searched on every wiki below (not just English like sweep.txt).
+Lafayne
+Antoine V
+Leaelfara
+Ordre de l'Étoile du Sud
+Orden de la Estrella del Sur
+
+## Wikis
+# Where the Links and Names checks look. Full web address, no https://
+en.wikipedia.org
+es.wikipedia.org
+fr.wikipedia.org
+de.wikipedia.org
+it.wikipedia.org
+pt.wikipedia.org
+pl.wikipedia.org
+sv.wikipedia.org
+nl.wikipedia.org
+ca.wikipedia.org
+oc.wikipedia.org
+eu.wikipedia.org
+ru.wikipedia.org
+uk.wikipedia.org
+simple.wikipedia.org
+www.wikidata.org
+commons.wikimedia.org
+fr.vikidia.org
+es.vikidia.org

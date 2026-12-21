@@ -12,6 +12,7 @@ looks like vandalism. **It never edits Wikipedia.** Every revert is a human call
 | `watchwords.txt` | Words that get an edit flagged if the edit adds them (hourly). |
 | `sweep.txt` | Phrases searched for across all of Wikipedia once a day. |
 | `categories.txt` | Categories watched for brand-new articles once a day. New ones are added to `pages.txt` for you. |
+| `deep-sweep.txt` | The deep sweep: accounts to follow everywhere, sites to watch for links, names to search, and which wikis to check. |
 | `audit-request.txt` | Change anything in it to run the full audit again. |
 
 Edit any of these in the GitHub app (open the file, pencil icon, commit). The bot
@@ -55,9 +56,27 @@ Once a day (`.github/workflows/daily.yml`, 18:23 UTC) `daily.py`:
 3. **Wikipedia-wide sweep:** searches all of Wikipedia (en, plus es/fr for the
    Araucanía names) for the phrases in `sweep.txt` and reports pages that newly
    contain one, including pages that aren't in the tracker.
+4. **Deep sweep:** see below.
 
 It opens a `daily` issue only when something changed. Sweep hits also get
 `needs-review` so the evening Claude review looks at them.
+
+## Deep sweep
+
+Part of the daily check. `sweep.py` reads `deep-sweep.txt` and checks:
+
+1. **Accounts:** every edit by each listed account on *any* Wikimedia wiki (all languages,
+   Wikidata, Commons, Meta), using the global account. Each edit comes with a diff link and
+   whether it's still the latest version of the page. You also hear when an account is
+   blocked or unblocked on a wiki, globally locked, or appears on a new wiki.
+2. **Links:** any page on the listed wikis that newly links to a watched site
+   (e.g. araucanie-patagonie.org), wherever it was added and whoever added it.
+3. **Names:** the listed names searched on every listed wiki, not just English.
+
+The first run takes a baseline; after that its finds go in the `daily` issue, with
+`needs-review` so the evening Claude review looks at them. A check that fails is
+reported once, not every run. Logged-out edits (temporary accounts) can't be followed by
+account, which is what the Links and Names checks are for.
 
 ## Audit
 
