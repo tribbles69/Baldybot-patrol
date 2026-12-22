@@ -28,7 +28,8 @@ picks the change up on its next run. Lines starting with `#` are notes.
 
 ## How it works
 
-Every hour (`.github/workflows/patrol.yml`) `patrol.py`:
+The schedule asks for every hour, but GitHub runs it late and skips turns: in practice about
+five times a day (December 2026). Each time (`.github/workflows/patrol.yml`) `patrol.py`:
 
 1. Asks each wiki for the latest revision of every page in `pages.txt`.
 2. For pages that changed since `state.json`, reads each new edit.
@@ -43,6 +44,9 @@ Every hour (`.github/workflows/patrol.yml`) `patrol.py`:
    whether each is **STILL LIVE** or already reverted. Routine edits are folded away.
    If nothing is flagged, no issue.
 5. Your own account (BaldyBassist) is never flagged.
+6. `tidy.py` then closes any open `patrol` issue where every flagged edit has been reverted
+   **and** every account behind them is blocked. If either is missing or unclear the issue
+   stays open. Reopen one and it won't be closed again. `daily` issues are never closed for you.
 
 ## Daily checks
 

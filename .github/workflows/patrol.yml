@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [patrol.py, watchwords.txt, .github/workflows/patrol.yml]
+    paths: [patrol.py, tidy.py, watchwords.txt, .github/workflows/patrol.yml]
 
 permissions:
   contents: write
@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Offline test
-        run: python tests/test_patrol.py > /dev/null
+        run: python tests/test_patrol.py > /dev/null && python tests/test_tidy.py > /dev/null
 
       - name: Check the watched pages
         id: run
@@ -54,3 +54,8 @@ jobs:
           gh label create needs-review --color FBCA04 --force >/dev/null 2>&1 || true
           printf '\n\ncc @%s\n' "${{ github.repository_owner }}" >> report.md
           gh issue create --title "$TITLE" --body-file report.md --label patrol --label needs-review
+
+      - name: Close alerts that are already dealt with
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tidy.py
