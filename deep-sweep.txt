@@ -17,8 +17,11 @@ ordredeletoiledusud.fr
 
 ## Names
 # Searched on every wiki below (not just English like sweep.txt).
+# For a common name, add ' + ' and some words: the page must then also contain a word
+# starting with at least one of them (Araucan finds Araucanie, Araucania, Araucanian).
+# Vikidia ignores the extra words, because its search is too basic for them.
 Lafayne
-Antoine V
+Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон
 Leaelfara
 Ordre de l'Étoile du Sud
 Orden de la Estrella del Sur
