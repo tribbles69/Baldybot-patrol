@@ -1,0 +1,10 @@
+# Sites the watchdog checks. One per line:   Name | address | words that must be on the page
+# It opens the address, looks for the words, then follows every link that stays inside
+# the site and checks the pages, pictures, scripts and files all load. Links between
+# the sites listed here are checked too. Lines starting with # are notes.
+
+Church of Barbelo | https://tribbles69.github.io/Church-of-barbelo-/ | Church of Barbelo
+Pleroma Archive | https://tribbles69.github.io/pleroma-archive/ | Pleroma Archive
+Ironlog | https://ironlog.aarondclews.workers.dev/ | Ironlog
+Ironlog (old GitHub copy) | https://tribbles69.github.io/Ironlog/ | Ironlog
+Clewsco | https://clewsco.aarondclews.workers.dev/ | Clewsco

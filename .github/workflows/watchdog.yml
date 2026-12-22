@@ -1,0 +1,36 @@
+name: Site watchdog
+
+on:
+  schedule:
+    - cron: "47 */2 * * *"   # every two hours; GitHub skips some
+  workflow_dispatch:
+  push:
+    paths: [watchdog/**, tests/test_watchdog.py, .github/workflows/watchdog.yml]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline test
+        run: python tests/test_watchdog.py > /dev/null
+      - name: Check the sites
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # On any branch but main it only prints what it finds.
+          DRY: ${{ github.ref != 'refs/heads/main' && '--dry-run' || '' }}
+        run: |
+          gh label create sites --color 1D76DB --force >/dev/null 2>&1 || true
+          python watchdog/watchdog.py $DRY
