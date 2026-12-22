@@ -8,7 +8,7 @@ H = "text/html"
 FILES = {
     "/a/": (H, '<title>Alpha</title><a href="p.html#x">p</a><img src="ok.png"><a href="/b/old/">b</a>'
                '<a href="https://example.com/x">out</a><a href="mailto:a@b.c">m</a>'
-               '<link rel="canonical" href="/a/nope"><a href="/other/">not ours</a>'),
+               '<link rel="canonical" href="/a/nope">'),
     "/a/p.html": (H, '<a href="./">home</a><a href="gone.html">x</a><script src="app.js"></script>'),
     "/a/ok.png": ("image/png", "x"),
     "/a/app.js": (H, "<title>front page instead</title>"),
@@ -33,17 +33,17 @@ threading.Thread(target=srv.serve_forever, daemon=True).start()
 B = f"http://127.0.0.1:{srv.server_port}"
 w.RETRY_WAIT = w.PAUSE = 0
 w.time.sleep = lambda s: None
-roots = [B + "/a/", B + "/b/"]
+hosts = {w.host(B)}
 
-got = w.check_site("A", B + "/a/", "Alpha", roots)
+got = w.check_site("A", B + "/a/", "Alpha", hosts)
 assert len(got) == 3, got
-assert any("/b/old/ not found (404)" in g for g in got)          # link across to our other site
+assert any("/b/old/ not found (404)" in g for g in got)          # same host, outside this site
 assert any("/a/gone.html not found" in g and "p.html" in g for g in got)
 assert any("/a/app.js missing" in g for g in got)                # 200, but not the file
-assert w.check_site("B", B + "/b/", "Beta", roots) == []
-assert "isn't on it any more" in w.check_site("B", B + "/b/", "Gamma", roots)[0]
-assert "site is down" in w.check_site("C", B + "/c/", "", roots)[0]
-assert "site is down" in w.check_site("D", "http://127.0.0.1:1/", "", roots)[0]
+assert w.check_site("B", B + "/b/", "Beta", hosts) == []
+assert "isn't on it any more" in w.check_site("B", B + "/b/", "Gamma", hosts)[0]
+assert "site is down" in w.check_site("C", B + "/c/", "", hosts)[0]
+assert "site is down" in w.check_site("D", "http://127.0.0.1:1/", "", hosts)[0]
 
 calls = []
 w.gh = lambda path, method="GET", fields=(): calls.append((method, path)) or {}

@@ -88,8 +88,8 @@ unsourced sections and a ranked list of red links. Edit `audit-request.txt` to r
 
 Separate from the Wikipedia bot. `watchdog/watchdog.py` (`.github/workflows/watchdog.yml`)
 checks the sites in `watchdog/sites.txt`: that each is up, the right words are on the front
-page, and every page, picture, script and file it links to loads. Links between the listed
-sites are checked too; links to other people's sites aren't. A site with a problem gets one
+page, and every page, picture, script and file it links to loads. Links to anything
+else on those same hosts are checked too; links to other people's sites aren't. A site with a problem gets one
 `sites` issue, which is updated if things change and closes by itself when it's fixed.
 No Claude involved. To add a site, add a line to `sites.txt`.
 

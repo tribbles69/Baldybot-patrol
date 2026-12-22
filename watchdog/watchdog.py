@@ -94,7 +94,11 @@ def fetch_twice(url):
     return res
 
 
-def check_site(name, start, words, roots):
+def host(url):
+    return urllib.parse.urlsplit(url).netloc.lower()
+
+
+def check_site(name, start, words, hosts):
     """List of problems, in plain English."""
     problem, _, html = fetch_twice(start)
     if problem:
@@ -105,8 +109,8 @@ def check_site(name, start, words, roots):
     seen, queue = {start}, [(u, start) for u in links_in(html, start)]
     while queue and len(seen) < MAX_URLS:
         url, came_from = queue.pop(0)
-        # Only our own sites: this one, or a link across to another in the list.
-        if url in seen or not any((url + "/").startswith(r) for r in roots):
+        # Only our own hosts. Pages outside this site are checked but not walked.
+        if url in seen or host(url) not in hosts:
             continue
         seen.add(url)
         time.sleep(PAUSE)
@@ -168,8 +172,8 @@ def update_issues(results, open_issues):
 
 def main(dry=False):
     sites = load_sites()
-    roots = [u for _, u, _ in sites]
-    results = {n: check_site(n, u, w, roots) for n, u, w in sites}
+    hosts = {host(u) for _, u, _ in sites}
+    results = {n: check_site(n, u, w, hosts) for n, u, w in sites}
     for name, problems in results.items():
         for p in problems:
             print(f"{name}: {p}")
