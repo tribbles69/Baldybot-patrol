@@ -75,7 +75,9 @@ Part of the daily check. `sweep.py` reads `deep-sweep.txt` and checks:
    blocked or unblocked on a wiki, globally locked, or appears on a new wiki.
 2. **Links:** any page on the listed wikis that newly links to a watched site
    (e.g. araucanie-patagonie.org), wherever it was added and whoever added it.
-3. **Names:** the listed names searched on every listed wiki, not just English.
+3. **Names:** the listed names searched on every listed wiki, not just English. A common
+   name can be narrowed with extra words, e.g. `Antoine V + Araucan, Patagon` (either word
+   will do). Files match on their description, not the text inside scanned books.
 
 The first run takes a baseline; after that its finds go in the `daily` issue, with
 `needs-review` so the evening Claude review looks at them. A check that fails is

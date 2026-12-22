@@ -98,7 +98,39 @@ def test_added_later():
     assert "Deep sweep added" in r and "242493318" not in r, r
 
 
+def test_narrowed_name():
+    """Extra words, no text from inside files, more than one page of results, clean switch."""
+    assert sweep.parse_name("Lafayne") == ("Lafayne", [])
+    assert sweep.parse_name("Antoine V + Araucan, Patagon*") == ("Antoine V", ["Araucan", "Patagon"])
+    asked, extra = [], []
+
+    def api(wiki, **p):
+        asked.append((wiki, p["srsearch"], p["srnamespace"]))
+        if p["srsearch"] == '"Antoine V" Araucan*':
+            if "sroffset" not in p:
+                return {"query": {"search": [{"title": "A"}]}, "continue": {"sroffset": 100}}
+            return {"query": {"search": [{"title": t} for t in ["B"] + extra]}}
+        return {"query": {"search": []}}
+
+    patrol.api, sweep.PAUSE = api, 0
+    line = "Antoine V + Araucan, Patagon"
+    settings = {"Names": [line], "Wikis": ["fr.wikipedia.org", "fr.vikidia.org"]}
+    state = {"names": {"fr.wikipedia.org|Antoine V": ["Old scanned book"]}}
+    out, problems = [], []
+    sweep.check_names(state, settings, out, problems, False)
+    assert out == [] and problems == []                  # fresh baseline, no flood
+    assert state["names"] == {f"fr.wikipedia.org|{line}": ["A", "B"], f"fr.vikidia.org|{line}": []}
+    assert ("fr.wikipedia.org", 'insource:"Antoine V" Patagon*', "6") in asked
+    assert [a[1] for a in asked if a[0] == "fr.vikidia.org"] == ['"Antoine V"']
+    assert all(a[1].startswith("insource:") for a in asked
+               if a[0] == "fr.wikipedia.org" and "6" in a[2])
+    extra.append("C")
+    sweep.check_names(state, settings, out, problems, False)
+    assert len(out) == 1 and out[0].startswith('- "Antoine V" now appears on [C]'), out
+
+
 if __name__ == "__main__":
     test_sweep()
     test_added_later()
+    test_narrowed_name()
     print("OK")

@@ -22,7 +22,9 @@ import patrol  # shared HTTP helpers, user agent and ROOT
 ROOT = patrol.ROOT
 SETTINGS = "deep-sweep.txt"
 PAUSE = 0.2          # seconds between requests, to stay polite
-SEARCH_NS = "0|6|14"  # articles, files, categories
+PAGE_NS = "0|14"     # articles, categories
+FILE_NS = "6"        # files
+MAX_HITS = 500       # most search results read per query
 META = "meta.wikimedia.org"
 
 
@@ -203,19 +205,50 @@ def check_links(state, settings, out, problems, first):
 
 
 # --------------------------------------------------------------- 3. names
-def search_titles(wiki, phrase):
-    q = call(wiki, action="query", list="search", srsearch=f'"{phrase}"',
-             srnamespace=SEARCH_NS, srlimit="100", srprop="")
-    return sorted(r["title"] for r in q.get("query", {}).get("search", []))
+def parse_name(line):
+    """'Antoine V + Araucan, Patagon' -> ('Antoine V', ['Araucan', 'Patagon']).
+    The page must contain the name and at least one word starting with one of the rest."""
+    phrase, _, rest = line.partition(" + ")
+    return phrase.strip(), [w.strip(" *") for w in rest.split(",") if w.strip(" *")]
+
+
+def search_all(wiki, query, namespaces):
+    titles, cont = set(), {}
+    while True:
+        q = call(wiki, action="query", list="search", srsearch=query,
+                 srnamespace=namespaces, srlimit="100", srprop="", **cont)
+        titles.update(r["title"] for r in q.get("query", {}).get("search", []))
+        offset = q.get("continue", {}).get("sroffset")
+        if not offset or offset >= MAX_HITS:
+            return titles
+        cont = {"sroffset": str(offset)}
+
+
+def search_titles(wiki, phrase, words=()):
+    # Vikidia has a basic search: no insource:, and "Araucan*" misses "d'Araucanie".
+    # It's small, so the plain name is enough there.
+    if wiki.endswith("vikidia.org"):
+        return sorted(search_all(wiki, f'"{phrase}"', PAGE_NS + "|" + FILE_NS))
+    titles = set()
+    for extra in [f" {w}*" for w in words] or [""]:
+        titles |= search_all(wiki, f'"{phrase}"{extra}', PAGE_NS)
+        # insource: reads a file's description page, not the text inside scanned books
+        titles |= search_all(wiki, f'insource:"{phrase}"{extra}', FILE_NS)
+    return sorted(titles)
 
 
 def check_names(state, settings, out, problems, first):
     seen = state.setdefault("names", {})
-    for phrase in settings["Names"]:
+    # forget names and wikis no longer listed; a changed line takes a fresh baseline
+    wanted = {f"{wiki}|{line}" for line in settings["Names"] for wiki in settings["Wikis"]}
+    for key in set(seen) - wanted:
+        del seen[key]
+    for line in settings["Names"]:
+        phrase, words = parse_name(line)
         for wiki in settings["Wikis"]:
-            key = f"{wiki}|{phrase}"
+            key = f"{wiki}|{line}"
             try:
-                titles = search_titles(wiki, phrase)
+                titles = search_titles(wiki, phrase, words)
             except Exception as e:  # noqa: BLE001
                 note_failure(state, f"names|{key}",
                              f'Search for "{phrase}" failed on {short(wiki)}: {e}', problems)
