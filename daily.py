@@ -11,6 +11,8 @@
 4. Deep sweep (sweep.py, settings in deep-sweep.txt): every edit by the tracked
    accounts on any Wikimedia wiki, new links to watched sites and watched names
    on the listed wikis.
+5. UK registers (registers.py, names in registers.txt): new companies and
+   charities using a watched name.
 
 Categories come from categories.txt. Writes daily_state.json and, when there is anything to say, daily_report.md.
 """
@@ -21,6 +23,7 @@ import urllib.parse
 from datetime import datetime, timezone
 
 import patrol  # shared HTTP helpers, user agent and ROOT
+import registers  # UK company and charity registers
 import sweep   # deep sweep: tracked accounts, links and names on many wikis
 
 ROOT = patrol.ROOT
@@ -194,6 +197,9 @@ def main():
     deep, deep_problems, deep_first = sweep.run(state.setdefault("deep", {}))
     sections.update(deep)
     problems += deep_problems
+    uk, uk_problems = registers.run(state.setdefault("registers", {}))
+    sections[registers.HEAD] = uk
+    problems += uk_problems
     state["_baselined"] = True
     save("daily_state.json", state)
 
@@ -216,7 +222,7 @@ def main():
     elif os.path.exists(report):
         os.remove(report)
     sweep_hits = bool(sections["Watch phrases found elsewhere on Wikipedia"]) or \
-        any(deep.values())
+        any(deep.values()) or bool(uk)
     print(f"news={bool(has_news)} sweep_hits={sweep_hits} first={first}")
     gh_out = os.environ.get("GITHUB_OUTPUT")
     if gh_out:
