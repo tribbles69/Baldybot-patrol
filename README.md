@@ -13,6 +13,7 @@ looks like vandalism. **It never edits Wikipedia.** Every revert is a human call
 | `sweep.txt` | Phrases searched for across all of Wikipedia once a day. |
 | `categories.txt` | Categories watched for brand-new articles once a day. New ones are added to `pages.txt` for you. |
 | `deep-sweep.txt` | The deep sweep: accounts to follow everywhere, sites to watch for links, names to search, and which wikis to check. |
+| `registers.txt` | Organisation names looked for on the UK company and charity registers once a day. |
 | `audit-request.txt` | Change anything in it to run the full audit again. |
 
 Edit any of these in the GitHub app (open the file, pencil icon, commit). The bot
@@ -61,6 +62,7 @@ Once a day (`.github/workflows/daily.yml`, 18:23 UTC) `daily.py`:
    Araucanía names) for the phrases in `sweep.txt` and reports pages that newly
    contain one, including pages that aren't in the tracker.
 4. **Deep sweep:** see below.
+5. **UK registers:** see below.
 
 It opens a `daily` issue only when something changed. Sweep hits also get
 `needs-review` so the evening Claude review looks at them.
@@ -83,6 +85,21 @@ The first run takes a baseline; after that its finds go in the `daily` issue, wi
 `needs-review` so the evening Claude review looks at them. A check that fails is
 reported once, not every run. Logged-out edits (temporary accounts) can't be followed by
 account, which is what the Links and Names checks are for.
+
+## UK registers
+
+Part of the daily check. `registers.py` looks for the names in `registers.txt` on:
+
+| Register | Needs |
+|---|---|
+| Charity Commission (England and Wales) | nothing |
+| Companies House | a free API key, saved as the repo secret `COMPANIES_HOUSE_KEY` |
+| OSCR (Scotland) | an API key from OSCR, saved as the repo secret `OSCR_KEY` |
+
+Add a secret under Settings > Secrets and variables > Actions. Never put a key in a file.
+A register with no key is mentioned once and then skipped. New matches, renames and changes
+of status go in the `daily` issue with `needs-review`. It matches names only, so a match may
+be unrelated. It keeps no addresses, officers or trustees. UK trade marks aren't covered.
 
 ## Audit
 

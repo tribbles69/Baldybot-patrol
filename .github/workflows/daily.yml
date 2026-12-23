@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [daily.py, categories.txt, sweep.txt, .github/workflows/daily.yml]
+    paths: [daily.py, registers.py, registers.txt, categories.txt, sweep.txt, .github/workflows/daily.yml]
 
 permissions:
   contents: write
@@ -26,9 +26,13 @@ jobs:
         with:
           python-version: "3.12"
       - name: Offline tests
-        run: python tests/test_daily.py > /dev/null && python tests/test_patrol.py > /dev/null
+        run: python tests/test_daily.py > /dev/null && python tests/test_registers.py > /dev/null && python tests/test_patrol.py > /dev/null
       - name: Run daily checks
         id: run
+        env:
+          # Optional. A register with no key is skipped.
+          COMPANIES_HOUSE_KEY: ${{ secrets.COMPANIES_HOUSE_KEY }}
+          OSCR_KEY: ${{ secrets.OSCR_KEY }}
         run: python daily.py
       - name: Save state
         run: |

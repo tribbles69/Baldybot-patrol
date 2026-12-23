@@ -1,0 +1,28 @@
+name: UK registers dry run
+
+# Tries the register check for real on a branch. It only prints what it finds.
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore: [main]
+    paths: [registers.py, registers.txt, tests/test_registers.py, .github/workflows/registers-test.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: python tests/test_registers.py && python tests/test_daily.py > /dev/null
+      - name: Dry run
+        env:
+          COMPANIES_HOUSE_KEY: ${{ secrets.COMPANIES_HOUSE_KEY }}
+          OSCR_KEY: ${{ secrets.OSCR_KEY }}
+        run: python registers.py --dry-run

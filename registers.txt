@@ -1,0 +1,13 @@
+# UK register check: part of the daily check (18:23 UTC).
+# Reports any company or charity whose name contains one of these.
+# One name per line. Accents, capitals and hyphens don't matter.
+# Use names of organisations, not people. Keep them specific:
+# plain "Southern Star" would match lots of unrelated companies.
+
+Araucania
+Araucanie
+Laure-Thérèse
+Order of the Southern Star
+Ordre de l'Étoile du Sud
+Orden de la Estrella del Sur
+Global Indigenous Monarchical Alliance
