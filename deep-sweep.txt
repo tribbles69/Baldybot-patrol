@@ -14,6 +14,12 @@ PrinceAntoineV
 # Just the domain, no https://
 araucanie-patagonie.org
 ordredeletoiledusud.fr
+# Other camps in the Araucania dispute
+araucanie.com
+araucania.org
+auspicestella.com
+araucanie.wordpress.com
+maison-royale-araucanie.over-blog.com
 
 ## Names
 # Searched on every wiki below (not just English like sweep.txt).
@@ -25,6 +31,14 @@ Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон
 Leaelfara
 Ordre de l'Étoile du Sud
 Orden de la Estrella del Sur
+# Other camps in the Araucania dispute
+Philippe Pichon + Araucan, Araukan
+Philippe Delorme + Araucan, Araukan
+Frédéric Luz
+François de La Garde + Araucan, Araukan
+Stanislas Parvulesco
+Philippe-Orllie
+Auspice Stella
 
 ## Wikis
 # Where the Links and Names checks look. Full web address, no https://
