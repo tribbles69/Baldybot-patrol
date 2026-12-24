@@ -8,6 +8,8 @@
 # You also hear if an account is blocked, locked or turns up on a new wiki.
 LLA78
 PrinceAntoineV
+# New on 24 Dec 2026, has only edited fr: Antoine V. No link to anyone established.
+PaulHaim
 
 ## Links
 # Any page on the wikis below that newly links to one of these sites.
