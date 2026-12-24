@@ -542,7 +542,6 @@
     "File:Royal Arms Araucania & Patagonia (Shield Only).svg"
    ],
    "commons.wikimedia.org|araucanie.com": [
-    "Category:Kingdom of Araucania and Patagonia",
     "Commons:Deletion requests/Archive/2016/10/13",
     "Commons:Deletion requests/Archive/2018/06/24",
     "Commons:Deletion requests/File:Arucanie 064col copy.jpg",
@@ -821,8 +820,6 @@
    "commons.wikimedia.org|Auspice Stella": [],
    "commons.wikimedia.org|François de La Garde + Araucan, Araukan": [],
    "commons.wikimedia.org|Frédéric Luz": [
-    "Category:Frédéric Luz",
-    "Category:Kingdom of Araucania and Patagonia",
     "File:Armes Turpin de Crissé.jpg",
     "File:Blason de la ville de Biars-sur-Cère (46).svg",
     "File:Blason famille fr Lassarat.svg",
@@ -1024,6 +1021,7 @@
    "fr.vikidia.org|Philippe-Orllie": [],
    "fr.vikidia.org|Stanislas Parvulesco": [],
    "fr.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
+    "Antoine V",
     "Fichier:Antoine V.jpg"
    ],
    "fr.wikipedia.org|Auspice Stella": [
@@ -1160,6 +1158,7 @@
     "République de Montmartre",
     "République de Paulava",
     "République de Saint-Malo",
+    "République de la Guyane indépendante",
     "République du Jämtland",
     "République du Madawaska",
     "République glaciaire",
@@ -1197,7 +1196,9 @@
     "Îles Abacos",
     "Îles du Frioul"
    ],
-   "fr.wikipedia.org|Lafayne": [],
+   "fr.wikipedia.org|Lafayne": [
+    "Antoine V"
+   ],
    "fr.wikipedia.org|Leaelfara": [],
    "fr.wikipedia.org|Orden de la Estrella del Sur": [],
    "fr.wikipedia.org|Ordre de l'Étoile du Sud": [
@@ -1208,6 +1209,7 @@
     "Royaume d'Araucanie et de Patagonie"
    ],
    "fr.wikipedia.org|Philippe Pichon + Araucan, Araukan": [
+    "Antoine V",
     "Frédéric Luz",
     "Royaume d'Araucanie et de Patagonie"
    ],
@@ -1469,10 +1471,26 @@
    "uk.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "uk.wikipedia.org|Philippe-Orllie": [],
    "uk.wikipedia.org|Stanislas Parvulesco": [],
-   "www.wikidata.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [],
+   "www.wikidata.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
+    "File:Antoine V.jpg"
+   ],
    "www.wikidata.org|Auspice Stella": [],
    "www.wikidata.org|François de La Garde + Araucan, Araukan": [],
-   "www.wikidata.org|Frédéric Luz": [],
+   "www.wikidata.org|Frédéric Luz": [
+    "File:Armes Turpin de Crissé.jpg",
+    "File:Blason de la ville de Biars-sur-Cère (46).svg",
+    "File:Blason famille fr Lassarat.svg",
+    "File:Blason famille fr Turpin de Crissé.svg",
+    "File:Coat of Arms of Frédéric Luz.png",
+    "File:Coat of Arms of Frédéric Luz.svg",
+    "File:FredericI.jpg",
+    "File:Luz3.jpg",
+    "File:Luznouveau.jpg",
+    "File:Personal Arms of Prince Frederic I.svg",
+    "File:Prince Frédéric 1er.jpg",
+    "File:Royal Arms Araucania & Patagonia under Frederic I.png",
+    "Q3089989"
+   ],
    "www.wikidata.org|Lafayne": [],
    "www.wikidata.org|Leaelfara": [],
    "www.wikidata.org|Orden de la Estrella del Sur": [],
@@ -1480,7 +1498,9 @@
    "www.wikidata.org|Philippe Delorme + Araucan, Araukan": [],
    "www.wikidata.org|Philippe Pichon + Araucan, Araukan": [],
    "www.wikidata.org|Philippe-Orllie": [],
-   "www.wikidata.org|Stanislas Parvulesco": []
+   "www.wikidata.org|Stanislas Parvulesco": [
+    "Q121502285"
+   ]
   }
  },
  "own": {
@@ -1613,6 +1633,7 @@
    "Anne-Jules de Noailles",
    "Antoine III de Gramont",
    "Antoine Portail",
+   "Antoine V",
    "Antoine V de Gramont",
    "Antoine VI de Gramont",
    "Antoine-Charles de Gramont",
@@ -1694,6 +1715,8 @@
    "The Lookout",
    "Time Out (film, 2011)"
   ],
-  "fr.wikipedia.org|Lafayne": []
+  "fr.wikipedia.org|Lafayne": [
+   "Antoine V"
+  ]
  }
 }
