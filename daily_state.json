@@ -419,12 +419,22 @@
       "editcount": 64,
       "last": 242493318
      },
+     "it.wikipedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
      "login.wikimedia.org": {
       "block": null,
       "editcount": 0,
       "last": 0
      },
      "meta.wikimedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "pl.wikipedia.org": {
       "block": null,
       "editcount": 0,
       "last": 0
@@ -440,6 +450,31 @@
       "last": 59825221
      },
      "www.mediawiki.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     }
+    }
+   },
+   "PaulHaim": {
+    "locked": false,
+    "wikis": {
+     "fr.wikipedia.org": {
+      "block": null,
+      "editcount": 2,
+      "last": 242656735
+     },
+     "login.wikimedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "meta.wikimedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "www.wikidata.org": {
       "block": null,
       "editcount": 0,
       "last": 0
@@ -820,6 +855,8 @@
    "commons.wikimedia.org|Auspice Stella": [],
    "commons.wikimedia.org|François de La Garde + Araucan, Araukan": [],
    "commons.wikimedia.org|Frédéric Luz": [
+    "Category:Frédéric Luz",
+    "Category:Kingdom of Araucania and Patagonia",
     "File:Armes Turpin de Crissé.jpg",
     "File:Blason de la ville de Biars-sur-Cère (46).svg",
     "File:Blason famille fr Lassarat.svg",
@@ -906,9 +943,7 @@
    "en.wikipedia.org|Philippe Delorme + Araucan, Araukan": [],
    "en.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "en.wikipedia.org|Philippe-Orllie": [],
-   "en.wikipedia.org|Stanislas Parvulesco": [
-    "Jean Parvulesco"
-   ],
+   "en.wikipedia.org|Stanislas Parvulesco": [],
    "es.vikidia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [],
    "es.vikidia.org|Auspice Stella": [],
    "es.vikidia.org|François de La Garde + Araucan, Araukan": [],
@@ -1041,7 +1076,6 @@
     "Armoiries de Monaco",
     "Armorial des communes de la Gironde",
     "Armorial des communes du Jura",
-    "Asgardia",
     "Atlantium",
     "Austenasia",
     "Avram (micronation)",
@@ -1204,10 +1238,7 @@
    "fr.wikipedia.org|Ordre de l'Étoile du Sud": [
     "Liste d'ordres civils et militaires"
    ],
-   "fr.wikipedia.org|Philippe Delorme + Araucan, Araukan": [
-    "Frédéric Luz",
-    "Royaume d'Araucanie et de Patagonie"
-   ],
+   "fr.wikipedia.org|Philippe Delorme + Araucan, Araukan": [],
    "fr.wikipedia.org|Philippe Pichon + Araucan, Araukan": [
     "Antoine V",
     "Frédéric Luz",
@@ -1449,19 +1480,7 @@
    "uk.wikipedia.org|Auspice Stella": [],
    "uk.wikipedia.org|François de La Garde + Araucan, Araukan": [],
    "uk.wikipedia.org|Frédéric Luz": [
-    "Західні обряди у православ'ї",
-    "Файл:Armes Turpin de Crissé.jpg",
-    "Файл:Blason de la ville de Biars-sur-Cère (46).svg",
-    "Файл:Blason famille fr Lassarat.svg",
-    "Файл:Blason famille fr Turpin de Crissé.svg",
-    "Файл:Coat of Arms of Frédéric Luz.png",
-    "Файл:Coat of Arms of Frédéric Luz.svg",
-    "Файл:FredericI.jpg",
-    "Файл:Luz3.jpg",
-    "Файл:Luznouveau.jpg",
-    "Файл:Personal Arms of Prince Frederic I.svg",
-    "Файл:Prince Frédéric 1er.jpg",
-    "Файл:Royal Arms Araucania & Patagonia under Frederic I.png"
+    "Західні обряди у православ'ї"
    ],
    "uk.wikipedia.org|Lafayne": [],
    "uk.wikipedia.org|Leaelfara": [],
