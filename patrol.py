@@ -73,10 +73,22 @@ def http_json(url, data=None, tries=4):
             time.sleep(2 * (attempt + 1))
 
 
-def api(wiki, **params):
+# "Try again later" answers. They arrive looking like a normal, empty reply, so
+# without this check every page would look deleted and its edits would be skipped.
+BUSY = {"maxlag", "ratelimited", "readonly"}
+
+
+def api(wiki, tries=4, **params):
     params.update(format="json", formatversion="2", maxlag="5")
-    base = f"https://{wiki}/w/api.php"
-    return http_json(base + "?" + urllib.parse.urlencode(params))
+    url = f"https://{wiki}/w/api.php?" + urllib.parse.urlencode(params)
+    for attempt in range(tries):
+        reply = http_json(url)
+        code = (reply.get("error") or {}).get("code", "")
+        if code not in BUSY and not code.startswith("internal_api_error"):
+            return reply
+        if attempt < tries - 1:
+            time.sleep(5 * (attempt + 1))
+    raise RuntimeError(f"{wiki} is busy ({code})")
 
 
 # ------------------------------------------------------------- MediaWiki bits
@@ -280,12 +292,14 @@ def load_json(name, default):
     return default
 
 
-def main():
-    pages = load_pages()
-    state = load_json("state.json", {})
-    watchwords = [w.strip() for w in open(os.path.join(ROOT, "watchwords.txt"), encoding="utf-8")
-                  if w.strip() and not w.startswith("#")]
-    first_run = not state
+def load_watchwords():
+    return [w.strip() for w in open(os.path.join(ROOT, "watchwords.txt"), encoding="utf-8")
+            if w.strip() and not w.startswith("#")]
+
+
+def check(pages, state, watchwords):
+    """Look for new edits since `state` (updated in place).
+    Returns (flagged, routine, problems)."""
     flagged, routine, problems = [], [], []
 
     by_wiki = {}
@@ -352,6 +366,14 @@ def main():
                 "excerpt": added[:300],
             }
             (flagged if reasons else routine).append(entry)
+    return flagged, routine, problems
+
+
+def main():
+    pages = load_pages()
+    state = load_json("state.json", {})
+    first_run = not state
+    flagged, routine, problems = check(pages, state, load_watchwords())
 
     with open(os.path.join(ROOT, "state.json"), "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=0, sort_keys=True)
