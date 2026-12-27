@@ -59,6 +59,9 @@ the diff. It needs no GitHub login or key, and it never edits Wikipedia.
 - **Set up:** double-click `Set up BaldyBot.bat`. It installs Python if it's missing, starts
   the bot and makes it start with Windows.
 - **Stop:** double-click `Stop BaldyBot.bat`. That also takes it out of Windows startup.
+- **Watch it live:** double-click `BaldyBot live feed.bat`. Every edit it sees scrolls past:
+  red for flagged (with the diff link), grey for routine. The bot itself runs hidden, so
+  open and close this window whenever you like.
 - **How often:** `minutes` in `laptop.txt`.
 - **What it has caught:** `.laptop/alerts.txt`.
 

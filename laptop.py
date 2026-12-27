@@ -7,12 +7,14 @@ Read-only: it never edits Wikipedia and never writes to GitHub.
 
   python laptop.py --install   start now, and every time Windows starts
   python laptop.py --stop      stop, and don't start with Windows
+  python laptop.py --feed      watch it work, live (closing this doesn't stop the bot)
   python laptop.py --once      one check, printed here
   python laptop.py             keep checking until stopped
 """
 import json
 import os
 import re
+import shutil
 import socket
 import subprocess
 import sys
@@ -132,12 +134,87 @@ def announce(flagged):
               diff_url(e))
 
 
+# ----------------------------------------------------------------- live feed
+def feed(flagged, routine, problems, n_pages):
+    """Leave a record for the --feed window. Must never upset the patrol itself."""
+    try:
+        for e in sorted(flagged + routine, key=lambda e: e["time"]):
+            size = f" ({e['delta']:+} bytes)" if e["delta"] is not None else ""
+            what = f"{e['title']} ({e['wiki'].split('.')[0]}) by {e['user']}{size}"
+            if e["reasons"]:
+                gone = "" if e["still_live"] and not e["reverted"] else " [already changed since]"
+                note(clean(f"FLAG   {what}: {'; '.join(e['reasons'])}{gone}", 400), "feed.txt")
+                note(f"       {diff_url(e)}", "feed.txt")
+            else:
+                note(clean(f"ok     {what}", 400), "feed.txt")
+        for p in problems:
+            note(clean(f"ERROR  {p}", 400), "feed.txt")
+        with open(home("status.txt"), "w", encoding="utf-8") as f:
+            f.write(f"{time.time():.0f} {n_pages}")
+    except OSError as e:
+        note(f"live feed: {e}")
+
+
+def status_line():
+    try:
+        with open(home("status.txt"), encoding="utf-8") as f:
+            when, n = f.read().split()
+        when = int(when)
+    except (OSError, ValueError):
+        return "Waiting for BaldyBot's first check..."
+    at = f"{datetime.fromtimestamp(when):%H:%M:%S}"
+    if time.time() - when > minutes() * 60 + 180:
+        return f"No check since {at}. If this stays, run Set up BaldyBot again."
+    return f"Last check {at}, {n} pages. Watching..."
+
+
+def read_feed(pos):
+    """Whole lines added to the feed since byte `pos`, and the new position."""
+    try:
+        with open(home("feed.txt"), "rb") as f:
+            if f.seek(0, 2) < pos:       # the log was rolled over
+                pos = 0
+            f.seek(pos)
+            data = f.read()
+    except OSError:
+        return [], pos
+    data = data[:data.rfind(b"\n") + 1]
+    return data.decode("utf-8", "replace").splitlines(), pos + len(data)
+
+
+def paint(line):
+    kind = (line.split() + [""] * 3)[2]      # date, time, then the kind
+    colour = {"FLAG": "1;91", "ERROR": "93", "ok": "90"}.get(kind, "96")
+    return f"\x1b[{colour}m{line}\x1b[0m"
+
+
+def watch():
+    if os.name == "nt":
+        os.system("title BaldyBot live feed")    # also switches colours on
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    print("BaldyBot live feed. Closing this window doesn't stop the bot.\n")
+    lines, pos = read_feed(0)
+    lines = lines[-30:]
+    try:
+        while True:
+            print("\r\x1b[K", end="")
+            for line in lines:
+                print(paint(line))
+            width = shutil.get_terminal_size().columns - 1
+            print(status_line()[:width], end="", flush=True)
+            time.sleep(1)
+            lines, pos = read_feed(pos)
+    except KeyboardInterrupt:
+        print()
+
+
 def run_once():
     state = load_state()
     pages = patrol.load_pages()
     flagged, routine, problems = patrol.check(pages, state, patrol.load_watchwords())
     save_state(state)
     announce(flagged)
+    feed(flagged, routine, problems, len(pages))
     for p in problems:       # usually just the wifi dropping, so logged, not popped up
         note(p)
     return len(pages), flagged, routine, problems
@@ -237,6 +314,8 @@ def main(args):
         install()
     elif "--stop" in args:
         stop()
+    elif "--feed" in args:
+        watch()
     elif "--once" in args:
         n, flagged, routine, problems = run_once()
         print(f"pages={n} flagged={len(flagged)} routine={len(routine)} problems={len(problems)}")

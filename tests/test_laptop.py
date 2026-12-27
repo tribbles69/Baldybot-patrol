@@ -53,6 +53,15 @@ def test_alert():
     laptop.run_once()
     assert len(pops) == 1, "never the same edit twice"
     assert str(BAD) in open(laptop.home("alerts.txt"), encoding="utf-8").read()
+    lines, pos = laptop.read_feed(0)
+    assert any("FLAG" in x and PAGE in x for x in lines) and any(f"diff={BAD}" in x for x in lines)
+    assert any("ERROR" in x for x in lines), "wifi drop shows in the feed"
+    assert all("[1;91m" in laptop.paint(x) for x in lines if "FLAG" in x), "flags are red"
+    assert laptop.read_feed(pos) == ([], pos), "nothing repeated"
+    assert laptop.read_feed(pos + 999)[0] == lines, "starts over after a rollover"
+    assert "1 pages. Watching" in laptop.status_line()
+    open(laptop.home("status.txt"), "w").write("1000 1")
+    assert "No check since" in laptop.status_line()
     patrol.api = real
 
 
