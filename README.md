@@ -14,6 +14,7 @@ looks like vandalism. **It never edits Wikipedia.** Every revert is a human call
 | `categories.txt` | Categories watched for brand-new articles once a day. New ones are added to `pages.txt` for you. |
 | `deep-sweep.txt` | The deep sweep: accounts to follow everywhere, sites to watch for links, names to search, and which wikis to check. |
 | `registers.txt` | Organisation names looked for on the UK company and charity registers once a day. |
+| `laptop.txt` | How often the laptop version checks. |
 | `audit-request.txt` | Change anything in it to run the full audit again. |
 
 Edit any of these in the GitHub app (open the file, pencil icon, commit). The bot
@@ -48,6 +49,24 @@ five times a day (December 2026). Each time (`.github/workflows/patrol.yml`) `pa
 6. `tidy.py` then closes any open `patrol` issue where every flagged edit has been reverted
    **and** every account behind them is blocked. If either is missing or unclear the issue
    stays open. Reopen one and it won't be closed again. `daily` issues are never closed for you.
+
+## Laptop version (fast)
+
+The same check as the hourly patrol, run on Aaron's Windows laptop every minute while it's
+on. A flagged edit that's still live pops up as a Windows notification; click it to open
+the diff. It needs no GitHub login or key, and it never edits Wikipedia.
+
+- **Set up:** double-click `Set up BaldyBot.bat`. It installs Python if it's missing, starts
+  the bot and makes it start with Windows.
+- **Stop:** double-click `Stop BaldyBot.bat`. That also takes it out of Windows startup.
+- **How often:** `minutes` in `laptop.txt`.
+- **What it has caught:** `.laptop/alerts.txt`.
+
+After the laptop has been off or asleep it catches up on what it missed. GitHub keeps
+running as before and stays the permanent record, so an edit caught on the laptop still
+gets its issue later. The laptop keeps its own memory in `.laptop/`, so the two don't clash.
+If the folder was made with `git clone`, it fetches the latest watch list every hour. A
+folder from a ZIP download keeps the list it came with.
 
 ## Daily checks
 

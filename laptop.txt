@@ -1,0 +1,3 @@
+# How often the laptop version checks Wikipedia, in minutes (1 is the fastest).
+# Changes are picked up on the next check, no restart needed.
+minutes: 1
