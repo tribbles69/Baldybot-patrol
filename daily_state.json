@@ -389,7 +389,29 @@
  },
  "deep": {
   "_baselined": true,
-  "_failing": {},
+  "_failing": {
+   "links|www.wikidata.org|araucania.org": "Link check for araucania.org failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|araucanie-patagonie.org": "Link check for araucanie-patagonie.org failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|araucanie.com": "Link check for araucanie.com failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|araucanie.wordpress.com": "Link check for araucanie.wordpress.com failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|auspicestella.com": "Link check for auspicestella.com failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|couronnedacier.org": "Link check for couronnedacier.org failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|maison-royale-araucanie.over-blog.com": "Link check for maison-royale-araucanie.over-blog.com failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|ordredeletoiledusud.fr": "Link check for ordredeletoiledusud.fr failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": "Search for \"Antoine V\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Auspice Stella": "Search for \"Auspice Stella\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|François de La Garde + Araucan, Araukan": "Search for \"François de La Garde\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Frédéric Luz": "Search for \"Frédéric Luz\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Lafayne": "Search for \"Lafayne\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Leaelfara": "Search for \"Leaelfara\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Orden de la Estrella del Sur": "Search for \"Orden de la Estrella del Sur\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Ordre de l'Étoile du Sud": "Search for \"Ordre de l'Étoile du Sud\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Philippe Delorme + Araucan, Araukan": "Search for \"Philippe Delorme\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Philippe Pichon + Araucan, Araukan": "Search for \"Philippe Pichon\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Philippe-Orllie": "Search for \"Philippe-Orllie\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Stanislas Parvulesco": "Search for \"Stanislas Parvulesco\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|couronnedacier": "Search for \"couronnedacier\" failed on wikidata: www.wikidata.org is busy (maxlag)"
+  },
   "accounts": {
    "LLA78": {
     "locked": false,
@@ -453,6 +475,91 @@
       "block": null,
       "editcount": 0,
       "last": 0
+     }
+    }
+   },
+   "P.wassilieff": {
+    "locked": false,
+    "wikis": {
+     "ce.wikipedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "commons.wikimedia.org": {
+      "block": null,
+      "editcount": 12,
+      "last": 260034367
+     },
+     "de.wikipedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "en.wikipedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "en.wikiquote.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "en.wiktionary.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "es.wikipedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "fr.wikipedia.org": {
+      "block": null,
+      "editcount": 59,
+      "last": 242734506
+     },
+     "fr.wikisource.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "fr.wikiversity.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "fr.wiktionary.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "login.wikimedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "meta.wikimedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "nl.wikipedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "pt.wikipedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "ru.wikipedia.org": {
+      "block": null,
+      "editcount": 6,
+      "last": 91768123
      }
     }
    },
@@ -555,6 +662,26 @@
       "last": 0
      }
     }
+   },
+   "~2026-66812-04": {
+    "locked": false,
+    "wikis": {
+     "fr.wikipedia.org": {
+      "block": null,
+      "editcount": 1,
+      "last": 242738993
+     },
+     "login.wikimedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     },
+     "meta.wikimedia.org": {
+      "block": null,
+      "editcount": 0,
+      "last": 0
+     }
+    }
    }
   },
   "links": {
@@ -565,6 +692,7 @@
    ],
    "ca.wikipedia.org|araucanie.wordpress.com": [],
    "ca.wikipedia.org|auspicestella.com": [],
+   "ca.wikipedia.org|couronnedacier.org": [],
    "ca.wikipedia.org|maison-royale-araucanie.over-blog.com": [
     "Orélie Antoine de Tounens",
     "Regne de l'Araucania i la Patagònia"
@@ -589,6 +717,7 @@
    ],
    "commons.wikimedia.org|araucanie.wordpress.com": [],
    "commons.wikimedia.org|auspicestella.com": [],
+   "commons.wikimedia.org|couronnedacier.org": [],
    "commons.wikimedia.org|maison-royale-araucanie.over-blog.com": [],
    "commons.wikimedia.org|ordredeletoiledusud.fr": [],
    "de.wikipedia.org|araucania.org": [],
@@ -598,6 +727,7 @@
    ],
    "de.wikipedia.org|araucanie.wordpress.com": [],
    "de.wikipedia.org|auspicestella.com": [],
+   "de.wikipedia.org|couronnedacier.org": [],
    "de.wikipedia.org|maison-royale-araucanie.over-blog.com": [],
    "de.wikipedia.org|ordredeletoiledusud.fr": [],
    "en.wikipedia.org|araucania.org": [
@@ -622,6 +752,7 @@
    ],
    "en.wikipedia.org|araucanie.wordpress.com": [],
    "en.wikipedia.org|auspicestella.com": [],
+   "en.wikipedia.org|couronnedacier.org": [],
    "en.wikipedia.org|maison-royale-araucanie.over-blog.com": [
     "User talk:Araucanie-Patagonie"
    ],
@@ -631,6 +762,7 @@
    "es.vikidia.org|araucanie.com": [],
    "es.vikidia.org|araucanie.wordpress.com": [],
    "es.vikidia.org|auspicestella.com": [],
+   "es.vikidia.org|couronnedacier.org": [],
    "es.vikidia.org|maison-royale-araucanie.over-blog.com": [],
    "es.vikidia.org|ordredeletoiledusud.fr": [],
    "es.wikipedia.org|araucania.org": [
@@ -650,6 +782,7 @@
    "es.wikipedia.org|auspicestella.com": [
     "Reino de la Araucanía y la Patagonia"
    ],
+   "es.wikipedia.org|couronnedacier.org": [],
    "es.wikipedia.org|maison-royale-araucanie.over-blog.com": [
     "Jean-Michel Parasiliti di Para",
     "Orélie Antoine de Tounens"
@@ -660,6 +793,7 @@
    "eu.wikipedia.org|araucanie.com": [],
    "eu.wikipedia.org|araucanie.wordpress.com": [],
    "eu.wikipedia.org|auspicestella.com": [],
+   "eu.wikipedia.org|couronnedacier.org": [],
    "eu.wikipedia.org|maison-royale-araucanie.over-blog.com": [],
    "eu.wikipedia.org|ordredeletoiledusud.fr": [],
    "fr.vikidia.org|araucania.org": [],
@@ -667,6 +801,7 @@
    "fr.vikidia.org|araucanie.com": [],
    "fr.vikidia.org|araucanie.wordpress.com": [],
    "fr.vikidia.org|auspicestella.com": [],
+   "fr.vikidia.org|couronnedacier.org": [],
    "fr.vikidia.org|maison-royale-araucanie.over-blog.com": [],
    "fr.vikidia.org|ordredeletoiledusud.fr": [],
    "fr.wikipedia.org|araucania.org": [
@@ -700,6 +835,9 @@
    "fr.wikipedia.org|auspicestella.com": [
     "Discussion utilisateur:Lomita/Archive182"
    ],
+   "fr.wikipedia.org|couronnedacier.org": [
+    "Discussion utilisateur:P.wassilieff"
+   ],
    "fr.wikipedia.org|maison-royale-araucanie.over-blog.com": [
     "Discussion utilisateur:Nomen ad hoc/Archive 12",
     "Discussion:Royaume d'Araucanie et de Patagonie/Archives 1",
@@ -713,6 +851,7 @@
    "it.wikipedia.org|araucanie.com": [],
    "it.wikipedia.org|araucanie.wordpress.com": [],
    "it.wikipedia.org|auspicestella.com": [],
+   "it.wikipedia.org|couronnedacier.org": [],
    "it.wikipedia.org|maison-royale-araucanie.over-blog.com": [
     "Discussione:Regno di Araucanía e Patagonia"
    ],
@@ -724,6 +863,7 @@
    "nl.wikipedia.org|araucanie.com": [],
    "nl.wikipedia.org|araucanie.wordpress.com": [],
    "nl.wikipedia.org|auspicestella.com": [],
+   "nl.wikipedia.org|couronnedacier.org": [],
    "nl.wikipedia.org|maison-royale-araucanie.over-blog.com": [
     "Koninkrijk Araucanië en Patagonië"
    ],
@@ -733,6 +873,7 @@
    "oc.wikipedia.org|araucanie.com": [],
    "oc.wikipedia.org|araucanie.wordpress.com": [],
    "oc.wikipedia.org|auspicestella.com": [],
+   "oc.wikipedia.org|couronnedacier.org": [],
    "oc.wikipedia.org|maison-royale-araucanie.over-blog.com": [],
    "oc.wikipedia.org|ordredeletoiledusud.fr": [],
    "pl.wikipedia.org|araucania.org": [
@@ -745,6 +886,7 @@
    ],
    "pl.wikipedia.org|araucanie.wordpress.com": [],
    "pl.wikipedia.org|auspicestella.com": [],
+   "pl.wikipedia.org|couronnedacier.org": [],
    "pl.wikipedia.org|maison-royale-araucanie.over-blog.com": [],
    "pl.wikipedia.org|ordredeletoiledusud.fr": [],
    "pt.wikipedia.org|araucania.org": [
@@ -758,6 +900,7 @@
    ],
    "pt.wikipedia.org|araucanie.wordpress.com": [],
    "pt.wikipedia.org|auspicestella.com": [],
+   "pt.wikipedia.org|couronnedacier.org": [],
    "pt.wikipedia.org|maison-royale-araucanie.over-blog.com": [
     "Reino da Araucânia e Patagônia"
    ],
@@ -774,6 +917,7 @@
    "ru.wikipedia.org|araucanie.com": [],
    "ru.wikipedia.org|araucanie.wordpress.com": [],
    "ru.wikipedia.org|auspicestella.com": [],
+   "ru.wikipedia.org|couronnedacier.org": [],
    "ru.wikipedia.org|maison-royale-araucanie.over-blog.com": [],
    "ru.wikipedia.org|ordredeletoiledusud.fr": [],
    "simple.wikipedia.org|araucania.org": [],
@@ -781,6 +925,7 @@
    "simple.wikipedia.org|araucanie.com": [],
    "simple.wikipedia.org|araucanie.wordpress.com": [],
    "simple.wikipedia.org|auspicestella.com": [],
+   "simple.wikipedia.org|couronnedacier.org": [],
    "simple.wikipedia.org|maison-royale-araucanie.over-blog.com": [],
    "simple.wikipedia.org|ordredeletoiledusud.fr": [],
    "sv.wikipedia.org|araucania.org": [
@@ -791,6 +936,7 @@
    "sv.wikipedia.org|araucanie.com": [],
    "sv.wikipedia.org|araucanie.wordpress.com": [],
    "sv.wikipedia.org|auspicestella.com": [],
+   "sv.wikipedia.org|couronnedacier.org": [],
    "sv.wikipedia.org|maison-royale-araucanie.over-blog.com": [
     "Araukanien och Patagonien"
    ],
@@ -808,6 +954,7 @@
    ],
    "uk.wikipedia.org|araucanie.wordpress.com": [],
    "uk.wikipedia.org|auspicestella.com": [],
+   "uk.wikipedia.org|couronnedacier.org": [],
    "uk.wikipedia.org|maison-royale-araucanie.over-blog.com": [],
    "uk.wikipedia.org|ordredeletoiledusud.fr": [],
    "www.wikidata.org|araucania.org": [],
@@ -849,6 +996,7 @@
    "ca.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "ca.wikipedia.org|Philippe-Orllie": [],
    "ca.wikipedia.org|Stanislas Parvulesco": [],
+   "ca.wikipedia.org|couronnedacier": [],
    "commons.wikimedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "File:Antoine V.jpg"
    ],
@@ -878,6 +1026,7 @@
    "commons.wikimedia.org|Philippe Pichon + Araucan, Araukan": [],
    "commons.wikimedia.org|Philippe-Orllie": [],
    "commons.wikimedia.org|Stanislas Parvulesco": [],
+   "commons.wikimedia.org|couronnedacier": [],
    "de.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Datei:Antoine V.jpg"
    ],
@@ -907,6 +1056,7 @@
    "de.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "de.wikipedia.org|Philippe-Orllie": [],
    "de.wikipedia.org|Stanislas Parvulesco": [],
+   "de.wikipedia.org|couronnedacier": [],
    "en.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "File:Antoine V.jpg"
    ],
@@ -946,6 +1096,7 @@
    "en.wikipedia.org|Stanislas Parvulesco": [
     "Jean Parvulesco"
    ],
+   "en.wikipedia.org|couronnedacier": [],
    "es.vikidia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [],
    "es.vikidia.org|Auspice Stella": [],
    "es.vikidia.org|François de La Garde + Araucan, Araukan": [],
@@ -958,6 +1109,7 @@
    "es.vikidia.org|Philippe Pichon + Araucan, Araukan": [],
    "es.vikidia.org|Philippe-Orllie": [],
    "es.vikidia.org|Stanislas Parvulesco": [],
+   "es.vikidia.org|couronnedacier": [],
    "es.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Archivo:Antoine V.jpg",
     "Reino de la Araucanía y la Patagonia"
@@ -1008,6 +1160,7 @@
     "Jean-Michel Parasiliti di Para",
     "Reino de la Araucanía y la Patagonia"
    ],
+   "es.wikipedia.org|couronnedacier": [],
    "eu.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Fitxategi:Antoine V.jpg"
    ],
@@ -1035,6 +1188,7 @@
    "eu.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "eu.wikipedia.org|Philippe-Orllie": [],
    "eu.wikipedia.org|Stanislas Parvulesco": [],
+   "eu.wikipedia.org|couronnedacier": [],
    "fr.vikidia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Royaume d'Araucanie et de Patagonie"
    ],
@@ -1057,8 +1211,8 @@
    ],
    "fr.vikidia.org|Philippe-Orllie": [],
    "fr.vikidia.org|Stanislas Parvulesco": [],
+   "fr.vikidia.org|couronnedacier": [],
    "fr.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
-    "Antoine V",
     "Fichier:Antoine V.jpg"
    ],
    "fr.wikipedia.org|Auspice Stella": [
@@ -1233,9 +1387,7 @@
     "Îles Abacos",
     "Îles du Frioul"
    ],
-   "fr.wikipedia.org|Lafayne": [
-    "Antoine V"
-   ],
+   "fr.wikipedia.org|Lafayne": [],
    "fr.wikipedia.org|Leaelfara": [],
    "fr.wikipedia.org|Orden de la Estrella del Sur": [],
    "fr.wikipedia.org|Ordre de l'Étoile du Sud": [
@@ -1246,7 +1398,6 @@
     "Royaume d'Araucanie et de Patagonie"
    ],
    "fr.wikipedia.org|Philippe Pichon + Araucan, Araukan": [
-    "Antoine V",
     "Frédéric Luz",
     "Royaume d'Araucanie et de Patagonie"
    ],
@@ -1261,6 +1412,7 @@
     "Royaume d'Araucanie et de Patagonie",
     "Saint-Hubert club de France"
    ],
+   "fr.wikipedia.org|couronnedacier": [],
    "it.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "File:Antoine V.jpg"
    ],
@@ -1289,6 +1441,7 @@
    "it.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "it.wikipedia.org|Philippe-Orllie": [],
    "it.wikipedia.org|Stanislas Parvulesco": [],
+   "it.wikipedia.org|couronnedacier": [],
    "nl.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Bestand:Antoine V.jpg"
    ],
@@ -1318,6 +1471,7 @@
    "nl.wikipedia.org|Stanislas Parvulesco": [
     "Koninkrijk Araucanië en Patagonië"
    ],
+   "nl.wikipedia.org|couronnedacier": [],
    "oc.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Fichièr:Antoine V.jpg"
    ],
@@ -1345,6 +1499,7 @@
    "oc.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "oc.wikipedia.org|Philippe-Orllie": [],
    "oc.wikipedia.org|Stanislas Parvulesco": [],
+   "oc.wikipedia.org|couronnedacier": [],
    "pl.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Plik:Antoine V.jpg"
    ],
@@ -1372,6 +1527,7 @@
    "pl.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "pl.wikipedia.org|Philippe-Orllie": [],
    "pl.wikipedia.org|Stanislas Parvulesco": [],
+   "pl.wikipedia.org|couronnedacier": [],
    "pt.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Ficheiro:Antoine V.jpg"
    ],
@@ -1399,6 +1555,7 @@
    "pt.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "pt.wikipedia.org|Philippe-Orllie": [],
    "pt.wikipedia.org|Stanislas Parvulesco": [],
+   "pt.wikipedia.org|couronnedacier": [],
    "ru.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Файл:Antoine V.jpg"
    ],
@@ -1426,6 +1583,7 @@
    "ru.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "ru.wikipedia.org|Philippe-Orllie": [],
    "ru.wikipedia.org|Stanislas Parvulesco": [],
+   "ru.wikipedia.org|couronnedacier": [],
    "simple.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "File:Antoine V.jpg"
    ],
@@ -1453,6 +1611,7 @@
    "simple.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "simple.wikipedia.org|Philippe-Orllie": [],
    "simple.wikipedia.org|Stanislas Parvulesco": [],
+   "simple.wikipedia.org|couronnedacier": [],
    "sv.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Fil:Antoine V.jpg"
    ],
@@ -1480,6 +1639,7 @@
    "sv.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "sv.wikipedia.org|Philippe-Orllie": [],
    "sv.wikipedia.org|Stanislas Parvulesco": [],
+   "sv.wikipedia.org|couronnedacier": [],
    "uk.wikipedia.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "Файл:Antoine V.jpg"
    ],
@@ -1508,6 +1668,7 @@
    "uk.wikipedia.org|Philippe Pichon + Araucan, Araukan": [],
    "uk.wikipedia.org|Philippe-Orllie": [],
    "uk.wikipedia.org|Stanislas Parvulesco": [],
+   "uk.wikipedia.org|couronnedacier": [],
    "www.wikidata.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": [
     "File:Antoine V.jpg"
    ],
@@ -1670,7 +1831,6 @@
    "Anne-Jules de Noailles",
    "Antoine III de Gramont",
    "Antoine Portail",
-   "Antoine V",
    "Antoine V de Gramont",
    "Antoine VI de Gramont",
    "Antoine-Charles de Gramont",
@@ -1752,8 +1912,6 @@
    "The Lookout",
    "Time Out (film, 2011)"
   ],
-  "fr.wikipedia.org|Lafayne": [
-   "Antoine V"
-  ]
+  "fr.wikipedia.org|Lafayne": []
  }
 }
