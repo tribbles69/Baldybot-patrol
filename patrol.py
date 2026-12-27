@@ -127,14 +127,17 @@ def new_revisions(wiki, title, since_id):
     return newer, (before["size"] if before else None)
 
 
-def added_text(wiki, parent_id, rev_id):
-    """Plain text that an edit added, from the API's diff table."""
+def added_text(wiki, parent_id, rev_id, strict=False):
+    """Plain text that an edit added, from the API's diff table.
+    strict: raise if it can't be read, instead of returning nothing."""
     if not parent_id:
         return ""
     try:
         d = api(wiki, action="compare", fromrev=str(parent_id), torev=str(rev_id),
                 prop="diff")
     except Exception:  # noqa: BLE001
+        if strict:
+            raise
         return ""
     return extract_added(d.get("compare", {}).get("body", ""))
 
@@ -262,7 +265,28 @@ def read_list(name, sections=False):
 
 
 def load_pages():
-    return read_list("pages.txt", sections=True)
+    """The watch list. 'Title + word, word' only reports edits that mention a word."""
+    pages = read_list("pages.txt", sections=True)
+    for p in pages:
+        title, _, words = p["title"].partition(" + ")
+        p["title"] = title.strip()
+        p["only"] = [w.strip() for w in words.split(",") if w.strip()]
+    return pages
+
+
+def came_back(p, wiki, canon):
+    """Alert for a page that was missing and now exists again."""
+    q = api(wiki, action="query", prop="revisions", titles=canon,
+            rvprop="ids|timestamp|user|comment|size|tags", rvlimit="1")
+    r = q["query"]["pages"][0]["revisions"][0]
+    return {
+        "tab": p["tab"], "wiki": wiki, "title": canon, "revid": r["revid"],
+        "parentid": r.get("parentid"), "user": r.get("user", ""), "time": r["timestamp"],
+        "delta": None, "comment": r.get("comment", ""), "tags": r.get("tags", []),
+        "reasons": ["this page was missing and now exists (created, restored or moved); "
+                    "the user shown is its latest editor"],
+        "risk": None, "reverted": False, "still_live": True, "excerpt": "",
+    }
 
 
 def add_pages(new):
@@ -323,6 +347,12 @@ def check(pages, state, watchwords):
                 state[key] = "missing"
                 continue
             seen = state.get(key)
+            if seen == "missing" and not p.get("only"):
+                try:
+                    flagged.append(came_back(p, wiki, canon))
+                except Exception as e:  # noqa: BLE001
+                    problems.append(f"{canon} on {wiki} exists again, but could not read it: {e}")
+                    continue                # still "missing", so it tries again next time
             if not isinstance(seen, int):
                 state[key] = last           # baseline, no alerts
                 continue
@@ -345,9 +375,28 @@ def check(pages, state, watchwords):
         uinfo = user_info(wiki, sorted({r.get("user", "") for _, _, r, _, _ in all_revs
                                         if not r.get("temp") and not r.get("anon")
                                         and not is_ip(r.get("user", ""))}))
+        unread = set()
         for p, canon, r, prev, last in all_revs:
             user = r.get("user", "")
-            if user in OWN_ACCOUNTS:
+            if p.get("only"):
+                key = f"{wiki}|{p['title']}"
+                if key in unread or user in OWN_ACCOUNTS:
+                    continue
+                try:
+                    added = added_text(wiki, r.get("parentid"), r["revid"], strict=True)
+                except Exception as e:  # noqa: BLE001
+                    problems.append(f"Could not read an edit to {canon}: {e}")
+                    state[key] = r["parentid"]      # pick up from here next time
+                    unread.add(key)
+                    continue
+                # a reply's summary names its section, so replies are caught too
+                text = (added + " " + r.get("comment", "")).lower()
+                mentions = [w for w in p["only"] if w.lower() in text]
+                if not mentions:
+                    continue
+                risk = None
+                reasons = ["mentions " + ", ".join(mentions)]
+            elif user in OWN_ACCOUNTS:
                 reasons = []
                 added = ""
                 risk = None

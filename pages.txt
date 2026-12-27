@@ -6,6 +6,7 @@
 #  - English Wikipedia is the default. For another wiki, put its code first:
 #      es: Reino de la Araucanía y la Patagonia
 #      fr.vikidia: Royaume d'Araucanie et de Patagonie
+#  - For a busy page, add ' + ' and some words: you only hear about edits that mention one.
 #  - Lines starting with # are notes and are ignored. Blank lines are fine.
 #  - To stop watching a page, delete its line.
 
@@ -230,6 +231,9 @@ fr: Discussion:Royaume d'Araucanie et de Patagonie
 fr: Antoine V
 fr: Discussion:Antoine V
 fr: Discussion utilisateur:Tkmz VHV
+# Requests to bring a deleted page back, and the debate page if one is opened
+fr: Wikipédia:Demande de restauration de page + Antoine V, Lafayne, Araucan
+fr: Discussion:Antoine V/Admissibilité
 fr: Antoine de Tounens
 fr: Frédéric Luz
 pl: Królestwo Araukanii i Patagonii

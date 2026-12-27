@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Offline test
-        run: python tests/test_patrol.py > /dev/null && python tests/test_tidy.py > /dev/null
+        run: python tests/test_patrol.py > /dev/null && python tests/test_tidy.py > /dev/null && python tests/test_restoration.py > /dev/null
 
       - name: Check the watched pages
         id: run
