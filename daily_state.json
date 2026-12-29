@@ -148,6 +148,7 @@
    "Untitled Text"
   ],
   "en.wikipedia.org|Category:Gnosticism": [
+   "Anima mundi",
    "Gnostic Mass",
    "Gnostic church",
    "Gnosticism",
@@ -389,25 +390,7 @@
  },
  "deep": {
   "_baselined": true,
-  "_failing": {
-   "links|www.wikidata.org|araucania.org": "Link check for araucania.org failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "links|www.wikidata.org|araucanie-patagonie.org": "Link check for araucanie-patagonie.org failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "links|www.wikidata.org|araucanie.com": "Link check for araucanie.com failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "links|www.wikidata.org|araucanie.wordpress.com": "Link check for araucanie.wordpress.com failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "links|www.wikidata.org|auspicestella.com": "Link check for auspicestella.com failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "links|www.wikidata.org|couronnedacier.org": "Link check for couronnedacier.org failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "links|www.wikidata.org|maison-royale-araucanie.over-blog.com": "Link check for maison-royale-araucanie.over-blog.com failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "links|www.wikidata.org|ordredeletoiledusud.fr": "Link check for ordredeletoiledusud.fr failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": "Search for \"Antoine V\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Frédéric Luz": "Search for \"Frédéric Luz\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Lafayne": "Search for \"Lafayne\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Leaelfara": "Search for \"Leaelfara\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Orden de la Estrella del Sur": "Search for \"Orden de la Estrella del Sur\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Ordre de l'Étoile du Sud": "Search for \"Ordre de l'Étoile du Sud\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Philippe Delorme + Araucan, Araukan": "Search for \"Philippe Delorme\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Philippe Pichon + Araucan, Araukan": "Search for \"Philippe Pichon\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|couronnedacier": "Search for \"couronnedacier\" failed on wikidata: www.wikidata.org is busy (maxlag)"
-  },
+  "_failing": {},
   "accounts": {
    "LLA78": {
     "locked": false,
@@ -958,6 +941,7 @@
    "www.wikidata.org|araucanie.com": [],
    "www.wikidata.org|araucanie.wordpress.com": [],
    "www.wikidata.org|auspicestella.com": [],
+   "www.wikidata.org|couronnedacier.org": [],
    "www.wikidata.org|maison-royale-araucanie.over-blog.com": [],
    "www.wikidata.org|ordredeletoiledusud.fr": []
   },
@@ -1228,6 +1212,7 @@
     "Armoiries de Monaco",
     "Armorial des communes de la Gironde",
     "Armorial des communes du Jura",
+    "Asgardia",
     "Atlantium",
     "Austenasia",
     "Avram (micronation)",
@@ -1693,7 +1678,8 @@
    "www.wikidata.org|Philippe-Orllie": [],
    "www.wikidata.org|Stanislas Parvulesco": [
     "Q121502285"
-   ]
+   ],
+   "www.wikidata.org|couronnedacier": []
   }
  },
  "own": {
