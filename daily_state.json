@@ -399,8 +399,6 @@
    "links|www.wikidata.org|maison-royale-araucanie.over-blog.com": "Link check for maison-royale-araucanie.over-blog.com failed on wikidata: www.wikidata.org is busy (maxlag)",
    "links|www.wikidata.org|ordredeletoiledusud.fr": "Link check for ordredeletoiledusud.fr failed on wikidata: www.wikidata.org is busy (maxlag)",
    "names|www.wikidata.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": "Search for \"Antoine V\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Auspice Stella": "Search for \"Auspice Stella\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|François de La Garde + Araucan, Araukan": "Search for \"François de La Garde\" failed on wikidata: www.wikidata.org is busy (maxlag)",
    "names|www.wikidata.org|Frédéric Luz": "Search for \"Frédéric Luz\" failed on wikidata: www.wikidata.org is busy (maxlag)",
    "names|www.wikidata.org|Lafayne": "Search for \"Lafayne\" failed on wikidata: www.wikidata.org is busy (maxlag)",
    "names|www.wikidata.org|Leaelfara": "Search for \"Leaelfara\" failed on wikidata: www.wikidata.org is busy (maxlag)",
@@ -408,8 +406,6 @@
    "names|www.wikidata.org|Ordre de l'Étoile du Sud": "Search for \"Ordre de l'Étoile du Sud\" failed on wikidata: www.wikidata.org is busy (maxlag)",
    "names|www.wikidata.org|Philippe Delorme + Araucan, Araukan": "Search for \"Philippe Delorme\" failed on wikidata: www.wikidata.org is busy (maxlag)",
    "names|www.wikidata.org|Philippe Pichon + Araucan, Araukan": "Search for \"Philippe Pichon\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Philippe-Orllie": "Search for \"Philippe-Orllie\" failed on wikidata: www.wikidata.org is busy (maxlag)",
-   "names|www.wikidata.org|Stanislas Parvulesco": "Search for \"Stanislas Parvulesco\" failed on wikidata: www.wikidata.org is busy (maxlag)",
    "names|www.wikidata.org|couronnedacier": "Search for \"couronnedacier\" failed on wikidata: www.wikidata.org is busy (maxlag)"
   },
   "accounts": {
@@ -1232,7 +1228,6 @@
     "Armoiries de Monaco",
     "Armorial des communes de la Gironde",
     "Armorial des communes du Jura",
-    "Asgardia",
     "Atlantium",
     "Austenasia",
     "Avram (micronation)",
