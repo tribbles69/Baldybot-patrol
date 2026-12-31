@@ -390,9 +390,7 @@
  },
  "deep": {
   "_baselined": true,
-  "_failing": {
-   "names|www.wikidata.org|Auspice Stella": "Search for \"Auspice Stella\" failed on wikidata: www.wikidata.org is busy (maxlag)"
-  },
+  "_failing": {},
   "accounts": {
    "LLA78": {
     "locked": false,
