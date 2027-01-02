@@ -390,7 +390,16 @@
  },
  "deep": {
   "_baselined": true,
-  "_failing": {},
+  "_failing": {
+   "links|www.wikidata.org|araucanie.com": "Link check for araucanie.com failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|maison-royale-araucanie.over-blog.com": "Link check for maison-royale-araucanie.over-blog.com failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "links|www.wikidata.org|ordredeletoiledusud.fr": "Link check for ordredeletoiledusud.fr failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Antoine V + Araucan, Araukan, Patagon, Араукан, Патагон": "Search for \"Antoine V\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Frédéric Luz": "Search for \"Frédéric Luz\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Lafayne": "Search for \"Lafayne\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Leaelfara": "Search for \"Leaelfara\" failed on wikidata: www.wikidata.org is busy (maxlag)",
+   "names|www.wikidata.org|Philippe Delorme + Araucan, Araukan": "Search for \"Philippe Delorme\" failed on wikidata: www.wikidata.org is busy (maxlag)"
+  },
   "accounts": {
    "LLA78": {
     "locked": false,
@@ -1212,6 +1221,7 @@
     "Armoiries de Monaco",
     "Armorial des communes de la Gironde",
     "Armorial des communes du Jura",
+    "Asgardia",
     "Atlantium",
     "Austenasia",
     "Avram (micronation)",
@@ -1328,7 +1338,6 @@
     "République de Montmartre",
     "République de Paulava",
     "République de Saint-Malo",
-    "République de la Guyane indépendante",
     "République du Jämtland",
     "République du Madawaska",
     "République glaciaire",
